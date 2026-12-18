@@ -105,7 +105,7 @@ label{font-weight:600;display:block;margin-bottom:6px}
 <main>
  <section id="home">
   <div id="decks"><p class="note" id="loading">Loading your decks…</p></div>
-  <p class="note">Blue is new, red is learning, green is due for review. Tap a picture on a card to see it full size.</p>
+  <p class="note">Blue is new, red is learning, green is due for review. Tap a picture on a card to see it full size. App version 2.</p>
  </section>
  <section id="browse" class="hidden">
   <h2>Browse cards</h2>
@@ -462,7 +462,8 @@ function start(saved){
  sync();
 }
 start({});
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').then(r=>{r.addEventListener('updatefound',()=>{const w=r.installing;w&&w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)toast('New cards downloaded. Reopen the app to see them.')})})}).catch(()=>{}));
+if('serviceWorker' in navigator){let had=!!navigator.serviceWorker.controller,re=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!re&&!Q){re=true;location.reload()}else if(had&&Q)toast('An update is ready. It will load next time you open the app.');had=true})}
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{}));
 setInterval(()=>{if(!Q&&view==='home')renderHome()},60000);
 }
 </script>
