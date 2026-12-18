@@ -8,7 +8,7 @@ Anki-style spaced repetition flashcards for OSSC CGL mains. It is a web app you 
 3. Open it from the home screen. In the app, go to Stats & backup and connect GitHub sync.
 
 ## Where things are
-- `index.html` – the whole app (scheduler, study screen, sync).
+- `index.html`, `css/app.css`, `js/app.js` – the app (home, topic map, flashcard study, progress, sync).
 - `decks/` – one JSON file per deck; `decks/index.json` lists them in order.
 - `img/` – pictures used on cards.
 - `source/` – text card lists that decks are built from.
@@ -16,11 +16,13 @@ Anki-style spaced repetition flashcards for OSSC CGL mains. It is a web app you 
 - `tools/build_sw.py` – regenerates `sw.js` (offline file list). Run it after any change.
 
 ## Adding a deck
+Subjects (History, Polity, Computer Fundamentals and so on) are listed in `decks/index.json` under `subjects`. A deck's `subject` is one of those ids.
 Write `source/<subject>/pNN.txt` (`## Title`, then `Question || Answer` per line), then:
 ```
-python3 tools/build_deck.py source/<subject> <prefix> "<Subject name>" <imgdir>
+python3 tools/build_deck.py source/<subject> <deck-id-prefix> <subject-id> <imgdir>
 python3 tools/build_sw.py
 ```
+Cards may also carry optional `exp` (explanation), `mnemonic` and `oneliner` fields, which show under the answer.
 Card ids come from line order and your progress is saved per id, so only add new lines at the end of a file.
 
 ## Progress and sync

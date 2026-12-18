@@ -1,6 +1,7 @@
 """Build deck JSON files from text card lists.
 
-Usage: python3 tools/build_deck.py source/polity polity "Indian Polity" polity
+Usage: python3 tools/build_deck.py source/polity polity polity polity
+       (source folder, deck id prefix, subject id from decks/index.json, image folder)
 Each source file pNN.txt starts with "## Deck title", then one card per line:
     Question || Answer        (use \\n for a line break in the answer)
     Question || IMG:img/path.jpg   (answer is a picture)
@@ -9,7 +10,7 @@ A "recall the mind map" card is added per page if img/<prefix>/map-NN.jpg exists
 """
 import json, glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-src, prefix, subject, imgdir = sys.argv[1:5]
+src, prefix, subject, imgdir = sys.argv[1:5]  # subject = subject id from decks/index.json, e.g. polity
 out = []
 for f in sorted(glob.glob(os.path.join(ROOT, src, 'p*.txt'))):
     n = int(re.search(r'p(\d+)', os.path.basename(f)).group(1))

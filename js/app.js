@@ -1,0 +1,477 @@
+/* OSSC CGL Prep: flashcards and progress. Plain script, no build step. */
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+const safeImg=p=>typeof p==='string'&&/^(img\/[\w\-./]+|https:\/\/)/.test(p)&&!p.includes('..')?p:'';
+const MIN=60000,DAY=86400000,LKEY='ossc-cards-v1';
+const STEPS=[1,10],RSTEPS=[10];
+
+/* ---------- icons ---------- */
+const IP={home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+topics:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5"/>',
+cards:'<rect x="6" y="3" width="13" height="16" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h10"/>',
+target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+chart:'<path d="M4 20V11M10 20V5M16 20v-8M21 20H3"/>',
+landmark:'<path d="M3 21h18M5 21v-9M9.5 21v-9M14.5 21v-9M19 21v-9M2 10l10-6 10 6z"/>',
+polity:'<path d="M4 21h16M6 21v-7M10 21v-7M14 21v-7M18 21v-7M3 11h18M12 3l8 5H4z"/>',
+globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+trend:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+flask:'<path d="M9 3h6M10 3v6L4.5 19a1.3 1.3 0 0 0 1.1 2h12.8a1.3 1.3 0 0 0 1.1-2L14 9V3"/><path d="M7 15h10"/>',
+news:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
+monitor:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+pin:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+office:'<path d="M14 3l6 2v14l-6 2-10-3V7z"/><path d="M14 3v18M8 9v6"/>',
+wifi:'<path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/>',
+keyboard:'<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
+book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M19 19v2H6"/>',
+bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',
+volume:'<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>',
+clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+flame:'<path d="M12 3c.8 3.6 6 5.6 6 11a6 6 0 0 1-12 0c0-3 1.8-5 3-7 .8 1.8 1.8 2.8 3 3 0-2.6-.8-4.8 0-7z"/>',
+check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+check2:'<path d="M2 12.5l4.5 4.5L15 7.5M10 15.5l1.5 1.5L21 7.5"/>',
+back:'<path d="M15 5l-7 7 7 7"/>',
+chev:'<path d="M9 5l7 7-7 7"/>',
+map:'<path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>',
+list:'<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>',
+zap:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+grad:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.7 9 2.7 12 0v-5M22 9v5"/>',
+file:'<path d="M6 3h9l5 5v13H6z"/><path d="M14 3v6h6M9 13h8M9 17h6"/>',
+undo:'<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
+again:'<path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v6h-6"/>',
+hard:'<path d="M5 20v-5M10 20v-9M15 20V7"/>',
+trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/>',
+calendar:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',
+cloud:'<path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/>',
+gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.8 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.8-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3.1 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.8 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 20.9 10h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
+x:'<path d="M6 6l12 12M18 6L6 18"/>',
+play:'<path d="M7 4l13 8-13 8z"/>',
+temple:'<path d="M12 2v3M8 9c0-2.5 1.8-4 4-4s4 1.5 4 4M6 21V12h12v9M4 21h16M6 12l-1-3h14l-1 3M10 21v-5h4v5"/>'};
+const ic=(n,cls='i')=>`<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${IP[n]||IP.book}</svg>`;
+
+/* ---------- state ---------- */
+let subjects=[],decks=[],deckMap={},cardMap={};
+let P={prog:{},meta:{settings:{newPerDay:10,newTotal:40,goal:50,exam:'',st:0},log:{},nw:{},bm:{},qz:[]},ver:0,syncedVer:0};
+try{const j=JSON.parse(localStorage.getItem(LKEY)||'null');if(j&&j.prog){P.prog=j.prog;P.meta=Object.assign(P.meta,j.meta||{});P.meta.settings=Object.assign({newPerDay:10,newTotal:40,goal:50,exam:'',st:0},P.meta.settings||{});P.meta.bm=P.meta.bm||{};P.meta.qz=P.meta.qz||[];P.ver=j.ver||0;P.syncedVer=j.syncedVer||0}}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem(LKEY,JSON.stringify(P))}catch(e){}};
+
+/* ---------- dates (day rolls over at 4 AM, like Anki) ---------- */
+function dayStart(t=Date.now()){const d=new Date(t);if(d.getHours()<4)d.setDate(d.getDate()-1);d.setHours(4,0,0,0);return d.getTime()}
+function addDays(t,n){const d=new Date(t);d.setDate(d.getDate()+n);return d.getTime()}
+function dayKey(t=Date.now()){const d=new Date(dayStart(t));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+const fmtDate=t=>new Date(t).toLocaleDateString(undefined,{day:'numeric',month:'short'});
+
+/* ---------- scheduler (SM-2 style, Anki-like steps) ---------- */
+function schedule(st,g,now,preview){
+ const s=st?{...st}:{s:0,e:2.5,i:0,r:0,l:0,k:0};
+ const today=dayStart(now);
+ const rev=n=>{s.s=2;s.i=n;s.k=0;s.d=addDays(today,n)};
+ const fz=n=>preview||n<3?n:n*(0.95+Math.random()*0.1);
+ if(s.s===0||s.s===1){
+  s.s=1;
+  if(g===1){s.k=0;s.d=now+STEPS[0]*MIN}
+  else if(g===2){s.d=now+(s.k===0&&STEPS.length>1?(STEPS[0]+STEPS[1])/2:STEPS[s.k])*MIN}
+  else if(g===3){s.k++;if(s.k>=STEPS.length)rev(1);else s.d=now+STEPS[s.k]*MIN}
+  else rev(4);
+ }else if(s.s===3){
+  if(g===1){s.k=0;s.d=now+RSTEPS[0]*MIN}
+  else if(g===2){s.d=now+RSTEPS[Math.min(s.k,RSTEPS.length-1)]*MIN}
+  else if(g===3){s.k++;if(s.k>=RSTEPS.length)rev(Math.max(1,s.i));else s.d=now+RSTEPS[s.k]*MIN}
+  else rev(Math.max(1,s.i)+1);
+ }else{
+  const late=Math.max(0,Math.round((today-s.d)/DAY)),iv=s.i||1;
+  if(g===1){s.l++;s.e=Math.max(1.3,s.e-0.2);s.i=Math.max(1,Math.round(iv*0.5));s.s=3;s.k=0;s.d=now+RSTEPS[0]*MIN}
+  else{let n;
+   if(g===2){n=Math.max(iv+1,iv*1.2);s.e=Math.max(1.3,s.e-0.15)}
+   else if(g===3){n=Math.max(iv+1,(iv+late/2)*s.e)}
+   else{n=Math.max(iv+2,(iv+late)*s.e*1.3);s.e+=0.15}
+   rev(Math.min(36500,Math.round(fz(n))));
+  }
+ }
+ s.r=(s.r||0)+1;s.t=now;return s;
+}
+const ivText=(s,now)=>{if(s.s===2){const n=s.i;return n<30?n+'d':n<365?(n/30).toFixed(n<300?1:0).replace('.0','')+'mo':(n/365).toFixed(1).replace('.0','')+'y'}const m=Math.round((s.d-now)/MIN);return m<1?'<1m':m+'m'};
+const isDueReview=(st,now)=>st.s===2&&st.d<addDays(dayStart(now),1);
+
+/* ---------- counts & queue ---------- */
+const newDone=id=>(P.meta.nw[dayKey()]||{})[id]||0;
+const newTotalLeft=()=>{const o=P.meta.nw[dayKey()]||{};return Math.max(0,(P.meta.settings.newTotal??40)-Object.values(o).reduce((a,b)=>a+(+b||0),0))};
+function deckCounts(id,now=Date.now()){
+ const dk=deckMap[id],pr=P.prog[id]||{};let n=0,l=0,d=0,learned=0;
+ const end=addDays(dayStart(now),1);
+ for(const c of dk.cards){const st=pr[c.id];
+  if(!st||st.s===0){n++;continue}
+  if(st.s===2)learned++;
+  if(st.s===2){if(st.d<end)d++}else if(st.d<end)l++}
+ n=Math.min(n,Math.max(0,P.meta.settings.newPerDay-newDone(id)),newTotalLeft());
+ return{n,l,d,total:dk.cards.length,learned};
+}
+function countsFor(ids){let n=0,l=0,d=0,total=0,learned=0;for(const id of ids){const c=deckCounts(id);n+=c.n;l+=c.l;d+=c.d;total+=c.total;learned+=c.learned}return{n:Math.min(n,newTotalLeft()),l,d,total,learned,due:l+d+Math.min(n,newTotalLeft())}}
+let Q=null;
+function buildQueue(ids,only){
+ const now=Date.now(),L=[],R=[],N=[],end=addDays(dayStart(now),1);let gl=newTotalLeft();
+ if(only){for(const cid of only){const st=stOf(cid);if(st&&st.s===2)R.push(cid);else if(st&&st.s!==0)L.push(cid);else N.push(cid)}
+  for(const c of L){const st=stOf(c);if(st.d>now)st.d=now}
+  return{ids,L,R,N,cur:null,shown:false,count:0,undo:null,total:only.length,cram:true}}
+ for(const id of ids){const dk=deckMap[id],pr=P.prog[id]||{};
+  let left=Math.min(gl,Math.max(0,P.meta.settings.newPerDay-newDone(id)));
+  for(const c of dk.cards){const st=pr[c.id];
+   if(!st||st.s===0){if(left>0){N.push(c.id);left--;gl--}}
+   else if(st.s===2){if(isDueReview(st,now))R.push(c.id)}
+   else if(st.d<end)L.push(c.id)}}
+ for(let i=R.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[R[i],R[j]]=[R[j],R[i]]}
+ return{ids,L,R,N,cur:null,shown:false,count:0,undo:null,total:L.length+R.length+N.length};
+}
+const stOf=cid=>(P.prog[cardMap[cid].deck]||{})[cid];
+function pick(){
+ const now=Date.now();
+ const dueL=Q.L.filter(c=>stOf(c).d<=now).sort((a,b)=>stOf(a).d-stOf(b).d);
+ if(dueL.length)return dueL[0];
+ if(Q.R.length||Q.N.length){if(Q.R.length&&(!Q.N.length||Q.count%4!==3))return Q.R[0];return Q.N[0]}
+ const soon=Q.L.filter(c=>stOf(c).d<=now+20*MIN).sort((a,b)=>stOf(a).d-stOf(b).d);
+ return soon[0]||null;
+}
+function streak(){let n=0,t=dayStart();if(!P.meta.log[dayKey(t)])t=addDays(t,-1);while(P.meta.log[dayKey(t)]){n++;t=addDays(t,-1)}return n}
+const subjOf=id=>subjects.find(s=>s.id===id)||{id,name:id,group:'GS',icon:'book'};
+const decksOf=sid=>decks.filter(d=>d.subject===sid);
+const mapOf=dk=>safeImg((dk.cards.find(x=>/-map$/.test(x.id))||{}).aimg);
+const isBm=cid=>{const b=P.meta.bm[cid];return !!(b&&b[0])};
+const bmCount=()=>Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]).length;
+
+/* ---------- navigation ---------- */
+let tab='home',stack=[];
+const TABS=[['home','Home','home'],['topics','Topics','topics'],['flash','Flashcards','cards'],['progress','Progress','chart']];
+$('#tabs').innerHTML='<div class="in">'+TABS.map(([id,n,i])=>`<button data-tab="${id}" aria-selected="false" type="button">${ic(i)}${n}</button>`).join('')+'</div>';
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){stack=[];go(b.dataset.tab)}};
+function go(v,arg,push){if(push)stack.push([tab,cur.arg]);tab=v;cur.arg=arg;render();scrollTo(0,0)}
+const cur={arg:null};
+function backNav(){const p=stack.pop();if(p){tab=p[0];cur.arg=p[1];render()}}
+$('#back').onclick=backNav;
+function setTitle(t,back){$('#ttl').textContent=t;$('#back').classList.toggle('hidden',!back)}
+function render(){
+ const root=['home','topics','flash','progress'].includes(tab)?tab:({subject:'topics',read:'topics',bm:'flash',settings:'progress'})[tab];
+ document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===root));
+ const V={home:vHome,topics:vTopics,subject:vSubject,flash:vFlash,progress:vProgress,read:vRead,bm:vBm,settings:vSettings}[tab]||vHome;
+ $('#main').innerHTML=V(cur.arg);
+ if(tab==='settings')renderSyncBox();
+}
+
+/* ---------- views ---------- */
+function daysToExam(){const e=P.meta.settings.exam;if(!e)return null;const t=new Date(e+'T00:00:00').getTime();return Math.ceil((t-Date.now())/DAY)}
+function vHome(){
+ setTitle('OSSC CGL Prep');
+ const all=countsFor(decks.map(d=>d.id)),done=P.meta.log[dayKey()]||0,goal=P.meta.settings.goal||50,sk=streak(),de=daysToExam();
+ const gs=subjects.filter(s=>s.group==='GS'),cs=subjects.filter(s=>s.group==='Computer');
+ const rec=decks.map(d=>[d,deckCounts(d.id)]).filter(([,c])=>c.l+c.d>0).sort((a,b)=>(b[1].l+b[1].d)-(a[1].l+a[1].d)).slice(0,3);
+ return `<div class="hero"><svg class="art" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1">${IP.temple}</svg><h2>Hi, Aspirant!</h2><p>Stay consistent. Crack OSSC CGL.</p>${de!=null?`<p style="margin-top:12px"><span class="pill">${de>0?de+' days':'Exam day'}</span> to your exam</p>`:''}</div>
+ <div class="grid2"><div class="card streak" style="margin:0"><div class="f">${ic('flame')}</div><div><small class="note">Study streak</small><br><b>${sk}</b> ${sk===1?'day':'days'}</div></div>
+ <div class="card streak" style="margin:0"><div class="f" style="background:var(--tealbg);color:var(--teal)">${ic('target')}</div><div><small class="note">Today's goal</small><br><b>${done}</b> / ${goal}</div></div></div>
+ <div class="sec"><h3>Today's plan</h3><small>${new Date().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}</small></div>
+ <div class="card"><div class="grid2" style="margin-bottom:14px"><div class="stat"><b style="color:var(--teal)">${all.l+all.d}</b><span>cards to revise</span></div><div class="stat"><b style="color:var(--blue)">${all.n}</b><span>new cards for today</span></div></div>
+ <button class="prim wide" data-act="studyall" type="button" ${all.due?'':'disabled'}>${all.due?'Start revision':'All revised for today'}</button></div>
+ <button class="wtile" style="background:var(--navy);color:#fff" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small style="color:#cfe0ee">${bmCount()?bmCount()+' weak cards saved for extra revision':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
+ <div class="sec"><h3>Quick access: General Studies</h3></div>
+ <div class="grid3">${gs.map(s=>{const n=decksOf(s.id).reduce((a,d)=>a+d.cards.length,0);return `<button class="tile" data-subj="${esc(s.id)}" type="button">${ic(s.icon)}${esc(s.name)}<small>${n?n+' cards':'Add notes'}</small></button>`}).join('')}</div>
+ ${cs.length?`<button class="wtile" data-act="computer" type="button">${ic('monitor')}<div><b>Computer</b><small>${cs.map(s=>esc(s.name)).join(', ')}</small></div>${ic('chev')}</button>`:''}
+ ${rec.length?`<div class="sec"><h3>Recommended to review</h3></div><div class="group">${rec.map(([d,c])=>`<button class="li" data-study="${esc(d.id)}" type="button"><span class="ic">${ic(subjOf(d.subject).icon)}</span><span class="tx"><b>${esc(d.name)}</b><small>${c.l+c.d} due</small></span>${ic('chev','i chev')}</button>`).join('')}</div>`:''}`;
+}
+function subjRow(s){const ds=decksOf(s.id),n=ds.reduce((a,d)=>a+d.cards.length,0);return `<button class="li" data-subj="${esc(s.id)}" type="button"><span class="ic">${ic(s.icon)}</span><span class="tx"><b>${esc(s.name)}</b><small>${esc(s.desc||'')}${n?' · '+n+' cards':''}</small></span>${ic('chev','i chev')}</button>`}
+function vTopics(focus){
+ setTitle('Topic map');
+ const g=[['GS','General Studies (GS)','book'],['Computer','Computer','monitor']];
+ return `<p class="note" style="margin-top:0">Explore the syllabus topic by topic.</p>`+g.map(([k,n,i])=>{const ss=subjects.filter(s=>s.group===k);return ss.length?`<div class="group" id="g-${k}"><div class="gh">${ic(i)}${n}</div>${ss.map(subjRow).join('')}</div>`:''}).join('');
+}
+function deckBlock(d){
+ const c=deckCounts(d.id),pct=c.total?Math.round(c.learned/c.total*100):0,mp=mapOf(d),due=c.n+c.l+c.d;
+ return `<div class="deck"><button class="hd" data-study="${esc(d.id)}" type="button"><div><h4>${esc(d.name)}</h4><small>${c.total} cards · ${pct}% learned</small></div><span class="cnt"><span class="n">${c.n}</span><span class="l">${c.l}</span><span class="d">${c.d}</span></span></button>
+ <div class="bar"><b style="width:${pct}%"></b></div>
+ <div class="acts"><button class="prim" data-study="${esc(d.id)}" type="button" ${due?'':'disabled'}>${ic('cards')}Study</button>${mp?`<button class="btn" data-map="${esc(mp)}" type="button">${ic('map')}Mind map</button>`:''}<button class="btn" data-read="${esc(d.id)}" type="button">${ic('list')}Quick read</button></div></div>`;
+}
+function vSubject(sid){
+ const s=subjOf(sid),ds=decksOf(sid);setTitle(s.name,true);
+ const c=countsFor(ds.map(d=>d.id));
+ return `<div class="hero"><svg class="art" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1">${IP[s.icon]||IP.book}</svg><h2>${esc(s.name)}</h2><p>${esc(s.desc||'')}</p>${ds.length?`<p style="margin-top:12px">${ds.length} decks · ${c.total} cards · ${c.total?Math.round(c.learned/c.total*100):0}% learned</p>`:''}</div>
+ ${ds.length?`${ds.length>1?`<button class="sun wide" data-studysubj="${esc(sid)}" type="button" ${c.due?'':'disabled'} style="margin-bottom:14px">${c.due?'Study all '+esc(s.name)+' ('+c.due+')':'Nothing due right now'}</button>`:''}${ds.map(deckBlock).join('')}<p class="note">Blue is new, red is learning, green is due for review.</p>`
+ :`<div class="card empty">${ic('file')}<p><b>No cards here yet.</b></p><p>Send your ${esc(s.name)} PDFs or notes and they'll be turned into flashcards, picture cards and quick-read lists here.</p></div>`}`;
+}
+function vFlash(){
+ setTitle('Flashcards');
+ const all=countsFor(decks.map(d=>d.id)),bm=bmCount();
+ const groups=subjects.map(s=>[s,decksOf(s.id)]).filter(([,d])=>d.length);
+ return `<div class="hero"><svg class="art" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1">${IP.cards}</svg><h2>Flashcard study</h2><p>Quick, effective revision with spaced repetition.</p></div>
+ <button class="prim wide" data-act="studyall" type="button" ${all.due?'':'disabled'}>${all.due?'Study all due ('+all.due+')':'All revised for today'}</button>
+ <button class="wtile" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small>${bm?bm+' weak cards saved':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
+ <div class="sec"><h3>Choose a deck</h3><small>${decks.length} decks</small></div>
+ ${groups.map(([s,ds])=>`<div class="sec" style="margin-top:8px"><h3 style="font-size:16px;display:flex;gap:8px;align-items:center">${ic(s.icon)}${esc(s.name)}</h3></div>${ds.map(deckBlock).join('')}`).join('')}`;
+}
+function vBm(){
+ setTitle('Bookmarked cards',true);
+ const ids=Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]);
+ if(!ids.length)return `<div class="card empty">${ic('bookmark')}<p>No bookmarks yet. Tap Bookmark on any card while studying to save it here.</p></div>`;
+ return `<button class="prim wide" data-act="studybm" type="button">Revise ${ids.length} bookmarked cards</button><div class="card list" style="margin-top:14px">${ids.map(cid=>{const {card,deck}=cardMap[cid];return `<div class="it"><div class="q">${fmt(card.q)}</div><div class="a">${card.a?fmt(card.a):'Answer is a picture'}</div><small>${esc(deckMap[deck].name)}</small></div>`}).join('')}</div>`;
+}
+function statusText(cid){const st=stOf(cid);if(!st||st.s===0)return'New';if(st.s!==2)return'Learning';return'Next review '+fmtDate(st.d)}
+let readQ='';
+function vRead(did){
+ if(did==='__search'){setTitle('Search cards',true);return `<input id="q" type="search" placeholder="Search questions and answers" autocomplete="off" value="${esc(readQ)}"><p class="note" id="bcount"></p><div class="card list" id="blist"></div>`}
+ const d=deckMap[did];setTitle(d.name,true);
+ const short=d.cards.filter(c=>c.a&&c.a.length<=60),long=d.cards.filter(c=>!(c.a&&c.a.length<=60)&&c.a);
+ return `<div class="row" style="margin-bottom:12px"><span class="chip">${ic('list')}Quick read</span><span class="note">${d.cards.length} cards</span></div>
+ ${short.length?`<div class="card" style="padding:0;overflow:hidden"><table class="qr"><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody>${short.map(c=>`<tr><td>${fmt(c.q)}</td><td>${fmt(c.a)}</td></tr>`).join('')}</tbody></table></div>`:''}
+ ${long.length?`<div class="sec"><h3>One-line notes</h3></div><div class="card list">${long.map(c=>`<div class="it"><div class="q">${fmt(c.q)}</div><div class="a">${fmt(c.a)}</div></div>`).join('')}</div>`:''}`;
+}
+function renderSearch(){
+ const q=readQ.trim().toLowerCase(),all=[];
+ for(const dk of decks)for(const c of dk.cards)if(!q||(c.q+' '+c.a+' '+dk.name).toLowerCase().includes(q))all.push([dk,c]);
+ $('#bcount').textContent=all.length+(all.length===1?' card':' cards')+(all.length>200?', showing the first 200':'');
+ $('#blist').innerHTML=all.slice(0,200).map(([dk,c])=>`<div class="it"><div class="q">${fmt(c.q)}</div><div class="a">${c.a?fmt(c.a):'Answer is a picture'}</div><small>${esc(dk.name)} · ${esc(statusText(c.id))}</small></div>`).join('')||'<p class="note">No cards match.</p>';
+}
+
+/* ---------- progress ---------- */
+function vProgress(){
+ setTitle('Progress');
+ let seen=0,mature=0,total=0,reps=0,laps=0,young=0;const fs={},lapsed=[];
+ for(const d of decks){const o=fs[d.subject]||(fs[d.subject]=[0,0,0]);let dl=0;
+  for(const c of d.cards){total++;o[2]++;const st=(P.prog[d.id]||{})[c.id];if(st&&st.s){seen++;o[1]++;if(st.s===2&&st.i>=21){mature++;o[0]++}else if(st.s===2)young++;reps+=st.r||0;laps+=st.l||0;dl+=st.l||0}}
+  if(dl)lapsed.push([d,dl])}
+ lapsed.sort((a,b)=>b[1]-a[1]);
+ const ret=reps?Math.max(0,Math.round((1-laps/reps)*100)):0,today=P.meta.log[dayKey()]||0,goal=P.meta.settings.goal||50;
+ let wk=0;for(let i=0;i<7;i++)wk+=P.meta.log[dayKey(addDays(dayStart(),-i))]||0;
+ const heat=[];const t=dayStart();for(let i=13;i>=0;i--){const d=addDays(t,-i);heat.push([d,P.meta.log[dayKey(d)]||0])}
+ const mx=Math.max(1,...heat.map(h=>h[1]));
+ const rec=decks.map(d=>[d,deckCounts(d.id)]).filter(([,c])=>c.l+c.d>0).sort((a,b)=>(b[1].l+b[1].d)-(a[1].l+a[1].d)).slice(0,3);
+ const bars=Object.entries(fs).filter(([,v])=>v[2]);
+ const due7=[];for(let i=1;i<=7;i++){const a=addDays(t,i),b=addDays(t,i+1);let n=0;for(const d of decks)for(const c of d.cards){const st=(P.prog[d.id]||{})[c.id];if(st&&st.s===2&&st.d>=a&&st.d<b)n++}due7.push([a,n])}
+ const mx7=Math.max(1,...due7.map(x=>x[1]));
+ return `<div class="card"><div class="row" style="gap:18px;flex-wrap:nowrap"><div class="ring" style="--p:${Math.min(100,Math.round(today/goal*100))}"><div><b>${today}</b><small>of ${goal} today</small></div></div><div style="flex:1"><h3 style="font-size:17px;margin-bottom:8px">${ic('trophy')} Your revision</h3><div class="kv"><span>This week</span><b>${wk}</b><span>Streak</span><b>${streak()} ${streak()===1?'day':'days'}</b><span>Recall rate</span><b>${reps?ret+'%':'–'}</b></div></div></div></div>
+ <div class="grid2"><div class="card" style="margin:0"><h4 style="display:flex;gap:6px;align-items:center;color:var(--red)">${ic('target')}Weak areas</h4><ul class="weak note" style="padding-left:18px;margin:8px 0 0">${lapsed.length?lapsed.slice(0,4).map(([d,l])=>`<li>${esc(d.name)} (forgot ${l}×)</li>`).join(''):'<li>None yet. Cards you forget will show here.</li>'}</ul></div>
+ <div class="card" style="margin:0"><h4 style="display:flex;gap:6px;align-items:center;color:var(--teal)">${ic('cards')}Cards</h4><div class="kv" style="margin-top:8px;font-size:14px"><span>Started</span><b>${seen}/${total}</b><span>Learning</span><b>${young}</b><span>Mature</span><b>${mature}</b></div></div></div>
+ <div class="card" style="margin-top:14px"><h4 style="margin-bottom:6px">Progress by subject <span class="note">(cards started)</span></h4>${bars.map(([s,[m,sn,n]])=>`<div class="hbar"><span>${esc(subjOf(s).name)}</span><div class="tr"><i style="width:${sn/n*100}%"></i></div><b>${Math.round(sn/n*100)}%</b></div>`).join('')}</div>
+ <div class="card"><h4 style="margin-bottom:10px">${ic('calendar')} Revision heatmap <span class="note">(last 14 days)</span></h4><div class="heat">${heat.map(([d,n])=>`<i title="${n} cards" style="${n?`background:color-mix(in srgb,var(--teal) ${25+75*n/mx}%,transparent)`:''}"></i>`).join('')}${heat.map(([d])=>`<span>${'SMTWTFS'[new Date(d).getDay()]}</span>`).join('')}</div></div>
+ <div class="card"><h4 style="margin-bottom:6px">Coming up <span class="note">(reviews due, next 7 days)</span></h4>${due7.map(([d,n])=>`<div class="hbar"><span>${new Date(d).toLocaleDateString(undefined,{weekday:'short',day:'numeric'})}</span><div class="tr"><i style="width:${n/mx7*100}%;background:var(--sun)"></i></div><b>${n}</b></div>`).join('')}</div>
+ ${rec.length?`<div class="sec"><h3>Recommended decks to review</h3></div><div class="group">${rec.map(([d,c])=>`<button class="li" data-study="${esc(d.id)}" type="button"><span class="ic">${ic('book')}</span><span class="tx"><b>${esc(d.name)}</b></span><span class="chip y">${c.l+c.d} due</span>${ic('chev','i chev')}</button>`).join('')}</div>`:''}
+ <button class="wtile" data-go="settings" type="button">${ic('gear')}<div><b>Settings, sync and backup</b><small>Daily goal, exam date, GitHub sync, backup file</small></div>${ic('chev')}</button>
+ <button class="wtile" data-read="__search" type="button">${ic('list')}<div><b>Search all cards</b><small>Find any fact in your decks</small></div>${ic('chev')}</button>`;
+}
+function vSettings(){
+ setTitle('Settings',true);
+ const s=P.meta.settings,total=decks.reduce((a,d)=>a+d.cards.length,0);
+ return `<div class="card"><h3 style="font-size:18px;margin-bottom:10px">Daily targets</h3>
+ <div class="grid2"><div><label for="goal">Daily goal (cards)</label><input id="goal" type="number" min="1" max="1000" inputmode="numeric" value="${s.goal||50}"></div><div><label for="exam">Exam date</label><input id="exam" type="date" value="${esc(s.exam||'')}"></div>
+ <div><label for="newPerDay">New cards per deck</label><input id="newPerDay" type="number" min="0" max="500" inputmode="numeric" value="${s.newPerDay}"></div><div><label for="newTotal">New cards in total</label><input id="newTotal" type="number" min="0" max="1000" inputmode="numeric" value="${s.newTotal??40}"></div></div>
+ <button class="prim" id="saveSet" type="button" style="margin-top:12px">Save</button><p class="note" style="margin-bottom:0">Reviews of cards you've already seen are never limited.</p></div>
+ <div class="card" id="syncBox"><h3 style="font-size:18px;margin-bottom:8px">${ic('cloud')} Cloud sync with GitHub</h3>
+  <div id="ghOff"><p class="note" style="margin-top:0">Saves your progress and bookmarks to a private gist in your GitHub account, so clearing your phone never loses them.</p>
+   <ol class="note" style="padding-left:20px"><li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=OSSC%20flashcards" target="_blank" rel="noopener">Open GitHub's token page</a>. Only the gist box is ticked. Set Expiration to No expiration, then tap Generate token.</li><li>Copy the token and save it in your iPhone Passwords or Notes.</li><li>Paste it here and tap Connect.</li></ol>
+   <label for="ghToken">GitHub token</label><div class="row"><input id="ghToken" type="password" autocomplete="off" placeholder="ghp_…" style="flex:1"><button class="prim" id="ghConnect" type="button">Connect</button></div></div>
+  <div id="ghOn" class="hidden"><p class="note" style="margin-top:0" id="syncState"></p><div class="row"><button class="btn" id="ghSyncNow" type="button">Sync now</button><button class="btn" id="ghOff2" type="button">Turn off on this phone</button></div></div></div>
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Backup file</h3><p class="note" style="margin-top:0">An extra copy of your progress, saved to Files or iCloud Drive.</p>
+  <div class="row"><button class="btn" id="exp" type="button">Save backup</button><button class="btn" id="copy" type="button">Copy backup</button><label class="btn" style="display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;margin:0;cursor:pointer">Restore from file<input id="imp" type="file" accept=".json,application/json,text/plain" class="hidden"></label></div>
+  <details style="margin-top:12px"><summary>Paste a backup instead</summary><textarea id="paste" rows="4" style="margin-top:8px"></textarea><button class="btn" id="pasteGo" type="button" style="margin-top:8px">Restore pasted backup</button></details></div>
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">App version 3.</p></div>`;
+}
+
+/* ---------- study screen ---------- */
+function startStudy(ids,title,only){
+ Q=buildQueue(ids,only);if(!Q.total&&!only){toast('Nothing due here right now.');Q=null;return}
+ $('#study').classList.remove('hidden');
+ $('#sname').textContent=title||(ids.length===1?deckMap[ids[0]].name:ids.length===decks.length?'All decks':subjOf(deckMap[ids[0]].subject).name);
+ next();
+}
+function endStudy(){Q=null;$('#study').classList.add('hidden');render();if(changed())syncSoon(0)}
+function sprog(){const n=Q.count,t=Math.max(Q.total,n);$('#sprog').innerHTML=`<div class="bar"><b style="width:${t?n/t*100:0}%"></b></div><span>${n} / ${t}</span><span class="cnt" style="font-size:13px"><span class="n">${Q.N.length}</span><span class="l">${Q.L.filter(c=>stOf(c).d<=Date.now()+20*MIN).length}</span><span class="d">${Q.R.length}</span></span>`}
+function next(){
+ Q.cur=pick();Q.shown=false;sprog();$('#undo').disabled=!Q.undo;
+ if(!Q.cur){
+  const now=Date.now(),later=Q.L.map(stOf).filter(Boolean).sort((a,b)=>a.d-b.d)[0];
+  $('#face').innerHTML=`<div class="done"><span class="chip">${ic('check2')}Session complete</span><h2>Done for now</h2><p>${esc(String(P.meta.log[dayKey()]||0))} cards reviewed today.</p>${later?`<p class="note">${Q.L.length} learning ${Q.L.length===1?'card comes':'cards come'} back in about ${Math.max(1,Math.round((later.d-now)/MIN))} min.</p>`:''}</div>`;
+  $('#act').innerHTML=`<button class="prim wide" id="fin" type="button">Back</button>`;return}
+ renderCard();
+}
+function renderCard(){
+ const {card,deck}=cardMap[Q.cur],dk=deckMap[deck],st=stOf(Q.cur),s=subjOf(dk.subject);
+ const img=safeImg(card.img),aimg=safeImg(card.aimg),mp=mapOf(dk);
+ let h=`<div class="fcard" id="fcard"><div class="row" style="justify-content:space-between"><span class="chip">${ic(s.icon)}${esc(s.name)}</span>${!st||st.s===0?'<span class="chip y">New</span>':Q.shown?'<span class="chip y">Answer</span>':''}</div><div class="note" style="margin-top:6px">${esc(dk.name)}</div><div class="q">${fmt(card.q)}</div>${img?`<img src="${esc(img)}" alt="">`:''}`;
+ if(Q.shown){h+=`<hr>${card.a?`<div class="a">${fmt(card.a)}</div>`:''}${aimg?`<img src="${esc(aimg)}" alt="">`:''}`;
+  if(card.exp)h+=`<div class="xbox e"><b>${ic('check')}Explanation</b>${fmt(card.exp)}</div>`;
+  if(card.mnemonic)h+=`<div class="xbox m"><b>${ic('zap')}Mnemonic</b>${fmt(card.mnemonic)}</div>`;
+  if(card.oneliner)h+=`<div class="xbox o"><b>${ic('target')}One-liner revision</b>${fmt(card.oneliner)}</div>`;
+  h+=`<div class="fbar"><button type="button" data-f="bm" class="${isBm(Q.cur)?'on':''}">${ic('bookmark')}${isBm(Q.cur)?'Bookmarked':'Bookmark'}</button><button type="button" data-f="say">${ic('volume')}Listen</button>${mp?`<button type="button" data-f="map" data-m="${esc(mp)}">${ic('map')}Mind map</button>`:''}</div>`}
+ h+='</div>';
+ if(Q.shown)h+='<p class="hint">Swipe left for Again, right for Good</p>';
+ $('#face').innerHTML=h;
+ if(!Q.shown){$('#act').innerHTML=`<button class="dark wide" id="reveal" type="button">Show answer</button>`;return}
+ const now=Date.now(),G=[['Again','again'],['Hard','hard'],['Good','check'],['Easy','check2']];
+ $('#act').innerHTML=`<div class="grades">${G.map(([n,i],k)=>`<button class="g${k+1}" data-g="${k+1}" type="button">${ic(i)}${n}<small>${ivText(schedule(st,k+1,now,true),now)}</small></button>`).join('')}</div>`;
+}
+function answer(g){
+ if(!Q||!Q.cur||!Q.shown)return;
+ const cid=Q.cur,{deck}=cardMap[cid],now=Date.now(),prev=stOf(cid);
+ const wasNew=!prev||prev.s===0;
+ const ns=schedule(prev,g,now,false);
+ Q.undo={cid,prev,wasNew,L:[...Q.L],R:[...Q.R],N:[...Q.N],count:Q.count};
+ (P.prog[deck]||(P.prog[deck]={}))[cid]=ns;
+ const k=dayKey(now);P.meta.log[k]=(P.meta.log[k]||0)+1;
+ if(wasNew&&!Q.cram){const m=P.meta.nw[k]||(P.meta.nw[k]={});m[deck]=(m[deck]||0)+1}
+ Q.R=Q.R.filter(c=>c!==cid);Q.N=Q.N.filter(c=>c!==cid);Q.L=Q.L.filter(c=>c!==cid);
+ if(ns.s!==2&&ns.d<addDays(dayStart(now),1))Q.L.push(cid);
+ Q.count++;flushSoon();next();
+}
+function undo(){
+ if(!Q||!Q.undo)return;const u=Q.undo,{deck}=cardMap[u.cid],now=Date.now(),k=dayKey(now);
+ P.prog[deck][u.cid]=u.prev?{...u.prev,t:now}:{s:0,e:2.5,i:0,r:0,l:0,k:0,t:now};
+ P.meta.log[k]=Math.max(0,(P.meta.log[k]||1)-1);
+ if(u.wasNew&&!Q.cram&&P.meta.nw[k])P.meta.nw[k][deck]=Math.max(0,(P.meta.nw[k][deck]||1)-1);
+ Object.assign(Q,{L:u.L,R:u.R,N:u.N,count:u.count,undo:null});
+ Q.cur=u.cid;Q.shown=false;sprog();$('#undo').disabled=true;renderCard();flushSoon();
+}
+function toggleBm(cid){const on=!isBm(cid);P.meta.bm[cid]=[on?1:0,Date.now()];flushSoon(1500);return on}
+function say(cid){try{const {card}=cardMap[cid];speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(card.q+'. '+(card.a||''));u.lang='en-IN';u.rate=.95;speechSynthesis.speak(u)}catch(e){toast('Listening is not available on this device.')}}
+
+/* ---------- cloud sync (private GitHub gist) ---------- */
+const GKEY='ossc-gh-sync',GFILE='ossc-progress.json',GDESC='OSSC CGL flashcards progress (keep this, the app syncs to it)';
+let gh=null;try{gh=JSON.parse(localStorage.getItem(GKEY)||'null')}catch(e){}
+const saveGh=()=>{try{gh?localStorage.setItem(GKEY,JSON.stringify(gh)):localStorage.removeItem(GKEY)}catch(e){}};
+let syncS='local',syncing=false,syncAgain=false,syncT=null,lastPull=0;
+const SYNC={local:'Not synced',saving:'Syncing…',synced:'Synced',slow:'Offline, saved here',error:'Sync needs attention'};
+function setSync(s){syncS=s;const b=$('#sync');b.dataset.s=s;b.querySelector('span').textContent=SYNC[s];if(tab==='settings')renderSyncBox()}
+$('#sync').onclick=()=>{if(syncS==='local'||syncS==='error'){stack=[['progress',null]];go('settings');setTimeout(()=>$('#syncBox')?.scrollIntoView({behavior:'smooth'}),50)}else toast({saving:'Saving your progress to GitHub…',synced:'All progress is saved to your GitHub account.',slow:'Can\'t reach GitHub right now. Answers are kept on this phone and will sync when you are back online.'}[syncS])};
+async function ghApi(path,opt={}){
+ const r=await fetch('https://api.github.com'+path,{...opt,cache:'no-store',headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+gh.token,...(opt.body?{'Content-Type':'application/json'}:{})}});
+ if(r.status===401||r.status===403||r.status===404&&path.startsWith('/gists/')){const e=new Error('auth '+r.status);e.auth=r.status!==404;e.gone=r.status===404;throw e}
+ if(!r.ok)throw new Error('http '+r.status);return r.status===204?null:r.json();
+}
+async function findGist(){for(let pg=1;pg<=10;pg++){const l=await ghApi('/gists?per_page=100&page='+pg);const g=l.find(g=>g.files&&g.files[GFILE]);if(g)return g.id;if(l.length<100)break}return null}
+function mergeIn(r){
+ let newer=false;
+ for(const[deck,cards]of Object.entries(r.prog||{})){const mine=P.prog[deck]||(P.prog[deck]={});
+  for(const[cid,st]of Object.entries(cards||{})){if(!st||typeof st!=='object')continue;const l=mine[cid];
+   if(!l||(st.t||0)>(l.t||0))mine[cid]={...st};else if((l.t||0)>(st.t||0))newer=true}}
+ for(const[deck,cards]of Object.entries(P.prog))for(const cid of Object.keys(cards))if(!(r.prog&&r.prog[deck]&&r.prog[deck][cid]))newer=true;
+ const m=r.meta||{};
+ if(m.settings&&(m.settings.st||0)>(P.meta.settings.st||0))P.meta.settings=Object.assign({},P.meta.settings,m.settings);else if((P.meta.settings.st||0)>((m.settings||{}).st||0))newer=true;
+ for(const[k,v]of Object.entries(m.log||{}))if(typeof v==='number'){if(v>(P.meta.log[k]||0))P.meta.log[k]=v;else if(v<(P.meta.log[k]||0))newer=true}
+ for(const k of Object.keys(P.meta.log))if(!(m.log&&k in m.log))newer=true;
+ for(const[k,o]of Object.entries(m.nw||{})){const mine=P.meta.nw[k]||(P.meta.nw[k]={});for(const[d,v]of Object.entries(o||{}))if(typeof v==='number'&&v>(mine[d]||0))mine[d]=v}
+ for(const[cid,v]of Object.entries(m.bm||{})){if(!Array.isArray(v))continue;const l=P.meta.bm[cid];if(!l||v[1]>l[1])P.meta.bm[cid]=v;else if(l[1]>v[1])newer=true}
+ for(const cid of Object.keys(P.meta.bm))if(!(m.bm&&cid in m.bm))newer=true;
+ const ids=new Set(P.meta.qz.map(a=>a.id));let addq=false;for(const a of m.qz||[])if(a&&a.id&&!ids.has(a.id)){P.meta.qz.push(a);addq=true}
+ if(addq)P.meta.qz.sort((a,b)=>a.t-b.t);
+ const rid=new Set((m.qz||[]).map(a=>a&&a.id));if(P.meta.qz.some(a=>!rid.has(a.id)))newer=true;
+ return newer;
+}
+const addDaysKey=n=>dayKey(addDays(dayStart(),n));
+function pruneNw(){for(const d of Object.keys(P.meta.nw))if(d<addDaysKey(-3))delete P.meta.nw[d]}
+const changed=()=>(P.ver||0)!==(P.syncedVer||0);
+function flushSoon(ms=3000){P.ver=(P.ver||0)+1;saveLocal();syncSoon(ms)}
+function syncSoon(ms=3000){clearTimeout(syncT);syncT=setTimeout(sync,ms)}
+async function sync(){
+ if(!gh||!gh.token){setSync('local');return}
+ if(syncing){syncAgain=true;return}
+ syncing=true;setSync('saving');
+ try{
+  if(!gh.gist){gh.gist=await findGist();saveGh()}
+  let need=changed();
+  if(gh.gist){
+   const g=await ghApi('/gists/'+gh.gist),f=g.files&&g.files[GFILE];let remote=null;
+   try{remote=JSON.parse(f&&f.content||'null')}catch(e){}
+   if(remote&&remote.prog){if(mergeIn(remote))need=true}else need=true;
+   lastPull=Date.now();saveLocal();if(!Q)render();
+  }else need=true;
+  if(need){
+   const sent=P.ver||0;pruneNw();
+   const files={[GFILE]:{content:backup()}};
+   if(gh.gist)await ghApi('/gists/'+gh.gist,{method:'PATCH',body:JSON.stringify({files})});
+   else{const g=await ghApi('/gists',{method:'POST',body:JSON.stringify({description:GDESC,public:false,files})});gh.gist=g.id}
+   P.syncedVer=sent;saveLocal();
+  }
+  gh.last=Date.now();gh.err=null;saveGh();setSync(changed()?'saving':'synced');if(changed())syncAgain=true;
+ }catch(e){
+  if(e.gone){gh.gist=null;saveGh();syncAgain=true}
+  else if(e.auth){gh.err='GitHub refused the token. It may have expired or lack the gist permission.';saveGh();setSync('error')}
+  else{setSync('slow');syncSoon(30000)}
+ }finally{syncing=false;if(syncAgain){syncAgain=false;syncSoon(800)}}
+}
+function renderSyncBox(){
+ if(!$('#syncBox'))return;const on=gh&&gh.token,b=$('#syncState');
+ $('#ghOn').classList.toggle('hidden',!on);$('#ghOff').classList.toggle('hidden',!!on);
+ if(on)b.textContent=(gh.err?gh.err+' ':'')+(gh.last?'Last synced '+new Date(gh.last).toLocaleString(undefined,{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})+'.':'Not synced yet.');
+}
+async function ghConnect(){const t=$('#ghToken').value.trim();if(!/^(gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}$/.test(t)){toast('That doesn\'t look like a GitHub token. It starts with ghp_ or github_pat_.');return}
+ gh={token:t,gist:null};$('#ghToken').value='';saveGh();renderSyncBox();
+ try{await ghApi('/gists?per_page=1')}catch(e){gh=null;saveGh();renderSyncBox();toast(e.auth?'GitHub refused this token. Make sure it has the gist permission.':'Couldn\'t reach GitHub. Check your internet and try again.');return}
+ toast('Connected. Your progress will sync to GitHub.');sync()}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){saveLocal();if(changed())sync()}else{if(!Q)render();if(Date.now()-lastPull>30000)sync()}});
+addEventListener('online',()=>sync());
+
+/* ---------- backup ---------- */
+const backup=()=>JSON.stringify({app:'ossc-cgl-cards',v:1,at:new Date().toISOString(),prog:P.prog,meta:P.meta});
+function restore(txt){
+ let j;try{j=JSON.parse(txt)}catch(e){toast('That file is not a valid backup.');return}
+ if(!j||j.app!=='ossc-cgl-cards'||!j.prog){toast('That file is not a backup from this app.');return}
+ const before=JSON.stringify(P.prog);mergeIn(j);flushSoon(100);render();
+ toast(JSON.stringify(P.prog)!==before?'Backup restored.':'Your current progress is already newer than this backup.');
+}
+async function exportFile(){
+ const name='ossc-cards-backup-'+dayKey()+'.json',file=new File([backup()],name,{type:'application/json'});
+ try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});return}}catch(e){if(e&&e.name==='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);toast('Backup file saved.')}
+let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.add('hidden'),3500)}
+
+/* ---------- events ---------- */
+function openZoom(src){const z=$('#zoom');$('#zimg').src=src;z.classList.remove('hidden');z.classList.remove('fit');z.scrollTo(0,0)}
+$('#zclose').onclick=()=>$('#zoom').classList.add('hidden');
+$('#zfit').onclick=()=>$('#zoom').classList.toggle('fit');
+$('#main').addEventListener('click',e=>{
+ const t=e.target.closest('button,[data-subj]');if(!t)return;const ds=t.dataset;
+ if(ds.subj){go('subject',ds.subj,true)}
+ else if(ds.study){startStudy([ds.study])}
+ else if(ds.studysubj){startStudy(decksOf(ds.studysubj).map(d=>d.id))}
+ else if(ds.map){openZoom(ds.map)}
+ else if(ds.read){go('read',ds.read,true);if(ds.read==='__search')renderSearch()}
+ else if(ds.go){go(ds.go,null,true)}
+ else if(ds.act==='studyall'){startStudy(decks.map(d=>d.id))}
+ else if(ds.act==='studybm'){const ids=Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]);startStudy([...new Set(ids.map(c=>cardMap[c].deck))],'Bookmarked cards',ids)}
+ else if(ds.act==='computer'){stack=[];go('topics');setTimeout(()=>$('#g-Computer')?.scrollIntoView({behavior:'smooth'}),50)}
+ else if(t.id==='saveSet'){const n=(id,a,b,d)=>Math.max(a,Math.min(b,parseInt($('#'+id).value,10)||d));P.meta.settings={newPerDay:n('newPerDay',0,500,10),newTotal:n('newTotal',0,1000,40),goal:n('goal',1,1000,50),exam:$('#exam').value||'',st:Date.now()};flushSoon(100);toast('Saved.')}
+ else if(t.id==='ghConnect')ghConnect();
+ else if(t.id==='ghSyncNow')sync();
+ else if(t.id==='ghOff2'){gh=null;saveGh();setSync('local');renderSyncBox();toast('Sync turned off on this phone. Your saved copy on GitHub is kept.')}
+ else if(t.id==='exp')exportFile();
+ else if(t.id==='copy'){navigator.clipboard.writeText(backup()).then(()=>toast('Backup copied. Paste it into Notes or a message to yourself.'),()=>{$('#paste').value=backup();$('#paste').closest('details').open=true;toast('Copy the text in the box below.')})}
+ else if(t.id==='pasteGo')restore($('#paste').value);
+});
+$('#main').addEventListener('change',e=>{if(e.target.id==='imp'){const f=e.target.files[0];if(f)f.text().then(restore);e.target.value=''}});
+$('#main').addEventListener('input',e=>{if(e.target.id==='q'){readQ=e.target.value;renderSearch()}});
+$('#sback').onclick=endStudy;$('#undo').onclick=undo;
+$('#act').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='reveal'){Q.shown=true;renderCard()}else if(b.id==='fin')endStudy();else if(b.dataset.g)answer(+b.dataset.g)};
+$('#face').onclick=e=>{
+ const f=e.target.closest('[data-f]');if(f&&Q){if(f.dataset.f==='bm'){const on=toggleBm(Q.cur);f.classList.toggle('on',on);f.innerHTML=ic('bookmark')+(on?'Bookmarked':'Bookmark')}else if(f.dataset.f==='say')say(Q.cur);else if(f.dataset.f==='map')openZoom(f.dataset.m);return}
+ const im=e.target.closest('img');if(im&&Q&&Q.shown){openZoom(im.getAttribute('src'));return}
+ if(Q&&Q.cur&&!Q.shown){Q.shown=true;renderCard()}};
+let sx=null,sy=null;
+$('#face').addEventListener('touchstart',e=>{if(!Q||!Q.shown)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+$('#face').addEventListener('touchmove',e=>{if(sx==null)return;const dx=e.touches[0].clientX-sx,dy=e.touches[0].clientY-sy;if(Math.abs(dx)>Math.abs(dy)){const c=$('#fcard');if(c)c.style.transform=`translateX(${dx*.6}px) rotate(${dx/40}deg)`}},{passive:true});
+$('#face').addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;const c=$('#fcard');if(c)c.style.transform='';if(Math.abs(dx)>90&&Math.abs(dx)>Math.abs(dy)*1.5)answer(dx>0?3:1)});
+document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea,select'))return;
+ if(Q){if((e.key===' '||e.key==='Enter')&&Q.cur){e.preventDefault();if(!Q.shown){Q.shown=true;renderCard()}else answer(3)}else if(/^[1-4]$/.test(e.key))answer(+e.key);else if(e.key==='Escape'){if(!$('#zoom').classList.contains('hidden'))$('#zoom').classList.add('hidden');else endStudy()}}
+});
+
+/* ---------- boot ---------- */
+async function loadAll(){
+ const idx=await (await fetch('decks/index.json',{cache:'no-cache'})).json();
+ subjects=idx.subjects||[];
+ const list=await Promise.all(idx.decks.map(f=>fetch('decks/'+f,{cache:'no-cache'}).then(r=>r.json()).catch(()=>null)));
+ decks=list.filter(d=>d&&d.id&&Array.isArray(d.cards));
+ for(const dk of decks){deckMap[dk.id]=dk;for(const c of dk.cards)cardMap[c.id]={card:c,deck:dk.id};if(!subjects.some(s=>s.id===dk.subject))subjects.push({id:dk.subject,name:dk.subject,group:'GS',icon:'book'})}
+}
+loadAll().then(render).catch(()=>{$('#main').innerHTML='<div class="card empty"><p>Couldn\'t load the cards. Check your internet connection and reopen the app.</p></div>'});
+sync();
+setInterval(()=>{if(!Q&&(tab==='home'||tab==='flash'))render()},60000);
+if('serviceWorker' in navigator){
+ addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{}));
+ let had=!!navigator.serviceWorker.controller,re=false;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!re&&!Q){re=true;location.reload()}else if(had)toast('An update is ready. It will load next time you open the app.');had=true});
+}
+}

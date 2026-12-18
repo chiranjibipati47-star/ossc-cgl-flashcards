@@ -1,4 +1,83 @@
 {
+ "subjects": [
+  {
+   "id": "history",
+   "name": "History",
+   "group": "GS",
+   "icon": "landmark",
+   "desc": "Ancient, Medieval, Modern, Odisha"
+  },
+  {
+   "id": "polity",
+   "name": "Polity",
+   "group": "GS",
+   "icon": "polity",
+   "desc": "Constitution and governance"
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "group": "GS",
+   "icon": "globe",
+   "desc": "India, World, Physical, Odisha"
+  },
+  {
+   "id": "economy",
+   "name": "Economy",
+   "group": "GS",
+   "icon": "trend",
+   "desc": "Indian economy, budget, basics"
+  },
+  {
+   "id": "science",
+   "name": "Science",
+   "group": "GS",
+   "icon": "flask",
+   "desc": "Physics, Chemistry, Biology, Environment"
+  },
+  {
+   "id": "current",
+   "name": "Current Affairs",
+   "group": "GS",
+   "icon": "news",
+   "desc": "National, international, Odisha, schemes"
+  },
+  {
+   "id": "odisha",
+   "name": "Odisha GK",
+   "group": "GS",
+   "icon": "temple",
+   "desc": "History, culture, geography of Odisha"
+  },
+  {
+   "id": "computer-basics",
+   "name": "Computer Fundamentals",
+   "group": "Computer",
+   "icon": "monitor",
+   "desc": "Basics, hardware, software"
+  },
+  {
+   "id": "ms-office",
+   "name": "MS Office",
+   "group": "Computer",
+   "icon": "office",
+   "desc": "Word, Excel, PowerPoint"
+  },
+  {
+   "id": "internet",
+   "name": "Internet & Networking",
+   "group": "Computer",
+   "icon": "wifi",
+   "desc": "Internet, email, networks, security"
+  },
+  {
+   "id": "shortcuts",
+   "name": "Shortcuts & Full Forms",
+   "group": "Computer",
+   "icon": "keyboard",
+   "desc": "Keyboard shortcuts and abbreviations"
+  }
+ ],
  "decks": [
   "polity-01.json",
   "polity-02.json",

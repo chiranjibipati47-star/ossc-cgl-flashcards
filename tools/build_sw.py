@@ -2,7 +2,7 @@
 import os, json, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 files = ['./', 'index.html', 'manifest.json']
-for d in ('decks', 'img', 'icons'):
+for d in ('css', 'js', 'decks', 'img', 'icons'):
     for base, _, names in os.walk(os.path.join(ROOT, d)):
         for n in sorted(names):
             files.append(os.path.relpath(os.path.join(base, n), ROOT).replace(os.sep, '/'))
