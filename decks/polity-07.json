@@ -1,0 +1,177 @@
+{
+"id": "polity-07",
+"name": "The President (Part V)",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-07-001",
+"q": "Which Part of the Constitution deals with the Union?",
+"a": "Part V."
+},
+{
+"id": "polity-07-002",
+"q": "What are the five chapters of Part V (The Union)?",
+"a": "1. The Executive, 2. Parliament, 3. Legislative powers of the President, 4. The Union Judiciary, 5. Comptroller and Auditor-General of India."
+},
+{
+"id": "polity-07-003",
+"q": "Who is the head of the Indian Union and the first citizen of India?",
+"a": "The President of India."
+},
+{
+"id": "polity-07-004",
+"q": "What does Article 52 say?",
+"a": "There shall be a President of India."
+},
+{
+"id": "polity-07-005",
+"q": "What does Article 53 say?",
+"a": "The executive power of the Union is vested in the President, and the supreme command of the Defence Forces is also vested in the President."
+},
+{
+"id": "polity-07-006",
+"q": "What does Article 54 deal with?",
+"a": "Election of the President."
+},
+{
+"id": "polity-07-007",
+"q": "Who elects the President of India (Article 54)?",
+"a": "An electoral college of the elected members of both Houses of Parliament and of the Legislative Assemblies of the States (and of Delhi and Puducherry)."
+},
+{
+"id": "polity-07-008",
+"q": "What does Article 55 deal with?",
+"a": "The manner of election of the President."
+},
+{
+"id": "polity-07-009",
+"q": "How is the President elected?",
+"a": "Indirectly, by proportional representation by means of the single transferable vote, through secret ballot."
+},
+{
+"id": "polity-07-010",
+"q": "How many proposers and seconders does a presidential candidate need?",
+"a": "50 proposers and 50 seconders."
+},
+{
+"id": "polity-07-011",
+"q": "What is the formula for the quota needed to win the presidential election?",
+"a": "Quota = (Total valid votes ÷ (Number of candidates to be elected + 1)) + 1"
+},
+{
+"id": "polity-07-012",
+"q": "What is the formula for the value of an MLA's vote in a presidential election?",
+"a": "Total population of the State ÷ (Number of elected MLAs × 1000)"
+},
+{
+"id": "polity-07-013",
+"q": "What is the formula for the value of an MP's vote in a presidential election?",
+"a": "Total value of votes of all MLAs ÷ Total number of elected MPs"
+},
+{
+"id": "polity-07-014",
+"q": "What does Article 56 deal with?",
+"a": "Term of office of the President: five years. The President resigns by writing to the Vice-President."
+},
+{
+"id": "polity-07-015",
+"q": "To whom does the President address their resignation?",
+"a": "The Vice-President."
+},
+{
+"id": "polity-07-016",
+"q": "What does Article 57 say?",
+"a": "A President is eligible for re-election."
+},
+{
+"id": "polity-07-017",
+"q": "What does Article 58 deal with?",
+"a": "Qualifications for election as President."
+},
+{
+"id": "polity-07-018",
+"q": "What are the qualifications to become President (Article 58)?",
+"a": "Citizen of India, at least 35 years old, qualified to be elected to the Lok Sabha, and not holding any office of profit under the Union or a State government."
+},
+{
+"id": "polity-07-019",
+"q": "What is the minimum age to become President?",
+"a": "35 years"
+},
+{
+"id": "polity-07-020",
+"q": "What does Article 59 deal with?",
+"a": "Conditions of the President's office: not a member of Parliament or a State legislature, and emoluments cannot be reduced during the term."
+},
+{
+"id": "polity-07-021",
+"q": "What does Article 60 deal with?",
+"a": "Oath or affirmation by the President."
+},
+{
+"id": "polity-07-022",
+"q": "Who administers the oath to the President?",
+"a": "The Chief Justice of India, or in their absence, the senior-most available Judge of the Supreme Court."
+},
+{
+"id": "polity-07-023",
+"q": "What does Article 61 deal with?",
+"a": "Procedure for impeachment of the President."
+},
+{
+"id": "polity-07-024",
+"q": "On what ground can the President be impeached?",
+"a": "Violation of the Constitution."
+},
+{
+"id": "polity-07-025",
+"q": "What are the steps to impeach the President (Article 61)?",
+"a": "Either House can bring the charge. It needs 14 days' written notice, signed by at least 1/4 of the House's total members, and must be passed by at least 2/3 of the total membership of the House. The other House then investigates and must also pass it by 2/3."
+},
+{
+"id": "polity-07-026",
+"q": "How much written notice is needed before an impeachment resolution against the President?",
+"a": "14 days"
+},
+{
+"id": "polity-07-027",
+"q": "What does Article 62 deal with?",
+"a": "Time of holding election to fill a vacancy in the office of President."
+},
+{
+"id": "polity-07-028",
+"q": "When the President's office falls vacant by death, resignation or removal, who acts as President?",
+"a": "The Vice-President. If unavailable, the Chief Justice of India, then the senior-most Supreme Court Judge."
+},
+{
+"id": "polity-07-029",
+"q": "Within how long must an election be held if the President's office falls vacant?",
+"a": "Within 6 months. For a vacancy at the end of the term, the election must be completed before the term expires."
+},
+{
+"id": "polity-07-030",
+"q": "What does Article 72 deal with?",
+"a": "The President's power to grant pardons, reprieves, respites or remissions of punishment, or to suspend, remit or commute sentences."
+},
+{
+"id": "polity-07-031",
+"q": "Can the President pardon a death sentence?",
+"a": "Yes, under Article 72. A Governor cannot."
+},
+{
+"id": "polity-07-032",
+"q": "How is the President elected (quota and vote value formulas)?",
+"a": "",
+"aimg": "img/polity/president-election.jpg",
+"pic": 1
+},
+{
+"id": "polity-07-map",
+"q": "Recall the whole mind map: The President (Part V). Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-07.jpg",
+"pic": 1
+}
+]
+}

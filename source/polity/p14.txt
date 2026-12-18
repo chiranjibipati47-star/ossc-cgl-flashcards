@@ -1,0 +1,54 @@
+## Constitutional Bodies
+Which Article deals with the Attorney General of India? || Article 76
+Who is the highest law officer of India? || The Attorney General of India.
+Who appoints the Attorney General, and for how long? || The President. The AG holds office during the President's pleasure.
+What qualification does the Attorney General need? || Must be qualified to be appointed a judge of the Supreme Court.
+What are the duties of the Attorney General? || To advise the Government of India on legal matters, appear for the Government in the Supreme Court, and appear in High Courts when required.
+What rights does the Attorney General have in Parliament? || The right to speak and take part in proceedings of Parliament, with the privileges of an MP, but no right to vote.
+Does the Attorney General have the right of audience in all courts of India? || Yes, in all courts within the territory of India.
+Who was the first Attorney General of India? || M.C. Setalvad
+Who is the current Attorney General, as per your notes? || R. Venkataramani
+Which Articles deal with the Comptroller and Auditor General (CAG)? || Articles 148 to 151.
+Who is called the "guardian of the public purse"? || The Comptroller and Auditor General (CAG).
+What is the term of the CAG? || 6 years or until age 65, whichever is earlier. Not eligible for reappointment.
+How is the CAG removed? || In the same way as a Supreme Court judge.
+What does the CAG audit (Article 149)? || All expenditure from the Consolidated Fund of India and of the States, and the Contingency Funds, among other accounts.
+To whom does the CAG submit audit reports on Union accounts (Article 151)? || The President, who lays them before Parliament. (Reports on State accounts go to the Governor.)
+Is the CAG a single-member or multi-member body? || Single-member.
+Which Article deals with the Finance Commission? || Article 280
+What is the composition of the Finance Commission? || A Chairman and 4 other members (1 + 4), appointed by the President. Parliament sets their qualifications, and they can be reappointed.
+What kind of body is the Finance Commission? || A quasi-judicial constitutional body.
+What are the main functions of the Finance Commission? || To recommend to the President how tax proceeds are divided between Centre and States, the principles of grants-in-aid to States, and measures to boost State funds for Panchayats and Municipalities. Its advice is not binding.
+Who chaired the first Finance Commission? || K.C. Neogy
+Who chaired the 15th Finance Commission? || N.K. Singh
+Which Article deals with the Election Commission of India? || Article 324
+What does the Election Commission conduct? || Elections to Parliament, State legislatures, and the offices of President and Vice-President.
+Who appoints the Chief Election Commissioner and Election Commissioners? || The President, who also fixes the number of Election Commissioners.
+What is the term of the Chief Election Commissioner? || 6 years or until age 65, whichever is earlier.
+How is the Chief Election Commissioner removed? || In the same way as a Supreme Court judge.
+What three kinds of powers does the Election Commission have? || Administrative, advisory and quasi-judicial.
+What does Article 325 say? || No person can be excluded from the electoral roll only on grounds of religion, race, caste or sex.
+What does Article 326 say? || Elections to the Lok Sabha and State Legislative Assemblies are on the basis of adult suffrage.
+What do Articles 327 and 328 deal with? || The power of Parliament (327) and of State legislatures (328) to make laws on elections.
+What does Article 329 deal with? || Bar on interference by courts in electoral matters.
+Which Articles deal with the UPSC and State Public Service Commissions? || Articles 315 to 323.
+Who appoints members of the UPSC, a JPSC and an SPSC? || UPSC and JPSC: the President. SPSC: the Governor.
+What is the term of UPSC members? || 6 years or until age 65.
+What is the term of SPSC and JPSC members? || 6 years or until age 62.
+To whom do UPSC and SPSC members resign? || UPSC and JPSC members to the President, SPSC members to the Governor.
+Who can remove a member of a Public Service Commission, and on what grounds (Article 317)? || Only the President, for insolvency, paid employment outside duties, unsound mind, or misbehaviour.
+What does Article 320 deal with? || Functions of Public Service Commissions, such as conducting exams (UPSC holds CSE, CDS, CAPF, NDA and others).
+From which fund are the expenses of the UPSC and SPSC paid (Article 322)? || UPSC: Consolidated Fund of India. SPSC: Consolidated Fund of the State.
+To whom do the UPSC and SPSC submit annual reports (Article 323)? || UPSC to the President. SPSC (and JPSC) to the Governor.
+Which Article deals with the National Commission for Scheduled Castes? || Article 338
+Which Article deals with the National Commission for Scheduled Tribes? || Article 338A
+Which Article deals with the National Commission for Backward Classes? || Article 338B
+Which amendment separated the NCSC and NCST? || The 89th Amendment (2003).\n(Your notes say 86th Amendment; 89th is correct.)
+What is the composition of the NCSC and NCST? || A Chairman, a Vice-Chairman and 3 other members, appointed by the President.
+Which Article deals with the Inter-State Council? || Article 263
+Which Article deals with the GST Council? || Article 279A
+Which Article deals with the Special Officer for Linguistic Minorities? || Article 350B
+Which Article deals with the Backward Classes Commission? || Article 340
+Which Article deals with the Advocate General of a State? || Article 165
+Picture: Which Articles cover which constitutional bodies? || IMG:img/polity/constitutional-bodies.jpg
+Picture: What do Articles 324 to 329 cover? || IMG:img/polity/election-articles.jpg

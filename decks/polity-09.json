@@ -1,0 +1,310 @@
+{
+"id": "polity-09",
+"name": "Parliament (Articles 79–123)",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-09-001",
+"q": "What does Article 79 say about the constitution of Parliament?",
+"a": "Parliament consists of the President, the Rajya Sabha (Council of States) and the Lok Sabha (House of the People)."
+},
+{
+"id": "polity-09-002",
+"q": "What is the maximum strength of the Rajya Sabha (Article 80)?",
+"a": "250: 238 elected representatives of States and UTs, and 12 nominated by the President."
+},
+{
+"id": "polity-09-003",
+"q": "How are Rajya Sabha members elected?",
+"a": "By the elected members of State (and UT) legislatures, using proportional representation by single transferable vote."
+},
+{
+"id": "polity-09-004",
+"q": "What is the maximum strength of the Lok Sabha (Article 81)?",
+"a": "550: up to 530 from the States and up to 20 from the Union Territories."
+},
+{
+"id": "polity-09-005",
+"q": "How are Lok Sabha members elected?",
+"a": "Directly by the people, using the first-past-the-post system."
+},
+{
+"id": "polity-09-006",
+"q": "What does Article 82 deal with?",
+"a": "Readjustment (delimitation) of seats after each Census, done by the Delimitation Commission."
+},
+{
+"id": "polity-09-007",
+"q": "Until when is the number of Lok Sabha seats frozen, and by which amendment?",
+"a": "Until after the first Census after 2026, by the 84th Amendment (2001)."
+},
+{
+"id": "polity-09-008",
+"q": "What does Article 83 say about the duration of the Houses?",
+"a": "The Rajya Sabha is permanent, with 1/3 of its members retiring every 2 years. The Lok Sabha lasts 5 years unless dissolved earlier."
+},
+{
+"id": "polity-09-009",
+"q": "What are the minimum ages for membership of the Rajya Sabha and Lok Sabha (Article 84)?",
+"a": "Rajya Sabha: 30 years. Lok Sabha: 25 years. Both require Indian citizenship."
+},
+{
+"id": "polity-09-010",
+"q": "What does Article 85 deal with?",
+"a": "Sessions of Parliament. The President summons and prorogues the Houses and dissolves the Lok Sabha."
+},
+{
+"id": "polity-09-011",
+"q": "What is the maximum gap allowed between two sessions of Parliament?",
+"a": "6 months"
+},
+{
+"id": "polity-09-012",
+"q": "What does Article 86 deal with?",
+"a": "The President's right to address either House or both together, and to send messages to the Houses."
+},
+{
+"id": "polity-09-013",
+"q": "What does Article 87 deal with?",
+"a": "Special address by the President at the first session after each Lok Sabha general election and at the first session of each year."
+},
+{
+"id": "polity-09-014",
+"q": "What does Article 88 deal with?",
+"a": "Rights of Ministers and the Attorney General to speak and take part in both Houses. They cannot vote unless they are members."
+},
+{
+"id": "polity-09-015",
+"q": "Who is the Chairman of the Rajya Sabha (Article 89)?",
+"a": "The Vice-President of India. The Rajya Sabha elects its own Deputy Chairman."
+},
+{
+"id": "polity-09-016",
+"q": "What does Article 90 deal with?",
+"a": "Vacation, resignation and removal of the Deputy Chairman. The Deputy Chairman resigns to the Chairman and can be removed by an effective majority."
+},
+{
+"id": "polity-09-017",
+"q": "What does Article 91 deal with?",
+"a": "Powers of the Deputy Chairman to act as Chairman when the Chairman is absent."
+},
+{
+"id": "polity-09-018",
+"q": "What does Article 92 say about removal motions?",
+"a": "The Chairman or Deputy Chairman cannot preside while a resolution for their removal is being considered."
+},
+{
+"id": "polity-09-019",
+"q": "What does Article 93 deal with?",
+"a": "Election of the Speaker and Deputy Speaker of the Lok Sabha by its members."
+},
+{
+"id": "polity-09-020",
+"q": "By convention, which parties do the Speaker and Deputy Speaker usually come from?",
+"a": "Speaker from the ruling party, Deputy Speaker from the opposition (a convention, not a rule)."
+},
+{
+"id": "polity-09-021",
+"q": "To whom do the Speaker and Deputy Speaker submit their resignations (Article 94)?",
+"a": "To each other. Both can be removed by an effective majority of the Lok Sabha."
+},
+{
+"id": "polity-09-022",
+"q": "What does Article 95 deal with?",
+"a": "The Deputy Speaker acts as Speaker when the Speaker is absent. If both are absent, the President may appoint a presiding officer."
+},
+{
+"id": "polity-09-023",
+"q": "What does Article 96 say?",
+"a": "The Speaker or Deputy Speaker cannot preside while a resolution for their removal is being considered."
+},
+{
+"id": "polity-09-024",
+"q": "What does Article 97 deal with?",
+"a": "Salaries and allowances of the Chairman, Deputy Chairman, Speaker and Deputy Speaker, decided by Parliament."
+},
+{
+"id": "polity-09-025",
+"q": "What does Article 98 deal with?",
+"a": "The Secretariat of Parliament: each House has a separate secretariat."
+},
+{
+"id": "polity-09-026",
+"q": "What does Article 99 deal with?",
+"a": "Oath or affirmation by members, which must be taken before taking their seat."
+},
+{
+"id": "polity-09-027",
+"q": "What does Article 100 deal with?",
+"a": "Voting in the Houses and quorum. Quorum is 1/10 of the total members, and the presiding officer has a casting vote in case of a tie."
+},
+{
+"id": "polity-09-028",
+"q": "What is the quorum of a House of Parliament?",
+"a": "1/10 of the total number of members."
+},
+{
+"id": "polity-09-029",
+"q": "What does Article 101 deal with?",
+"a": "Vacation of seats: no dual membership, and a seat can be declared vacant if a member is absent for 60 days without permission."
+},
+{
+"id": "polity-09-030",
+"q": "After how many days of absence without permission can an MP's seat be declared vacant?",
+"a": "60 days"
+},
+{
+"id": "polity-09-031",
+"q": "What does Article 102 deal with?",
+"a": "Disqualification of MPs: office of profit, unsound mind, undischarged insolvency, foreign citizenship, and defection."
+},
+{
+"id": "polity-09-032",
+"q": "Who decides questions of disqualification of MPs (Article 103)?",
+"a": "The President, acting on the advice of the Election Commission."
+},
+{
+"id": "polity-09-033",
+"q": "What does Article 104 deal with?",
+"a": "Penalty for sitting or voting without being qualified: Rs. 500 per day."
+},
+{
+"id": "polity-09-034",
+"q": "What does Article 105 deal with?",
+"a": "Powers and privileges of members of Parliament, such as freedom of speech and immunity from court proceedings for what they say in Parliament."
+},
+{
+"id": "polity-09-035",
+"q": "What does Article 106 deal with?",
+"a": "Salaries and allowances of MPs, decided by Parliament."
+},
+{
+"id": "polity-09-036",
+"q": "What does Article 107 deal with?",
+"a": "Introduction and passing of bills. Bills can start in either House (except Money Bills)."
+},
+{
+"id": "polity-09-037",
+"q": "Which bills lapse when the Lok Sabha is dissolved?",
+"a": "Bills pending in the Lok Sabha lapse. Bills pending only in the Rajya Sabha (not passed by the Lok Sabha) do not."
+},
+{
+"id": "polity-09-038",
+"q": "What does Article 108 deal with?",
+"a": "Joint sitting of both Houses, summoned by the President to resolve a deadlock."
+},
+{
+"id": "polity-09-039",
+"q": "Can a joint sitting be held for a Money Bill or a Constitution Amendment Bill?",
+"a": "No. Joint sittings are only for ordinary bills."
+},
+{
+"id": "polity-09-040",
+"q": "What does Article 109 deal with?",
+"a": "Special procedure for Money Bills: they originate only in the Lok Sabha."
+},
+{
+"id": "polity-09-041",
+"q": "Within how many days must the Rajya Sabha return a Money Bill with its recommendations?",
+"a": "14 days"
+},
+{
+"id": "polity-09-042",
+"q": "What does Article 110 deal with?",
+"a": "Definition of a Money Bill: matters about taxes, borrowing, the Consolidated Fund and so on."
+},
+{
+"id": "polity-09-043",
+"q": "Who certifies whether a bill is a Money Bill?",
+"a": "The Speaker of the Lok Sabha."
+},
+{
+"id": "polity-09-044",
+"q": "What does Article 111 deal with?",
+"a": "The President's assent to bills: assent, withhold, or return for reconsideration (a Money Bill cannot be returned)."
+},
+{
+"id": "polity-09-045",
+"q": "What does Article 112 deal with?",
+"a": "The Annual Financial Statement (the Budget): estimated receipts and expenditure laid before Parliament on behalf of the President."
+},
+{
+"id": "polity-09-046",
+"q": "Is the word \"Budget\" used in the Constitution?",
+"a": "No. Article 112 calls it the \"Annual Financial Statement\"."
+},
+{
+"id": "polity-09-047",
+"q": "What does Article 113 deal with?",
+"a": "Estimates and demands for grants. Only the Lok Sabha votes on demands for grants."
+},
+{
+"id": "polity-09-048",
+"q": "What does Article 114 deal with?",
+"a": "The Appropriation Bill, needed to withdraw money from the Consolidated Fund of India."
+},
+{
+"id": "polity-09-049",
+"q": "What does Article 115 deal with?",
+"a": "Supplementary, additional or excess grants for unforeseen or extra expenses."
+},
+{
+"id": "polity-09-050",
+"q": "What does Article 116 deal with?",
+"a": "Vote on account, vote of credit and exceptional grants."
+},
+{
+"id": "polity-09-051",
+"q": "What does Article 117 deal with?",
+"a": "Special provisions for Financial Bills, which need the President's recommendation."
+},
+{
+"id": "polity-09-052",
+"q": "Is every Financial Bill a Money Bill?",
+"a": "No. A Money Bill is a subset of Financial Bills."
+},
+{
+"id": "polity-09-053",
+"q": "What does Article 118 deal with?",
+"a": "Rules of procedure: each House makes its own rules."
+},
+{
+"id": "polity-09-054",
+"q": "What does Article 119 deal with?",
+"a": "Regulation by law of procedure for financial business."
+},
+{
+"id": "polity-09-055",
+"q": "What does Article 120 deal with?",
+"a": "Language in Parliament: Hindi or English, and members may use their mother tongue with permission."
+},
+{
+"id": "polity-09-056",
+"q": "What does Article 121 deal with?",
+"a": "No discussion in Parliament on the conduct of a Supreme Court or High Court judge, except on a motion for removal."
+},
+{
+"id": "polity-09-057",
+"q": "What does Article 122 deal with?",
+"a": "Courts cannot inquire into the proceedings of Parliament."
+},
+{
+"id": "polity-09-058",
+"q": "What does Article 123 deal with?",
+"a": "The President's power to promulgate ordinances when Parliament is not in session."
+},
+{
+"id": "polity-09-059",
+"q": "How long does an ordinance last after Parliament reassembles?",
+"a": "6 weeks after reassembly, unless approved earlier or disapproved."
+},
+{
+"id": "polity-09-map",
+"q": "Recall the whole mind map: Parliament (Articles 79–123). Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-09.jpg",
+"pic": 1
+}
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "history",
+"name": "Indian History (sample)",
+"subject": "Sample decks",
+"cards": [
+{
+"id": "history-001",
+"q": "In which year was the Battle of Plassey fought?",
+"a": "1757"
+},
+{
+"id": "history-002",
+"q": "Which king fought the Kalinga War, and around when?",
+"a": "Emperor Ashoka, around 261 BCE."
+},
+{
+"id": "history-003",
+"q": "Who founded the Indian National Congress, and who was its first president?",
+"a": "Founded in 1885 by A.O. Hume. First president: W.C. Bonnerjee."
+},
+{
+"id": "history-004",
+"q": "When did the Jallianwala Bagh massacre take place?",
+"a": "13 April 1919"
+},
+{
+"id": "history-005",
+"q": "When did Gandhi start the Dandi March?",
+"a": "12 March 1930"
+},
+{
+"id": "history-006",
+"q": "The Hathigumpha inscription at Udayagiri belongs to which king?",
+"a": "King Kharavela of Kalinga."
+}
+]
+}

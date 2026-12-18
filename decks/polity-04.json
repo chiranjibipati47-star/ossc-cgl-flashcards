@@ -1,0 +1,312 @@
+{
+"id": "polity-04",
+"name": "Fundamental Rights (Part III)",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-04-001",
+"q": "Which Part and Articles of the Constitution contain the Fundamental Rights?",
+"a": "Part III, Articles 12 to 35."
+},
+{
+"id": "polity-04-002",
+"q": "Which part of the Constitution is called the \"Magna Carta\" of India?",
+"a": "Part III, the Fundamental Rights."
+},
+{
+"id": "polity-04-003",
+"q": "Are Fundamental Rights absolute?",
+"a": "No. They are qualified (subject to reasonable restrictions), not sacrosanct (Parliament can amend them), and they are justiciable (enforceable in courts)."
+},
+{
+"id": "polity-04-004",
+"q": "Which Articles on the Right to Property were removed, and by whom?",
+"a": "Article 31 and Article 19(1)(f), by the 44th Amendment (1978) under the Morarji Desai government."
+},
+{
+"id": "polity-04-005",
+"q": "What is the Right to Property now, and under which Article?",
+"a": "A legal (constitutional) right under Article 300A, not a Fundamental Right."
+},
+{
+"id": "polity-04-006",
+"q": "What does Article 12 define?",
+"a": "The term \"the State\": the Government and Parliament of India, State Governments and legislatures, and all local and other authorities within the territory of India."
+},
+{
+"id": "polity-04-007",
+"q": "What does Article 13 say?",
+"a": "Any law inconsistent with Fundamental Rights is void to that extent (declared by the judiciary). It is the basis of judicial review."
+},
+{
+"id": "polity-04-008",
+"q": "Which Articles cover the Right to Equality?",
+"a": "Articles 14 to 18."
+},
+{
+"id": "polity-04-009",
+"q": "What does Article 14 provide?",
+"a": "Equality before the law (from the UK) and equal protection of the laws (from the USA)."
+},
+{
+"id": "polity-04-010",
+"q": "\"Equality before law\" and \"equal protection of law\" come from which countries?",
+"a": "Equality before law: UK. Equal protection of law: USA."
+},
+{
+"id": "polity-04-011",
+"q": "What does Article 15 prohibit?",
+"a": "Discrimination on grounds of religion, race, caste, sex or place of birth."
+},
+{
+"id": "polity-04-012",
+"q": "What does Article 16 guarantee?",
+"a": "Equality of opportunity in matters of public employment."
+},
+{
+"id": "polity-04-013",
+"q": "Under Article 16(4), is reservation in appointments a violation of the right to equality?",
+"a": "No. Reservation for backward classes is permitted."
+},
+{
+"id": "polity-04-014",
+"q": "Name three cases related to reservation under Article 16(4).",
+"a": "Balaji v. State of Mysore, Devadasan v. Union of India, and Indra Sawhney case (1992, Mandal case)."
+},
+{
+"id": "polity-04-015",
+"q": "What does Article 17 abolish?",
+"a": "Untouchability."
+},
+{
+"id": "polity-04-016",
+"q": "What does Article 18 abolish, and what is the exception?",
+"a": "Titles. The State cannot confer titles, except military and academic distinctions."
+},
+{
+"id": "polity-04-017",
+"q": "Which Articles cover the Right to Freedom?",
+"a": "Articles 19 to 22."
+},
+{
+"id": "polity-04-018",
+"q": "What does Article 19(a) guarantee?",
+"a": "Freedom of speech and expression."
+},
+{
+"id": "polity-04-019",
+"q": "What does Article 19(b) guarantee?",
+"a": "Freedom to assemble peaceably and without arms."
+},
+{
+"id": "polity-04-020",
+"q": "What does Article 19(c) guarantee?",
+"a": "Freedom to form associations or unions."
+},
+{
+"id": "polity-04-021",
+"q": "What does Article 19(d) guarantee?",
+"a": "Freedom to move freely throughout the territory of India."
+},
+{
+"id": "polity-04-022",
+"q": "What does Article 19(e) guarantee?",
+"a": "Freedom to reside and settle in any part of India."
+},
+{
+"id": "polity-04-023",
+"q": "What does Article 19(g) guarantee?",
+"a": "Freedom to practise any profession or carry on any occupation, trade or business."
+},
+{
+"id": "polity-04-024",
+"q": "Are the freedoms of Article 19 available to foreigners?",
+"a": "No, only to citizens."
+},
+{
+"id": "polity-04-025",
+"q": "What three protections does Article 20 give for conviction of offences?",
+"a": "No ex post facto law, no double jeopardy, and no self-incrimination."
+},
+{
+"id": "polity-04-026",
+"q": "What is \"no ex post facto law\" under Article 20?",
+"a": "No one can be convicted except for violating a law in force when the act was committed."
+},
+{
+"id": "polity-04-027",
+"q": "What is \"double jeopardy\" under Article 20?",
+"a": "No one can be prosecuted and punished for the same offence more than once."
+},
+{
+"id": "polity-04-028",
+"q": "What is \"self-incrimination\" protection under Article 20?",
+"a": "No person accused of an offence can be forced to be a witness against himself."
+},
+{
+"id": "polity-04-029",
+"q": "What does Article 21 guarantee?",
+"a": "Protection of life and personal liberty. No person shall be deprived of these except by procedure established by law."
+},
+{
+"id": "polity-04-030",
+"q": "What does Article 21A provide, and which amendment added it?",
+"a": "Free and compulsory education for all children aged 6 to 14. Added by the 86th Amendment, 2002."
+},
+{
+"id": "polity-04-031",
+"q": "What does Article 22 provide?",
+"a": "Protection against arrest and detention: the right to be told the grounds of arrest, and to be produced before the nearest magistrate within 24 hours."
+},
+{
+"id": "polity-04-032",
+"q": "What are the two kinds of detention under Article 22?",
+"a": "Punitive (after a crime is done) and preventive (on suspicion)."
+},
+{
+"id": "polity-04-033",
+"q": "Which Articles cover the Right against Exploitation?",
+"a": "Articles 23 and 24."
+},
+{
+"id": "polity-04-034",
+"q": "What does Article 23 prohibit?",
+"a": "Human trafficking and forced labour (begar). The State may still impose compulsory service for public purposes."
+},
+{
+"id": "polity-04-035",
+"q": "What does Article 24 prohibit?",
+"a": "Employment of children below 14 years in factories, mines and hazardous work."
+},
+{
+"id": "polity-04-036",
+"q": "Which Articles cover the Right to Freedom of Religion?",
+"a": "Articles 25 to 28."
+},
+{
+"id": "polity-04-037",
+"q": "What does Article 25 guarantee?",
+"a": "Freedom of conscience and free profession, practice and propagation of religion."
+},
+{
+"id": "polity-04-038",
+"q": "What does Article 26 guarantee?",
+"a": "Freedom to manage religious affairs."
+},
+{
+"id": "polity-04-039",
+"q": "What does Article 27 provide?",
+"a": "Freedom from paying taxes for the promotion of any particular religion."
+},
+{
+"id": "polity-04-040",
+"q": "What does Article 28 provide?",
+"a": "Freedom from attending religious instruction or worship in certain educational institutions."
+},
+{
+"id": "polity-04-041",
+"q": "Which Articles cover Cultural and Educational Rights?",
+"a": "Articles 29 and 30."
+},
+{
+"id": "polity-04-042",
+"q": "What does Article 29 protect?",
+"a": "The interests of minorities: the right of any section of citizens to conserve its distinct language, script or culture."
+},
+{
+"id": "polity-04-043",
+"q": "What does Article 30 provide?",
+"a": "The right of minorities to establish and administer educational institutions of their choice."
+},
+{
+"id": "polity-04-044",
+"q": "Which Fundamental Rights are available only to citizens?",
+"a": "Articles 15, 16, 19, 29 and 30."
+},
+{
+"id": "polity-04-045",
+"q": "What does Article 32 provide?",
+"a": "The Right to Constitutional Remedies: the right to move the Supreme Court to enforce Fundamental Rights."
+},
+{
+"id": "polity-04-046",
+"q": "Who called Article 32 the \"heart and soul\" of the Constitution?",
+"a": "Dr. B.R. Ambedkar"
+},
+{
+"id": "polity-04-047",
+"q": "Which Articles let the Supreme Court and High Courts issue writs?",
+"a": "Article 32 (Supreme Court) and Article 226 (High Courts)."
+},
+{
+"id": "polity-04-048",
+"q": "The concept of writs was borrowed from which country?",
+"a": "The UK."
+},
+{
+"id": "polity-04-049",
+"q": "Can the Supreme Court refuse to issue a writ for violation of a Fundamental Right?",
+"a": "No. The Supreme Court cannot refuse, but a High Court can, since its power under Article 226 is discretionary."
+},
+{
+"id": "polity-04-050",
+"q": "Whose writ jurisdiction is wider: the Supreme Court's or a High Court's?",
+"a": "A High Court's. It can issue writs for Fundamental Rights and also for other legal rights."
+},
+{
+"id": "polity-04-051",
+"q": "What does the writ of Habeas Corpus mean, and when is it used?",
+"a": "\"To have the body of\". It orders a person who has detained someone to produce them before the court. It can be issued against public authorities and private individuals."
+},
+{
+"id": "polity-04-052",
+"q": "What does the writ of Mandamus mean, and when is it used?",
+"a": "\"We command\". It directs a public official, body or lower court to perform a duty it failed or refused to do."
+},
+{
+"id": "polity-04-053",
+"q": "What does the writ of Prohibition mean, and when is it used?",
+"a": "\"To forbid\". A higher court stops a lower court or tribunal from exceeding its jurisdiction. Only against judicial and quasi-judicial bodies."
+},
+{
+"id": "polity-04-054",
+"q": "What does the writ of Certiorari mean, and when is it used?",
+"a": "\"To be certified\" or \"to be informed\". A higher court quashes an order of a lower court or tribunal for excess of jurisdiction or error of law."
+},
+{
+"id": "polity-04-055",
+"q": "What does the writ of Quo Warranto mean, and when is it used?",
+"a": "\"By what authority or warrant\". It examines whether a person legally holds a substantive public office."
+},
+{
+"id": "polity-04-056",
+"q": "What does Article 33 allow?",
+"a": "Parliament can restrict the Fundamental Rights of the armed forces, police and similar forces."
+},
+{
+"id": "polity-04-057",
+"q": "What does Article 34 deal with?",
+"a": "Restriction of Fundamental Rights while martial law is in force."
+},
+{
+"id": "polity-04-058",
+"q": "What does Article 35 provide?",
+"a": "Power to make laws to give effect to certain Fundamental Rights is vested only in Parliament."
+},
+{
+"id": "polity-04-059",
+"q": "What are the five writs and what does each do?",
+"a": "",
+"aimg": "img/polity/writs.jpg",
+"pic": 1
+},
+{
+"id": "polity-04-map",
+"q": "Recall the whole mind map: Fundamental Rights (Part III). Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-04.jpg",
+"pic": 1
+}
+]
+}

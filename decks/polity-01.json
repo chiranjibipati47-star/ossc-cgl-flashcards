@@ -1,0 +1,367 @@
+{
+"id": "polity-01",
+"name": "Making of the Constitution",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-01-001",
+"q": "Who first put forward the idea of a Constituent Assembly for India, and in which year?",
+"a": "M.N. Roy, in 1934."
+},
+{
+"id": "polity-01-002",
+"q": "In which year did the Congress officially demand a Constituent Assembly?",
+"a": "1935"
+},
+{
+"id": "polity-01-003",
+"q": "Which British offer of 1940 accepted the demand for a Constituent Assembly?",
+"a": "The August Offer by Lord Linlithgow (1940). It was rejected by both the Congress and the Muslim League."
+},
+{
+"id": "polity-01-004",
+"q": "Under which plan was the Constituent Assembly formed, and in which year?",
+"a": "The Cabinet Mission Plan, 1946."
+},
+{
+"id": "polity-01-005",
+"q": "Who were the three members of the Cabinet Mission, and who was its chairman?",
+"a": "Lord Pethick-Lawrence (chairman), Sir Stafford Cripps and A.V. Alexander."
+},
+{
+"id": "polity-01-006",
+"q": "What was the total strength of the Constituent Assembly under the Cabinet Mission Plan?",
+"a": "389 seats: 296 for British India and 93 for the Princely States."
+},
+{
+"id": "polity-01-007",
+"q": "How were the 296 British India seats of the Constituent Assembly divided?",
+"a": "292 from the Governors' Provinces and 4 from the Chief Commissioners' Provinces."
+},
+{
+"id": "polity-01-008",
+"q": "How were seats in the Constituent Assembly allotted by population?",
+"a": "Roughly 1 seat for every 10 lakh people."
+},
+{
+"id": "polity-01-009",
+"q": "Were members of the Constituent Assembly directly elected by the people?",
+"a": "No. Members from British India were indirectly elected by members of the provincial assemblies. Princely States' members were nominated by their rulers."
+},
+{
+"id": "polity-01-010",
+"q": "Which three communities were seats of the Constituent Assembly divided among?",
+"a": "General, Muslim and Sikh."
+},
+{
+"id": "polity-01-011",
+"q": "When were the elections to the Constituent Assembly held?",
+"a": "July–August 1946."
+},
+{
+"id": "polity-01-012",
+"q": "How many seats did the Congress, Muslim League and independents win in the Constituent Assembly elections of 1946?",
+"a": "Congress 208, Muslim League 73, Independents 15."
+},
+{
+"id": "polity-01-013",
+"q": "What was the strength of the Constituent Assembly after partition?",
+"a": "299 members."
+},
+{
+"id": "polity-01-014",
+"q": "When did the Constituent Assembly first meet, and how many members attended?",
+"a": "9 December 1946, with 211 members."
+},
+{
+"id": "polity-01-015",
+"q": "Who moved the Objectives Resolution, and when?",
+"a": "Jawaharlal Nehru, on 13 December 1946."
+},
+{
+"id": "polity-01-016",
+"q": "When was the Objectives Resolution adopted?",
+"a": "22 January 1947"
+},
+{
+"id": "polity-01-017",
+"q": "Who was the temporary President of the Constituent Assembly?",
+"a": "Dr. Sachchidananda Sinha"
+},
+{
+"id": "polity-01-018",
+"q": "Who was the permanent President of the Constituent Assembly?",
+"a": "Dr. Rajendra Prasad"
+},
+{
+"id": "polity-01-019",
+"q": "Who were the Vice-Presidents of the Constituent Assembly?",
+"a": "H.C. Mukherjee and V.T. Krishnamachari.\n(Your notes say T.T. Krishnamachari; most sources give V.T. Krishnamachari.)"
+},
+{
+"id": "polity-01-020",
+"q": "Who was the Constitutional (Legal) Adviser to the Constituent Assembly?",
+"a": "Sir B.N. Rau"
+},
+{
+"id": "polity-01-021",
+"q": "Who was the Chief Draftsman of the Constitution?",
+"a": "S.N. Mukherjee"
+},
+{
+"id": "polity-01-022",
+"q": "When the Constituent Assembly worked as a legislature (law maker), who presided over it?",
+"a": "G.V. Mavalankar"
+},
+{
+"id": "polity-01-023",
+"q": "Who chaired the Union Powers Committee?",
+"a": "Jawaharlal Nehru"
+},
+{
+"id": "polity-01-024",
+"q": "Who chaired the Rules of Procedure Committee?",
+"a": "Dr. Rajendra Prasad"
+},
+{
+"id": "polity-01-025",
+"q": "Who chaired the Provincial Constitution Committee?",
+"a": "Sardar Vallabhbhai Patel"
+},
+{
+"id": "polity-01-026",
+"q": "Who chaired the Steering Committee of the Constituent Assembly?",
+"a": "Dr. Rajendra Prasad"
+},
+{
+"id": "polity-01-027",
+"q": "Who chaired the Drafting Committee?",
+"a": "Dr. B.R. Ambedkar"
+},
+{
+"id": "polity-01-028",
+"q": "Who chaired the Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas?",
+"a": "Sardar Vallabhbhai Patel"
+},
+{
+"id": "polity-01-029",
+"q": "Who chaired the Union Constitution Committee?",
+"a": "Jawaharlal Nehru"
+},
+{
+"id": "polity-01-030",
+"q": "Who chaired the States Committee (committee for negotiating with the States)?",
+"a": "Jawaharlal Nehru"
+},
+{
+"id": "polity-01-031",
+"q": "How many major and minor committees did the Constituent Assembly have, per your notes?",
+"a": "8 major and 13 minor committees."
+},
+{
+"id": "polity-01-032",
+"q": "Who chaired the Committee on the Functions of the Constituent Assembly?",
+"a": "G.V. Mavalankar"
+},
+{
+"id": "polity-01-033",
+"q": "Who chaired the Ad-hoc Committee on Citizenship?",
+"a": "S. Varadachari"
+},
+{
+"id": "polity-01-034",
+"q": "Who chaired the Press Gallery Committee?",
+"a": "Usha Nath Sen"
+},
+{
+"id": "polity-01-035",
+"q": "Who chaired the Credentials Committee?",
+"a": "Alladi Krishnaswamy Ayyar"
+},
+{
+"id": "polity-01-036",
+"q": "Who chaired the Order of Business Committee?",
+"a": "Dr. K.M. Munshi"
+},
+{
+"id": "polity-01-037",
+"q": "Who chaired the Finance and Staff Committee?",
+"a": "Dr. Rajendra Prasad"
+},
+{
+"id": "polity-01-038",
+"q": "Who chaired the Committee on Chief Commissioners' Provinces?",
+"a": "B. Pattabhi Sitaramayya"
+},
+{
+"id": "polity-01-039",
+"q": "Who chaired the House Committee?",
+"a": "B. Pattabhi Sitaramayya"
+},
+{
+"id": "polity-01-040",
+"q": "Who chaired the Ad-hoc Committee on the Supreme Court?",
+"a": "S. Varadachari"
+},
+{
+"id": "polity-01-041",
+"q": "Who chaired the Expert Committee on Financial Provisions?",
+"a": "Nalini Ranjan Sarkar"
+},
+{
+"id": "polity-01-042",
+"q": "Who chaired the Special Committee to Examine the Draft Constitution?",
+"a": "Jawaharlal Nehru"
+},
+{
+"id": "polity-01-043",
+"q": "Who chaired the Linguistic Provinces Commission?",
+"a": "S.K. Dar"
+},
+{
+"id": "polity-01-044",
+"q": "Who chaired the Ad-hoc Committee on the National Flag?",
+"a": "Dr. Rajendra Prasad"
+},
+{
+"id": "polity-01-045",
+"q": "When was the Drafting Committee formed?",
+"a": "29 August 1947"
+},
+{
+"id": "polity-01-046",
+"q": "How many members did the Drafting Committee have?",
+"a": "7 members"
+},
+{
+"id": "polity-01-047",
+"q": "Name the members of the Drafting Committee.",
+"a": "B.R. Ambedkar (Chairman), Alladi Krishnaswamy Ayyar, N. Gopalaswamy Ayyangar, K.M. Munshi, Muhammed Saadullah, B.L. Mitter (replaced by N. Madhava Rau) and D.P. Khaitan (replaced by T.T. Krishnamachari)."
+},
+{
+"id": "polity-01-048",
+"q": "In the Drafting Committee, who replaced B.L. Mitter?",
+"a": "N. Madhava Rau"
+},
+{
+"id": "polity-01-049",
+"q": "In the Drafting Committee, who replaced D.P. Khaitan?",
+"a": "T.T. Krishnamachari"
+},
+{
+"id": "polity-01-050",
+"q": "When was the first session of the Constituent Assembly held?",
+"a": "9–23 December 1946"
+},
+{
+"id": "polity-01-051",
+"q": "When was the 10th session of the Constituent Assembly held?",
+"a": "6–17 October 1949"
+},
+{
+"id": "polity-01-052",
+"q": "When was the 11th (last) session of the Constituent Assembly held?",
+"a": "14–26 November 1949"
+},
+{
+"id": "polity-01-053",
+"q": "When did Dr. Ambedkar introduce the final draft of the Constitution?",
+"a": "4 November 1948"
+},
+{
+"id": "polity-01-054",
+"q": "From which constituency was B.R. Ambedkar elected to the Constituent Assembly?",
+"a": "Bengal"
+},
+{
+"id": "polity-01-055",
+"q": "How long did it take to make the Constitution?",
+"a": "About 2 years, 11 months and 18 days.\n(Your notes say 17 days; 18 days is the figure most books use.)"
+},
+{
+"id": "polity-01-056",
+"q": "How many Articles, Parts and Schedules did the original Constitution have?",
+"a": "395 Articles, 22 Parts and 8 Schedules, plus the Preamble."
+},
+{
+"id": "polity-01-057",
+"q": "When was the Constitution adopted?",
+"a": "26 November 1949"
+},
+{
+"id": "polity-01-058",
+"q": "Which provisions came into force on 26 November 1949 itself?",
+"a": "Provisions on citizenship, elections and the provisional Parliament (along with a few others)."
+},
+{
+"id": "polity-01-059",
+"q": "When did the Constitution come into force?",
+"a": "26 January 1950"
+},
+{
+"id": "polity-01-060",
+"q": "What was the symbol (seal) of the Constituent Assembly?",
+"a": "The elephant."
+},
+{
+"id": "polity-01-061",
+"q": "Who decorated the original Constitution?",
+"a": "Nandalal Bose and Beohar Rammanohar Sinha."
+},
+{
+"id": "polity-01-062",
+"q": "Who did the calligraphy of the original Constitution in English and in Hindi?",
+"a": "English: Prem Behari Narain Raizada. Hindi: Vasant Krishan Vaidya."
+},
+{
+"id": "polity-01-063",
+"q": "When was the National Flag adopted by the Constituent Assembly?",
+"a": "22 July 1947"
+},
+{
+"id": "polity-01-064",
+"q": "When did India confirm its Commonwealth membership?",
+"a": "May 1949"
+},
+{
+"id": "polity-01-065",
+"q": "When were the National Anthem and National Song adopted?",
+"a": "24 January 1950"
+},
+{
+"id": "polity-01-066",
+"q": "Who wrote the National Anthem (Jana Gana Mana) and the National Song (Vande Mataram)?",
+"a": "Jana Gana Mana: Rabindranath Tagore. Vande Mataram: Bankim Chandra Chatterjee."
+},
+{
+"id": "polity-01-067",
+"q": "What happened on 24 January 1950 in the Constituent Assembly?",
+"a": "Its last sitting: members signed the Constitution, Dr. Rajendra Prasad was elected the first President, and the National Anthem and Song were adopted."
+},
+{
+"id": "polity-01-068",
+"q": "How many members signed the Constitution?",
+"a": "284 members"
+},
+{
+"id": "polity-01-069",
+"q": "How many women members were in the Constituent Assembly, per your notes?",
+"a": "15"
+},
+{
+"id": "polity-01-070",
+"q": "How were the 389 seats of the Constituent Assembly divided, and what were the 1946 results?",
+"a": "",
+"aimg": "img/polity/cabinet-mission.jpg",
+"pic": 1
+},
+{
+"id": "polity-01-map",
+"q": "Recall the whole mind map: Making of the Constitution. Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-01.jpg",
+"pic": 1
+}
+]
+}

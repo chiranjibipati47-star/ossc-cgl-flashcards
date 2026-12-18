@@ -1,0 +1,112 @@
+{
+"id": "polity-08",
+"name": "The Vice-President",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-08-001",
+"q": "What does Article 63 say?",
+"a": "There shall be a Vice-President of India."
+},
+{
+"id": "polity-08-002",
+"q": "What does Article 64 say?",
+"a": "The Vice-President is the ex officio Chairman of the Council of States (Rajya Sabha) and holds no other office of profit."
+},
+{
+"id": "polity-08-003",
+"q": "What does Article 65 say?",
+"a": "The Vice-President acts as President, or discharges the President's functions, during a vacancy or the President's absence."
+},
+{
+"id": "polity-08-004",
+"q": "What does Article 66 deal with?",
+"a": "Election of the Vice-President."
+},
+{
+"id": "polity-08-005",
+"q": "Who elects the Vice-President?",
+"a": "All members (elected and nominated) of both Houses of Parliament."
+},
+{
+"id": "polity-08-006",
+"q": "How is the Vice-President elected?",
+"a": "By proportional representation through the single transferable vote, by secret ballot."
+},
+{
+"id": "polity-08-007",
+"q": "Which three offices are filled using proportional representation by single transferable vote?",
+"a": "President, Vice-President and Rajya Sabha members."
+},
+{
+"id": "polity-08-008",
+"q": "How many proposers and seconders does a Vice-President candidate need?",
+"a": "20 proposers and 20 seconders."
+},
+{
+"id": "polity-08-009",
+"q": "What are the qualifications to become Vice-President?",
+"a": "Citizen of India, at least 35 years old, qualified to be elected to the Rajya Sabha, and not holding any office of profit."
+},
+{
+"id": "polity-08-010",
+"q": "What is the term of the Vice-President (Article 67), and to whom do they resign?",
+"a": "Five years. They resign to the President, and continue until a successor takes office."
+},
+{
+"id": "polity-08-011",
+"q": "How can the Vice-President be removed?",
+"a": "By a resolution of the Rajya Sabha passed by a majority of all its then members (effective majority) and agreed to by the Lok Sabha."
+},
+{
+"id": "polity-08-012",
+"q": "What does Article 68 deal with?",
+"a": "Time of holding election to fill a vacancy in the office of Vice-President."
+},
+{
+"id": "polity-08-013",
+"q": "When must an election be held if the Vice-President's office falls vacant by death, resignation or removal?",
+"a": "As soon as possible after the vacancy.\n(Your notes say within 60 days. The Constitution itself says \"as soon as possible\".)"
+},
+{
+"id": "polity-08-014",
+"q": "What does Article 69 deal with?",
+"a": "Oath or affirmation by the Vice-President."
+},
+{
+"id": "polity-08-015",
+"q": "Who administers the oath to the Vice-President?",
+"a": "The President (or a person appointed by them)."
+},
+{
+"id": "polity-08-016",
+"q": "What does Article 70 deal with?",
+"a": "Discharge of the President's functions in other contingencies."
+},
+{
+"id": "polity-08-017",
+"q": "What does Article 71 deal with?",
+"a": "Disputes about the election of the President or Vice-President."
+},
+{
+"id": "polity-08-018",
+"q": "Who decides disputes about the election of the President or Vice-President?",
+"a": "Only the Supreme Court."
+},
+{
+"id": "polity-08-019",
+"q": "How does voting by single transferable vote work?",
+"a": "",
+"aimg": "img/polity/single-transferable-vote.jpg",
+"pic": 1
+},
+{
+"id": "polity-08-map",
+"q": "Recall the whole mind map: The Vice-President. Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-08.jpg",
+"pic": 1
+}
+]
+}

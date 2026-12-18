@@ -1,0 +1,37 @@
+{
+"id": "science",
+"name": "General Science (sample)",
+"subject": "Sample decks",
+"cards": [
+{
+"id": "science-001",
+"q": "What is the SI unit of electrical resistance?",
+"a": "Ohm"
+},
+{
+"id": "science-002",
+"q": "Deficiency of which vitamin causes scurvy?",
+"a": "Vitamin C"
+},
+{
+"id": "science-003",
+"q": "Which cell organelle is called the powerhouse of the cell?",
+"a": "Mitochondria"
+},
+{
+"id": "science-004",
+"q": "What is the pH of pure water at 25°C?",
+"a": "7"
+},
+{
+"id": "science-005",
+"q": "What is the chemical formula of baking soda?",
+"a": "NaHCO₃ (sodium bicarbonate)"
+},
+{
+"id": "science-006",
+"q": "What is the approximate speed of light in vacuum?",
+"a": "3 × 10⁸ m/s"
+}
+]
+}

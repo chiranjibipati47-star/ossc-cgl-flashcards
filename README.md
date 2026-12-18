@@ -1,0 +1,27 @@
+# OSSC CGL flashcards
+
+Anki-style spaced repetition flashcards for OSSC CGL mains. It is a web app you add to the iPhone home screen. It works offline, and progress can sync to a private GitHub gist.
+
+## Install on iPhone
+1. Open the app's GitHub Pages link in **Safari**.
+2. Tap Share, then **Add to Home Screen**.
+3. Open it from the home screen. In the app, go to Stats & backup and connect GitHub sync.
+
+## Where things are
+- `index.html` – the whole app (scheduler, study screen, sync).
+- `decks/` – one JSON file per deck; `decks/index.json` lists them in order.
+- `img/` – pictures used on cards.
+- `source/` – text card lists that decks are built from.
+- `tools/build_deck.py` – builds deck JSON from `source/`.
+- `tools/build_sw.py` – regenerates `sw.js` (offline file list). Run it after any change.
+
+## Adding a deck
+Write `source/<subject>/pNN.txt` (`## Title`, then `Question || Answer` per line), then:
+```
+python3 tools/build_deck.py source/<subject> <prefix> "<Subject name>" <imgdir>
+python3 tools/build_sw.py
+```
+Card ids come from line order and your progress is saved per id, so only add new lines at the end of a file.
+
+## Progress and sync
+Progress is kept in the browser and, once connected, in a private gist named `ossc-progress.json` in your GitHub account. If the phone is wiped, open the app, paste your token again and everything comes back.

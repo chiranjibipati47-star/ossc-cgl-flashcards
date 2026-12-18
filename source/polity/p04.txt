@@ -1,0 +1,60 @@
+## Fundamental Rights (Part III)
+Which Part and Articles of the Constitution contain the Fundamental Rights? || Part III, Articles 12 to 35.
+Which part of the Constitution is called the "Magna Carta" of India? || Part III, the Fundamental Rights.
+Are Fundamental Rights absolute? || No. They are qualified (subject to reasonable restrictions), not sacrosanct (Parliament can amend them), and they are justiciable (enforceable in courts).
+Which Articles on the Right to Property were removed, and by whom? || Article 31 and Article 19(1)(f), by the 44th Amendment (1978) under the Morarji Desai government.
+What is the Right to Property now, and under which Article? || A legal (constitutional) right under Article 300A, not a Fundamental Right.
+What does Article 12 define? || The term "the State": the Government and Parliament of India, State Governments and legislatures, and all local and other authorities within the territory of India.
+What does Article 13 say? || Any law inconsistent with Fundamental Rights is void to that extent (declared by the judiciary). It is the basis of judicial review.
+Which Articles cover the Right to Equality? || Articles 14 to 18.
+What does Article 14 provide? || Equality before the law (from the UK) and equal protection of the laws (from the USA).
+"Equality before law" and "equal protection of law" come from which countries? || Equality before law: UK. Equal protection of law: USA.
+What does Article 15 prohibit? || Discrimination on grounds of religion, race, caste, sex or place of birth.
+What does Article 16 guarantee? || Equality of opportunity in matters of public employment.
+Under Article 16(4), is reservation in appointments a violation of the right to equality? || No. Reservation for backward classes is permitted.
+Name three cases related to reservation under Article 16(4). || Balaji v. State of Mysore, Devadasan v. Union of India, and Indra Sawhney case (1992, Mandal case).
+What does Article 17 abolish? || Untouchability.
+What does Article 18 abolish, and what is the exception? || Titles. The State cannot confer titles, except military and academic distinctions.
+Which Articles cover the Right to Freedom? || Articles 19 to 22.
+What does Article 19(a) guarantee? || Freedom of speech and expression.
+What does Article 19(b) guarantee? || Freedom to assemble peaceably and without arms.
+What does Article 19(c) guarantee? || Freedom to form associations or unions.
+What does Article 19(d) guarantee? || Freedom to move freely throughout the territory of India.
+What does Article 19(e) guarantee? || Freedom to reside and settle in any part of India.
+What does Article 19(g) guarantee? || Freedom to practise any profession or carry on any occupation, trade or business.
+Are the freedoms of Article 19 available to foreigners? || No, only to citizens.
+What three protections does Article 20 give for conviction of offences? || No ex post facto law, no double jeopardy, and no self-incrimination.
+What is "no ex post facto law" under Article 20? || No one can be convicted except for violating a law in force when the act was committed.
+What is "double jeopardy" under Article 20? || No one can be prosecuted and punished for the same offence more than once.
+What is "self-incrimination" protection under Article 20? || No person accused of an offence can be forced to be a witness against himself.
+What does Article 21 guarantee? || Protection of life and personal liberty. No person shall be deprived of these except by procedure established by law.
+What does Article 21A provide, and which amendment added it? || Free and compulsory education for all children aged 6 to 14. Added by the 86th Amendment, 2002.
+What does Article 22 provide? || Protection against arrest and detention: the right to be told the grounds of arrest, and to be produced before the nearest magistrate within 24 hours.
+What are the two kinds of detention under Article 22? || Punitive (after a crime is done) and preventive (on suspicion).
+Which Articles cover the Right against Exploitation? || Articles 23 and 24.
+What does Article 23 prohibit? || Human trafficking and forced labour (begar). The State may still impose compulsory service for public purposes.
+What does Article 24 prohibit? || Employment of children below 14 years in factories, mines and hazardous work.
+Which Articles cover the Right to Freedom of Religion? || Articles 25 to 28.
+What does Article 25 guarantee? || Freedom of conscience and free profession, practice and propagation of religion.
+What does Article 26 guarantee? || Freedom to manage religious affairs.
+What does Article 27 provide? || Freedom from paying taxes for the promotion of any particular religion.
+What does Article 28 provide? || Freedom from attending religious instruction or worship in certain educational institutions.
+Which Articles cover Cultural and Educational Rights? || Articles 29 and 30.
+What does Article 29 protect? || The interests of minorities: the right of any section of citizens to conserve its distinct language, script or culture.
+What does Article 30 provide? || The right of minorities to establish and administer educational institutions of their choice.
+Which Fundamental Rights are available only to citizens? || Articles 15, 16, 19, 29 and 30.
+What does Article 32 provide? || The Right to Constitutional Remedies: the right to move the Supreme Court to enforce Fundamental Rights.
+Who called Article 32 the "heart and soul" of the Constitution? || Dr. B.R. Ambedkar
+Which Articles let the Supreme Court and High Courts issue writs? || Article 32 (Supreme Court) and Article 226 (High Courts).
+The concept of writs was borrowed from which country? || The UK.
+Can the Supreme Court refuse to issue a writ for violation of a Fundamental Right? || No. The Supreme Court cannot refuse, but a High Court can, since its power under Article 226 is discretionary.
+Whose writ jurisdiction is wider: the Supreme Court's or a High Court's? || A High Court's. It can issue writs for Fundamental Rights and also for other legal rights.
+What does the writ of Habeas Corpus mean, and when is it used? || "To have the body of". It orders a person who has detained someone to produce them before the court. It can be issued against public authorities and private individuals.
+What does the writ of Mandamus mean, and when is it used? || "We command". It directs a public official, body or lower court to perform a duty it failed or refused to do.
+What does the writ of Prohibition mean, and when is it used? || "To forbid". A higher court stops a lower court or tribunal from exceeding its jurisdiction. Only against judicial and quasi-judicial bodies.
+What does the writ of Certiorari mean, and when is it used? || "To be certified" or "to be informed". A higher court quashes an order of a lower court or tribunal for excess of jurisdiction or error of law.
+What does the writ of Quo Warranto mean, and when is it used? || "By what authority or warrant". It examines whether a person legally holds a substantive public office.
+What does Article 33 allow? || Parliament can restrict the Fundamental Rights of the armed forces, police and similar forces.
+What does Article 34 deal with? || Restriction of Fundamental Rights while martial law is in force.
+What does Article 35 provide? || Power to make laws to give effect to certain Fundamental Rights is vested only in Parliament.
+Picture: What are the five writs and what does each do? || IMG:img/polity/writs.jpg

@@ -1,0 +1,250 @@
+{
+"id": "polity-10",
+"name": "Governor & State Legislature",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-10-001",
+"q": "What does Article 152 deal with?",
+"a": "The definition of \"State\" for Part VI. It originally excluded Jammu and Kashmir."
+},
+{
+"id": "polity-10-002",
+"q": "What does Article 153 say?",
+"a": "There shall be a Governor for each State."
+},
+{
+"id": "polity-10-003",
+"q": "Which amendment allowed one person to be Governor of two or more States?",
+"a": "The 7th Amendment (1956)."
+},
+{
+"id": "polity-10-004",
+"q": "In whom is the executive power of a State vested (Article 154)?",
+"a": "The Governor, exercised directly or through subordinate officers."
+},
+{
+"id": "polity-10-005",
+"q": "Who appoints the Governor (Article 155)?",
+"a": "The President, by warrant under their hand and seal."
+},
+{
+"id": "polity-10-006",
+"q": "What is the term of a Governor (Article 156)?",
+"a": "5 years, but the Governor holds office during the pleasure of the President and resigns to the President."
+},
+{
+"id": "polity-10-007",
+"q": "To whom does a Governor resign?",
+"a": "The President."
+},
+{
+"id": "polity-10-008",
+"q": "What are the qualifications to become Governor (Article 157)?",
+"a": "Citizen of India and at least 35 years old."
+},
+{
+"id": "polity-10-009",
+"q": "What are the conditions of the Governor's office (Article 158)?",
+"a": "Not a member of Parliament or a State legislature, holds no office of profit, gets emoluments that cannot be reduced during the term. If Governor of several States, the cost is shared among them."
+},
+{
+"id": "polity-10-010",
+"q": "Who administers the oath to the Governor (Article 159)?",
+"a": "The Chief Justice of the High Court, or in their absence the senior-most judge of that High Court."
+},
+{
+"id": "polity-10-011",
+"q": "What does Article 160 deal with?",
+"a": "The President may provide for the discharge of the Governor's functions in unforeseen contingencies."
+},
+{
+"id": "polity-10-012",
+"q": "What does Article 161 deal with?",
+"a": "The Governor's power to grant pardons, reprieves, respites and remissions."
+},
+{
+"id": "polity-10-013",
+"q": "What two punishments can the Governor NOT pardon?",
+"a": "A death sentence and court-martial punishment (only the President can)."
+},
+{
+"id": "polity-10-014",
+"q": "What does Article 162 say about the State's executive power?",
+"a": "It extends to matters on which the State Legislature can make laws."
+},
+{
+"id": "polity-10-015",
+"q": "What does Article 163 deal with?",
+"a": "A Council of Ministers headed by the CM to aid and advise the Governor (like Article 74 for the Union)."
+},
+{
+"id": "polity-10-016",
+"q": "What does Article 164 deal with?",
+"a": "The CM is appointed by the Governor; other Ministers on the CM's advice. Ministers hold office during the Governor's pleasure and are collectively responsible to the Legislative Assembly."
+},
+{
+"id": "polity-10-017",
+"q": "Within how long must a non-legislator Minister of a State be elected to the legislature?",
+"a": "6 months"
+},
+{
+"id": "polity-10-018",
+"q": "Who appoints the Advocate-General of a State (Article 165)?",
+"a": "The Governor. They hold office during the Governor's pleasure."
+},
+{
+"id": "polity-10-019",
+"q": "What does Article 166 deal with?",
+"a": "Conduct of business of the State government: all executive action is taken in the name of the Governor."
+},
+{
+"id": "polity-10-020",
+"q": "What are the duties of the Chief Minister towards the Governor (Article 167)?",
+"a": "To communicate the Council of Ministers' decisions and information to the Governor, and submit matters for consideration when the Governor asks."
+},
+{
+"id": "polity-10-021",
+"q": "What does Article 168 say about State legislatures?",
+"a": "Each State has a legislature of the Governor plus one or two Houses. Six States have two Houses (Legislative Assembly and Legislative Council)."
+},
+{
+"id": "polity-10-022",
+"q": "How many States have a Legislative Council (bicameral legislature)?",
+"a": "6 States."
+},
+{
+"id": "polity-10-023",
+"q": "How is a Legislative Council created or abolished (Article 169)?",
+"a": "Parliament acts by law after the Legislative Assembly passes a resolution by a special majority. It is not treated as a constitutional amendment under Article 368."
+},
+{
+"id": "polity-10-024",
+"q": "What is the minimum and maximum strength of a Legislative Assembly (Article 170)?",
+"a": "Minimum 60, maximum 500 members."
+},
+{
+"id": "polity-10-025",
+"q": "Which states are exceptions to the minimum of 60 Assembly seats?",
+"a": "Small states such as Sikkim (32), Goa (40) and Mizoram (40), and Puducherry (30).\n(Your notes list Arunachal Pradesh with 30; Arunachal actually has 60.)"
+},
+{
+"id": "polity-10-026",
+"q": "What is the maximum and minimum strength of a Legislative Council (Article 171)?",
+"a": "Maximum 1/3 of the Legislative Assembly's strength; minimum 40 members."
+},
+{
+"id": "polity-10-027",
+"q": "How are members of a Legislative Council chosen?",
+"a": "1/3 by local bodies, 1/12 by graduates, 1/12 by teachers, 1/3 by the Legislative Assembly, and 1/6 nominated by the Governor."
+},
+{
+"id": "polity-10-028",
+"q": "What is the duration of State legislatures (Article 172)?",
+"a": "The Legislative Assembly lasts 5 years. The Legislative Council is permanent, with 1/3 of its members retiring every 2 years."
+},
+{
+"id": "polity-10-029",
+"q": "What are the minimum ages for the Legislative Assembly and Legislative Council (Article 173)?",
+"a": "Legislative Assembly: 25 years. Legislative Council: 30 years."
+},
+{
+"id": "polity-10-030",
+"q": "What does Article 174 deal with?",
+"a": "The Governor summons, prorogues and dissolves the Legislative Assembly. The maximum gap between sessions is 6 months."
+},
+{
+"id": "polity-10-031",
+"q": "What does Article 175 deal with?",
+"a": "The Governor's right to address and send messages to the House or Houses."
+},
+{
+"id": "polity-10-032",
+"q": "What does Article 176 deal with?",
+"a": "Special address by the Governor at the first session after elections and at the first session of each year."
+},
+{
+"id": "polity-10-033",
+"q": "What does Article 177 deal with?",
+"a": "Rights of Ministers and the Advocate-General to speak in the Houses (but not vote unless members)."
+},
+{
+"id": "polity-10-034",
+"q": "What do Articles 178–181 deal with?",
+"a": "The Speaker and Deputy Speaker of the Legislative Assembly: election, resignation, removal, and the Deputy Speaker acting in the Speaker's absence."
+},
+{
+"id": "polity-10-035",
+"q": "What do Articles 182–185 deal with?",
+"a": "The Chairman and Deputy Chairman of the Legislative Council, elected by the Council."
+},
+{
+"id": "polity-10-036",
+"q": "Within how many days must a Legislative Council return a State Money Bill (Article 198)?",
+"a": "14 days"
+},
+{
+"id": "polity-10-037",
+"q": "For how long can a Legislative Council delay an ordinary bill (Article 197)?",
+"a": "Up to 4 months (3 months the first time, then 1 month)."
+},
+{
+"id": "polity-10-038",
+"q": "What does Article 199 define?",
+"a": "A Money Bill for the States."
+},
+{
+"id": "polity-10-039",
+"q": "What does Article 200 deal with?",
+"a": "The Governor's assent to bills: assent, withhold, return (except a Money Bill), or reserve for the President."
+},
+{
+"id": "polity-10-040",
+"q": "What does Article 201 deal with?",
+"a": "Bills reserved by the Governor for the President's consideration."
+},
+{
+"id": "polity-10-041",
+"q": "What does Article 202 deal with?",
+"a": "The State's Annual Financial Statement (Budget), presented in the Legislative Assembly."
+},
+{
+"id": "polity-10-042",
+"q": "What does Article 203 say about demands for grants in States?",
+"a": "Only the Legislative Assembly votes on demands for grants."
+},
+{
+"id": "polity-10-043",
+"q": "What does Article 204 deal with?",
+"a": "State Appropriation Bills, for withdrawals from the Consolidated Fund of the State."
+},
+{
+"id": "polity-10-044",
+"q": "What does Article 213 deal with?",
+"a": "The Governor's power to promulgate ordinances when the State legislature is not in session."
+},
+{
+"id": "polity-10-045",
+"q": "What does Article 210 deal with?",
+"a": "Language in the State legislature: the State's official language, Hindi or English."
+},
+{
+"id": "polity-10-046",
+"q": "What does Article 211 deal with?",
+"a": "No discussion in the State legislature on the conduct of Supreme Court or High Court judges."
+},
+{
+"id": "polity-10-047",
+"q": "What does Article 212 deal with?",
+"a": "Courts cannot inquire into proceedings of the State legislature."
+},
+{
+"id": "polity-10-map",
+"q": "Recall the whole mind map: Governor & State Legislature. Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-10.jpg",
+"pic": 1
+}
+]
+}

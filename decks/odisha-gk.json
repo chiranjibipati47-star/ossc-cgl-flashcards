@@ -1,0 +1,57 @@
+{
+"id": "odisha-gk",
+"name": "Odisha GK (sample)",
+"subject": "Sample decks",
+"cards": [
+{
+"id": "odisha-gk-001",
+"q": "When did Odisha become a separate province, and what is the day called?",
+"a": "1 April 1936. It is celebrated as Utkal Divas (Odisha Day)."
+},
+{
+"id": "odisha-gk-002",
+"q": "How many districts does Odisha have?",
+"a": "30"
+},
+{
+"id": "odisha-gk-003",
+"q": "Which city did Bhubaneswar replace as the capital of Odisha?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-gk-004",
+"q": "Which is the largest brackish water lagoon in India?",
+"a": "Chilika Lake. In 1981 it became India's first Ramsar site."
+},
+{
+"id": "odisha-gk-005",
+"q": "Who built the Konark Sun Temple?",
+"a": "King Narasimhadeva I of the Eastern Ganga dynasty, in the 13th century. It is a UNESCO World Heritage Site (1984)."
+},
+{
+"id": "odisha-gk-006",
+"q": "Hirakud Dam is built on which river?",
+"a": "Mahanadi"
+},
+{
+"id": "odisha-gk-007",
+"q": "Simlipal National Park is in which district?",
+"a": "Mayurbhanj"
+},
+{
+"id": "odisha-gk-008",
+"q": "Who led the Paika Rebellion of 1817?",
+"a": "Bakshi Jagabandhu"
+},
+{
+"id": "odisha-gk-009",
+"q": "Bhitarkanika National Park is famous for what?",
+"a": "Saltwater crocodiles and mangrove forests (Kendrapara district)."
+},
+{
+"id": "odisha-gk-010",
+"q": "Who is known as Utkal Gourab?",
+"a": "Madhusudan Das"
+}
+]
+}

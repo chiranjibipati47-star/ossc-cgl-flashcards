@@ -1,0 +1,284 @@
+{
+"id": "polity-14",
+"name": "Constitutional Bodies",
+"subject": "Indian Polity",
+"source": "Polity mind map PDF",
+"cards": [
+{
+"id": "polity-14-001",
+"q": "Which Article deals with the Attorney General of India?",
+"a": "Article 76"
+},
+{
+"id": "polity-14-002",
+"q": "Who is the highest law officer of India?",
+"a": "The Attorney General of India."
+},
+{
+"id": "polity-14-003",
+"q": "Who appoints the Attorney General, and for how long?",
+"a": "The President. The AG holds office during the President's pleasure."
+},
+{
+"id": "polity-14-004",
+"q": "What qualification does the Attorney General need?",
+"a": "Must be qualified to be appointed a judge of the Supreme Court."
+},
+{
+"id": "polity-14-005",
+"q": "What are the duties of the Attorney General?",
+"a": "To advise the Government of India on legal matters, appear for the Government in the Supreme Court, and appear in High Courts when required."
+},
+{
+"id": "polity-14-006",
+"q": "What rights does the Attorney General have in Parliament?",
+"a": "The right to speak and take part in proceedings of Parliament, with the privileges of an MP, but no right to vote."
+},
+{
+"id": "polity-14-007",
+"q": "Does the Attorney General have the right of audience in all courts of India?",
+"a": "Yes, in all courts within the territory of India."
+},
+{
+"id": "polity-14-008",
+"q": "Who was the first Attorney General of India?",
+"a": "M.C. Setalvad"
+},
+{
+"id": "polity-14-009",
+"q": "Who is the current Attorney General, as per your notes?",
+"a": "R. Venkataramani"
+},
+{
+"id": "polity-14-010",
+"q": "Which Articles deal with the Comptroller and Auditor General (CAG)?",
+"a": "Articles 148 to 151."
+},
+{
+"id": "polity-14-011",
+"q": "Who is called the \"guardian of the public purse\"?",
+"a": "The Comptroller and Auditor General (CAG)."
+},
+{
+"id": "polity-14-012",
+"q": "What is the term of the CAG?",
+"a": "6 years or until age 65, whichever is earlier. Not eligible for reappointment."
+},
+{
+"id": "polity-14-013",
+"q": "How is the CAG removed?",
+"a": "In the same way as a Supreme Court judge."
+},
+{
+"id": "polity-14-014",
+"q": "What does the CAG audit (Article 149)?",
+"a": "All expenditure from the Consolidated Fund of India and of the States, and the Contingency Funds, among other accounts."
+},
+{
+"id": "polity-14-015",
+"q": "To whom does the CAG submit audit reports on Union accounts (Article 151)?",
+"a": "The President, who lays them before Parliament. (Reports on State accounts go to the Governor.)"
+},
+{
+"id": "polity-14-016",
+"q": "Is the CAG a single-member or multi-member body?",
+"a": "Single-member."
+},
+{
+"id": "polity-14-017",
+"q": "Which Article deals with the Finance Commission?",
+"a": "Article 280"
+},
+{
+"id": "polity-14-018",
+"q": "What is the composition of the Finance Commission?",
+"a": "A Chairman and 4 other members (1 + 4), appointed by the President. Parliament sets their qualifications, and they can be reappointed."
+},
+{
+"id": "polity-14-019",
+"q": "What kind of body is the Finance Commission?",
+"a": "A quasi-judicial constitutional body."
+},
+{
+"id": "polity-14-020",
+"q": "What are the main functions of the Finance Commission?",
+"a": "To recommend to the President how tax proceeds are divided between Centre and States, the principles of grants-in-aid to States, and measures to boost State funds for Panchayats and Municipalities. Its advice is not binding."
+},
+{
+"id": "polity-14-021",
+"q": "Who chaired the first Finance Commission?",
+"a": "K.C. Neogy"
+},
+{
+"id": "polity-14-022",
+"q": "Who chaired the 15th Finance Commission?",
+"a": "N.K. Singh"
+},
+{
+"id": "polity-14-023",
+"q": "Which Article deals with the Election Commission of India?",
+"a": "Article 324"
+},
+{
+"id": "polity-14-024",
+"q": "What does the Election Commission conduct?",
+"a": "Elections to Parliament, State legislatures, and the offices of President and Vice-President."
+},
+{
+"id": "polity-14-025",
+"q": "Who appoints the Chief Election Commissioner and Election Commissioners?",
+"a": "The President, who also fixes the number of Election Commissioners."
+},
+{
+"id": "polity-14-026",
+"q": "What is the term of the Chief Election Commissioner?",
+"a": "6 years or until age 65, whichever is earlier."
+},
+{
+"id": "polity-14-027",
+"q": "How is the Chief Election Commissioner removed?",
+"a": "In the same way as a Supreme Court judge."
+},
+{
+"id": "polity-14-028",
+"q": "What three kinds of powers does the Election Commission have?",
+"a": "Administrative, advisory and quasi-judicial."
+},
+{
+"id": "polity-14-029",
+"q": "What does Article 325 say?",
+"a": "No person can be excluded from the electoral roll only on grounds of religion, race, caste or sex."
+},
+{
+"id": "polity-14-030",
+"q": "What does Article 326 say?",
+"a": "Elections to the Lok Sabha and State Legislative Assemblies are on the basis of adult suffrage."
+},
+{
+"id": "polity-14-031",
+"q": "What do Articles 327 and 328 deal with?",
+"a": "The power of Parliament (327) and of State legislatures (328) to make laws on elections."
+},
+{
+"id": "polity-14-032",
+"q": "What does Article 329 deal with?",
+"a": "Bar on interference by courts in electoral matters."
+},
+{
+"id": "polity-14-033",
+"q": "Which Articles deal with the UPSC and State Public Service Commissions?",
+"a": "Articles 315 to 323."
+},
+{
+"id": "polity-14-034",
+"q": "Who appoints members of the UPSC, a JPSC and an SPSC?",
+"a": "UPSC and JPSC: the President. SPSC: the Governor."
+},
+{
+"id": "polity-14-035",
+"q": "What is the term of UPSC members?",
+"a": "6 years or until age 65."
+},
+{
+"id": "polity-14-036",
+"q": "What is the term of SPSC and JPSC members?",
+"a": "6 years or until age 62."
+},
+{
+"id": "polity-14-037",
+"q": "To whom do UPSC and SPSC members resign?",
+"a": "UPSC and JPSC members to the President, SPSC members to the Governor."
+},
+{
+"id": "polity-14-038",
+"q": "Who can remove a member of a Public Service Commission, and on what grounds (Article 317)?",
+"a": "Only the President, for insolvency, paid employment outside duties, unsound mind, or misbehaviour."
+},
+{
+"id": "polity-14-039",
+"q": "What does Article 320 deal with?",
+"a": "Functions of Public Service Commissions, such as conducting exams (UPSC holds CSE, CDS, CAPF, NDA and others)."
+},
+{
+"id": "polity-14-040",
+"q": "From which fund are the expenses of the UPSC and SPSC paid (Article 322)?",
+"a": "UPSC: Consolidated Fund of India. SPSC: Consolidated Fund of the State."
+},
+{
+"id": "polity-14-041",
+"q": "To whom do the UPSC and SPSC submit annual reports (Article 323)?",
+"a": "UPSC to the President. SPSC (and JPSC) to the Governor."
+},
+{
+"id": "polity-14-042",
+"q": "Which Article deals with the National Commission for Scheduled Castes?",
+"a": "Article 338"
+},
+{
+"id": "polity-14-043",
+"q": "Which Article deals with the National Commission for Scheduled Tribes?",
+"a": "Article 338A"
+},
+{
+"id": "polity-14-044",
+"q": "Which Article deals with the National Commission for Backward Classes?",
+"a": "Article 338B"
+},
+{
+"id": "polity-14-045",
+"q": "Which amendment separated the NCSC and NCST?",
+"a": "The 89th Amendment (2003).\n(Your notes say 86th Amendment; 89th is correct.)"
+},
+{
+"id": "polity-14-046",
+"q": "What is the composition of the NCSC and NCST?",
+"a": "A Chairman, a Vice-Chairman and 3 other members, appointed by the President."
+},
+{
+"id": "polity-14-047",
+"q": "Which Article deals with the Inter-State Council?",
+"a": "Article 263"
+},
+{
+"id": "polity-14-048",
+"q": "Which Article deals with the GST Council?",
+"a": "Article 279A"
+},
+{
+"id": "polity-14-049",
+"q": "Which Article deals with the Special Officer for Linguistic Minorities?",
+"a": "Article 350B"
+},
+{
+"id": "polity-14-050",
+"q": "Which Article deals with the Backward Classes Commission?",
+"a": "Article 340"
+},
+{
+"id": "polity-14-051",
+"q": "Which Article deals with the Advocate General of a State?",
+"a": "Article 165"
+},
+{
+"id": "polity-14-052",
+"q": "Which Articles cover which constitutional bodies?",
+"a": "",
+"aimg": "img/polity/constitutional-bodies.jpg",
+"pic": 1
+},
+{
+"id": "polity-14-053",
+"q": "What do Articles 324 to 329 cover?",
+"a": "",
+"aimg": "img/polity/election-articles.jpg",
+"pic": 1
+},
+{
+"id": "polity-14-map",
+"q": "Recall the whole mind map: Constitutional Bodies. Name as many branches as you can, then check.",
+"a": "",
+"aimg": "img/polity/map-14.jpg",
+"pic": 1
+}
+]
+}
