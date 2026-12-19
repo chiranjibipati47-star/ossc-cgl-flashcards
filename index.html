@@ -7,6 +7,7 @@
 <meta name="description" content="Prepo: spaced repetition flashcards for OSSC CGL mains, General Studies and Computer.">
 <meta name="theme-color" content="#f4f1ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15120f" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem('prepo-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;document.querySelectorAll('meta[name=theme-color]').forEach(function(m){m.content=t==='dark'?'#15120f':'#f4f1ec'})}}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -19,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<header class="top"><div class="in"><button class="rb o hidden" id="back" type="button" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="tt"><small id="sub"></small><h1 id="ttl">Prepo</h1></div><button class="rb" id="sync" data-s="local" type="button" aria-label="Sync status"><svg class="i" viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/></svg><i></i><span>Not synced</span></button><button class="rb k" id="gear" type="button" aria-label="Settings"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button></div></header>
+<header class="top"><div class="in"><button class="rb o hidden" id="back" type="button" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="tt"><small id="sub"></small><h1 id="ttl">Prepo</h1></div><button class="rb" id="theme" type="button" aria-label="Switch day or night mode"><svg class="i" viewBox="0 0 24 24"></svg></button><button class="rb" id="sync" data-s="local" type="button" aria-label="Sync status"><svg class="i" viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/></svg><i></i><span>Not synced</span></button><button class="rb k" id="gear" type="button" aria-label="Settings"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button></div></header>
 <main id="main"><p class="note">Loading your cards…</p></main>
 <nav class="tabs" id="tabs"></nav>
 <div id="study" class="over hidden">

@@ -58,6 +58,8 @@ calendar:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3
 cloud:'<path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/>',
 gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.8 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.8-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3.1 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.8 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 20.9 10h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
 x:'<path d="M6 6l12 12M18 6L6 18"/>',
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+moon:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
 play:'<path d="M7 4l13 8-13 8z"/>',
 sliders:'<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>',
 temple:'<path d="M12 2v3M8 9c0-2.5 1.8-4 4-4s4 1.5 4 4M6 21V12h12v9M4 21h16M6 12l-1-3h14l-1 3M10 21v-5h4v5"/>'};
@@ -164,6 +166,16 @@ const tabBtn=([id,n,i])=>`<button data-tab="${id}" aria-selected="false" type="b
 $('#tabs').innerHTML='<div class="in">'+TABS.slice(0,2).map(tabBtn).join('')+`<button class="fab" id="fab" type="button" aria-label="Start revision">${ic('play')}</button>`+TABS.slice(2).map(tabBtn).join('')+'</div>';
 $('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='fab'){if(decks.length)startStudy(mainIds(),'Today\'s revision');return}if(b.dataset.tab){stack=[];go(b.dataset.tab)}};
 $('#gear').onclick=()=>go('settings',null,true);
+const mq=matchMedia('(prefers-color-scheme: dark)');
+const themePref=()=>{try{return localStorage.getItem('prepo-theme')||'auto'}catch(e){return 'auto'}};
+const isDark=()=>{const t=themePref();return t==='dark'||(t==='auto'&&mq.matches)};
+function applyTheme(t){try{t==='auto'?localStorage.removeItem('prepo-theme'):localStorage.setItem('prepo-theme',t)}catch(e){}
+ if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+ document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=t==='auto'?(m.media.includes('dark')?'#15120f':'#f4f1ec'):(t==='dark'?'#15120f':'#f4f1ec'));
+ const d=isDark();$('#theme').innerHTML=`<svg class="i" viewBox="0 0 24 24">${IP[d?'sun':'moon']}</svg>`;$('#theme').setAttribute('aria-label',d?'Switch to day mode':'Switch to night mode')}
+$('#theme').onclick=()=>{applyTheme(isDark()?'light':'dark');toast(isDark()?'Night mode on':'Day mode on');if(tab==='settings')render()};
+mq.addEventListener?.('change',()=>applyTheme(themePref()));
+applyTheme(themePref());
 function go(v,arg,push){if(push)stack.push([tab,cur.arg]);tab=v;cur.arg=arg;render();scrollTo(0,0)}
 const cur={arg:null};
 function backNav(){const p=stack.pop();if(p){tab=p[0];cur.arg=p[1];render()}}
@@ -381,10 +393,20 @@ function vProgress(){
  <button class="wtile" data-go="settings" type="button">${ic('gear')}<div><b>Settings, sync and backup</b><small>Daily goal, exam date, GitHub sync, backup file</small></div>${ic('chev')}</button>
  <button class="wtile o" data-read="__search" type="button">${ic('list')}<div><b>Search all cards</b><small>Find any fact in your decks</small></div>${ic('chev')}</button>`;
 }
+function voiceCard(){
+ const L=voiceList().slice(0,25),cur=pickVoice(),r=P.meta.settings.rate||1;
+ const opts=L.map(v=>`<option value="${esc(v.voiceURI||v.name)}" ${cur&&v===cur?'selected':''}>${esc(v.name.replace(/\s*\(.*?\)\s*/g,' ').trim())}${/premium|enhanced|neural|natural|online/i.test(v.name)?' ★':''} · ${esc(v.lang)}</option>`).join('');
+ return `<div class="card"><h3 style="font-size:18px;margin-bottom:8px">Listen voice</h3>
+ ${L.length?`<label for="voiceSel">Voice (best ones first, ★ = high quality)</label><select id="voiceSel">${opts}</select>
+ <label for="rateSel" style="margin-top:10px">Speed</label><select id="rateSel">${[[.8,'Slow'],[.9,'A little slow'],[1,'Normal'],[1.1,'A little fast'],[1.2,'Fast']].map(([x,n])=>`<option value="${x}" ${Math.abs(r-x)<.01?'selected':''}>${n}</option>`).join('')}</select>
+ <button class="btn" id="voiceTry" type="button" style="margin-top:12px">${ic('volume')} Try this voice</button>`:'<p class="note">Voices are loading. Open this page again in a moment.</p>'}
+ <p class="note" style="margin-bottom:0">For the most natural voice, download one on your iPad or iPhone: Settings › Accessibility › Spoken Content › Voices › English. Pick a voice marked Premium or Enhanced (for example Ava, Zoe or the Indian English voice Rishi or Veena), then come back here and choose it.</p></div>
+ `}
 function vSettings(){
  setTitle('Settings',true);
  const s=P.meta.settings,total=decks.reduce((a,d)=>a+d.cards.length,0);
- return `<div class="card"><h3 style="font-size:18px;margin-bottom:8px">App update</h3><p class="note" style="margin-top:0" id="verNote">Get the newest cards and features. Your progress is kept.</p><button class="prim wide" id="updNow" type="button">Check for update</button></div>
+ return `<div class="card"><h3 style="font-size:18px;margin-bottom:8px">Day and night mode</h3><div class="seg" style="margin:0;background:var(--soft);box-shadow:none">${[['light','Day'],['dark','Night'],['auto','Auto']].map(([k,n])=>`<button type="button" data-theme-set="${k}" aria-pressed="${themePref()===k}">${n}</button>`).join('')}</div><p class="note" style="margin-bottom:0">Auto follows your iPad or iPhone setting. You can also tap the sun or moon button at the top of any screen.</p></div>
+ ${voiceCard()}<div class="card"><h3 style="font-size:18px;margin-bottom:8px">App update</h3><p class="note" style="margin-top:0" id="verNote">Get the newest cards and features. Your progress is kept.</p><button class="prim wide" id="updNow" type="button">Check for update</button></div>
  <div class="card"><h3 style="font-size:18px;margin-bottom:10px">Daily targets</h3>
  <div class="grid2"><div><label for="goal">Daily goal (cards)</label><input id="goal" type="number" min="1" max="1000" inputmode="numeric" value="${s.goal||50}"></div><div><label for="exam">Exam date</label><input id="exam" type="date" value="${esc(s.exam||'')}"></div>
  <div><label for="newPerDay">New cards per deck</label><input id="newPerDay" type="number" min="0" max="500" inputmode="numeric" value="${s.newPerDay}"></div><div><label for="newTotal">New cards in total</label><input id="newTotal" type="number" min="0" max="1000" inputmode="numeric" value="${s.newTotal??40}"></div></div>
@@ -397,7 +419,7 @@ function vSettings(){
  <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Backup file</h3><p class="note" style="margin-top:0">An extra copy of your progress, saved to Files or iCloud Drive.</p>
   <div class="row"><button class="btn" id="exp" type="button">Save backup</button><button class="btn" id="copy" type="button">Copy backup</button><label class="btn" style="display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;margin:0;cursor:pointer">Restore from file<input id="imp" type="file" accept=".json,application/json,text/plain" class="hidden"></label></div>
   <details style="margin-top:12px"><summary>Paste a backup instead</summary><textarea id="paste" rows="4" style="margin-top:8px"></textarea><button class="btn" id="pasteGo" type="button" style="margin-top:8px">Restore pasted backup</button></details></div>
- <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 7.</p></div>`;
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 8.</p></div>`;
 }
 
 /* ---------- study screen ---------- */
@@ -410,6 +432,7 @@ function startStudy(ids,title,only){
 function endStudy(){Q=null;$('#study').classList.add('hidden');render();if(changed())syncSoon(0)}
 function sprog(){const n=Q.count,t=Math.max(Q.total,n);$('#sprog').innerHTML=`<div class="bar"><b style="width:${t?n/t*100:0}%"></b></div><span>${n} / ${t}</span><span class="cnt" style="font-size:13px"><span class="n">${Q.N.length}</span><span class="l">${Q.L.filter(c=>stOf(c).d<=Date.now()+20*MIN).length}</span><span class="d">${Q.R.length}</span></span>`}
 function next(){
+ try{speechSynthesis.cancel()}catch(e){}speaking=null;
  Q.cur=pick();Q.shown=false;Q.at=Date.now();sprog();$('#undo').disabled=!Q.undo;
  if(!Q.cur){
   const now=Date.now(),later=Q.L.map(stOf).filter(Boolean).sort((a,b)=>a.d-b.d)[0];
@@ -462,7 +485,33 @@ function undo(){
 function hideCard(cid){P.meta.hide[cid]=[1,Date.now()];flushSoon(1500)}
 function unhideCard(cid){P.meta.hide[cid]=[0,Date.now()];flushSoon(1500)}
 function toggleBm(cid){const on=!isBm(cid);P.meta.bm[cid]=[on?1:0,Date.now()];flushSoon(1500);return on}
-function say(cid){try{const {card}=cardMap[cid];speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(card.q+'. '+(card.a||''));u.lang='en-IN';u.rate=.95;speechSynthesis.speak(u)}catch(e){toast('Listening is not available on this device.')}}
+const BADV=/Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley|Hysterical/i;
+function voiceList(){let v=[];try{v=speechSynthesis.getVoices()}catch(e){}
+ return v.filter(x=>/^en/i.test(x.lang)&&!BADV.test(x.name)).map(x=>{let sc=0;const n=x.name;
+  if(/premium/i.test(n))sc+=60;else if(/enhanced|neural|natural|online/i.test(n))sc+=45;
+  if(/google/i.test(n))sc+=25;
+  if(/en[-_]IN/i.test(x.lang))sc+=14;else if(/en[-_](GB|US|AU|IE)/i.test(x.lang))sc+=10;
+  if(/Ava|Zoe|Samantha|Daniel|Karen|Moira|Rishi|Veena|Serena|Allison|Evan|Nathan|Joelle|Noelle|Susan|Tom|Isha|Aria|Jenny|Sonia|Libby|Neerja|Prabhat/i.test(n))sc+=10;
+  return {v:x,sc}}).sort((a,b)=>b.sc-a.sc).map(o=>o.v)}
+function pickVoice(){const L=voiceList(),want=P.meta.settings.voice;return (want&&L.find(v=>v.voiceURI===want||v.name===want))||L[0]||null}
+function speakText(t){return String(t||'')
+ .replace(/\n?\((?:The book|The book's|Not in the book|If an exam)[^)]*\)/gi,'').replace(/\*\*/g,'')
+ .replace(/\bsq\.? ?km\b/gi,'square kilometres').replace(/(\d)\s?km\b/gi,'$1 kilometres').replace(/(\d)\s?cm\b/g,'$1 centimetres').replace(/(\d)\s?m\b/g,'$1 metres').replace(/(\d)\s?ha\b/g,'$1 hectares')
+ .replace(/°\s?C\b/g,' degrees Celsius').replace(/°/g,' degrees ').replace(/′/g,' minutes').replace(/(\d)\s?[–-]\s?(\d)/g,'$1 to $2').replace(/&/g,' and ')
+ .replace(/\be\.g\./gi,'for example').replace(/\bi\.e\./gi,'that is').replace(/\bvs\b/gi,'versus').replace(/\bapprox\./gi,'about')
+ .replace(/\n\(([a-d])\)\s*/g,'. Option $1: ').replace(/^\s*(\d+)\.\s+/gm,'$1, ').replace(/\n+/g,'. ').replace(/\s*[:;]\s*/g,', ').replace(/\s{2,}/g,' ').trim()}
+let speaking=null;
+function say(cid,btn){try{
+ if(speaking===cid&&speechSynthesis.speaking){speechSynthesis.cancel();speaking=null;if(btn)btn.innerHTML=ic('volume')+'Listen';return}
+ const {card}=cardMap[cid];speechSynthesis.cancel();
+ const v=pickVoice(),rate=P.meta.settings.rate||1;
+ const parts=[speakText(card.q)];if(Q&&Q.shown&&card.a)parts.push('Answer.',speakText(card.a));
+ const chunks=parts.flatMap(t=>t.match(/[^.!?]+[.!?]*/g)||[t]).map(x=>x.trim()).filter(Boolean);
+ speaking=cid;if(btn)btn.innerHTML=ic('x')+'Stop';
+ chunks.forEach((c,k)=>{const u=new SpeechSynthesisUtterance(c);if(v){u.voice=v;u.lang=v.lang}else u.lang='en-IN';u.rate=rate*.95;u.pitch=1;
+  if(k===chunks.length-1)u.onend=u.onerror=()=>{if(speaking===cid){speaking=null;if(btn&&btn.isConnected)btn.innerHTML=ic('volume')+'Listen'}};speechSynthesis.speak(u)});
+}catch(e){toast('Listening is not available on this device.')}}
+try{speechSynthesis.onvoiceschanged=()=>{if(tab==='settings'&&!Q)render()}}catch(e){}
 
 /* ---------- cloud sync (private GitHub gist) ---------- */
 const GKEY='ossc-gh-sync',GFILE='ossc-progress.json',GDESC='OSSC CGL flashcards progress (keep this, the app syncs to it)';
@@ -581,7 +630,9 @@ $('#main').addEventListener('click',e=>{
  else if(ds.unhide){unhideCard(ds.unhide);const y=scrollY;render();scrollTo(0,y);toast('Card restored to its deck.')}
  else if(ds.act==='unhideall'){for(const c of hidIds())unhideCard(c);render();toast('All cards restored.')}
  else if(ds.act==='computer'){stack=[];go('topics');setTimeout(()=>$('#g-Computer')?.scrollIntoView({behavior:'smooth'}),50)}
- else if(t.id==='saveSet'){const n=(id,a,b,d)=>Math.max(a,Math.min(b,parseInt($('#'+id).value,10)||d));P.meta.settings={newPerDay:n('newPerDay',0,500,10),newTotal:n('newTotal',0,1000,40),goal:n('goal',1,1000,50),exam:$('#exam').value||'',st:Date.now()};flushSoon(100);toast('Saved.')}
+ else if(t.id==='saveSet'){const n=(id,a,b,d)=>Math.max(a,Math.min(b,parseInt($('#'+id).value,10)||d));P.meta.settings={...P.meta.settings,newPerDay:n('newPerDay',0,500,10),newTotal:n('newTotal',0,1000,40),goal:n('goal',1,1000,50),exam:$('#exam').value||'',st:Date.now()};flushSoon(100);toast('Saved.')}
+ else if(ds.themeSet){applyTheme(ds.themeSet);render()}
+ else if(t.id==='voiceTry'){try{speechSynthesis.cancel();const v=pickVoice(),u=new SpeechSynthesisUtterance('Chilika is the largest brackish water lagoon in Asia. It became India\'s first Ramsar site in 1981.');if(v){u.voice=v;u.lang=v.lang}u.rate=(P.meta.settings.rate||1)*.95;speechSynthesis.speak(u)}catch(err){toast('Listening is not available on this device.')}}
  else if(t.id==='updNow')checkUpdate(t);
  else if(t.id==='ghConnect')ghConnect();
  else if(t.id==='ghSyncNow')sync();
@@ -590,12 +641,12 @@ $('#main').addEventListener('click',e=>{
  else if(t.id==='copy'){navigator.clipboard.writeText(backup()).then(()=>toast('Backup copied. Paste it into Notes or a message to yourself.'),()=>{$('#paste').value=backup();$('#paste').closest('details').open=true;toast('Copy the text in the box below.')})}
  else if(t.id==='pasteGo')restore($('#paste').value);
 });
-$('#main').addEventListener('change',e=>{if(e.target.id==='imp'){const f=e.target.files[0];if(f)f.text().then(restore);e.target.value=''}});
+$('#main').addEventListener('change',e=>{if(e.target.id==='voiceSel'||e.target.id==='rateSel'){P.meta.settings={...P.meta.settings,voice:$('#voiceSel').value,rate:+$('#rateSel').value,st:Date.now()};flushSoon(1000);return}if(e.target.id==='imp'){const f=e.target.files[0];if(f)f.text().then(restore);e.target.value=''}});
 $('#main').addEventListener('input',e=>{if(e.target.id==='q'){readQ=e.target.value;renderSearch()}});
 $('#sback').onclick=endStudy;$('#undo').onclick=undo;
 $('#act').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='reveal'){Q.shown=true;renderCard()}else if(b.id==='fin')endStudy();else if(b.dataset.g)answer(+b.dataset.g)};
 $('#face').onclick=e=>{
- const f=e.target.closest('[data-f]');if(f&&Q){if(f.dataset.f==='bm'){const on=toggleBm(Q.cur);f.classList.toggle('on',on);f.innerHTML=ic('bookmark')+(on?'Bookmarked':'Bookmark')}else if(f.dataset.f==='say')say(Q.cur);else if(f.dataset.f==='hide'){const c=Q.cur;hideCard(c);Q.R=Q.R.filter(x=>x!==c);Q.N=Q.N.filter(x=>x!==c);Q.L=Q.L.filter(x=>x!==c);Q.total=Math.max(0,Q.total-1);Q.undo=null;toast('Moved to Not relevant cards. You can restore it from Flashcards.');next()}else if(f.dataset.f==='map')openZoom(f.dataset.m);return}
+ const f=e.target.closest('[data-f]');if(f&&Q){if(f.dataset.f==='bm'){const on=toggleBm(Q.cur);f.classList.toggle('on',on);f.innerHTML=ic('bookmark')+(on?'Bookmarked':'Bookmark')}else if(f.dataset.f==='say')say(Q.cur,f);else if(f.dataset.f==='hide'){const c=Q.cur;hideCard(c);Q.R=Q.R.filter(x=>x!==c);Q.N=Q.N.filter(x=>x!==c);Q.L=Q.L.filter(x=>x!==c);Q.total=Math.max(0,Q.total-1);Q.undo=null;toast('Moved to Not relevant cards. You can restore it from Flashcards.');next()}else if(f.dataset.f==='map')openZoom(f.dataset.m);return}
  const im=e.target.closest('img');if(im&&Q&&Q.shown){openZoom(im.getAttribute('src'));return}
  if(Q&&Q.cur&&!Q.shown){Q.shown=true;renderCard()}};
 let sx=null,sy=null;
