@@ -1,0 +1,354 @@
+{
+"id": "odisha-05",
+"name": "Geographical Features of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-05-001",
+"q": "On which coast of India does Odisha lie?",
+"a": "Eastern coast, along the Bay of Bengal"
+},
+{
+"id": "odisha-05-002",
+"q": "The Bay of Bengal lies on which sides of Odisha?",
+"a": "East and south-east"
+},
+{
+"id": "odisha-05-003",
+"q": "What is Odisha's rank among Indian states by population (Census 2011)?",
+"a": "11th"
+},
+{
+"id": "odisha-05-004",
+"q": "What is the latitudinal and longitudinal extent of Odisha?",
+"a": "17°49′ N to 22°34′ N and 81°27′ E to 87°29′ E"
+},
+{
+"id": "odisha-05-005",
+"q": "What share of India's land area does Odisha cover?",
+"a": "About 4.73% (1,55,707 sq km)"
+},
+{
+"id": "odisha-05-006",
+"q": "How long is the coastline of Odisha?",
+"a": "About 480 km (Odisha government figure)\n(The book says about 450 km. If an exam offers only 450 km, pick that.)"
+},
+{
+"id": "odisha-05-007",
+"q": "Odisha's coastline stretches between which two places?",
+"a": "From Ichchapuram in the south to the Subarnarekha river in the north-east"
+},
+{
+"id": "odisha-05-008",
+"q": "Odisha bulges out between which two places?",
+"a": "From Brahmagiri on Chilika Lake (south-west) to Chandabali (north-east)"
+},
+{
+"id": "odisha-05-009",
+"q": "Which state borders Odisha to the north?",
+"a": "Jharkhand"
+},
+{
+"id": "odisha-05-010",
+"q": "Which state borders Odisha to the north-east?",
+"a": "West Bengal"
+},
+{
+"id": "odisha-05-011",
+"q": "Which state borders Odisha to the south?",
+"a": "Andhra Pradesh"
+},
+{
+"id": "odisha-05-012",
+"q": "Which state borders Odisha to the west and north-west?",
+"a": "Chhattisgarh"
+},
+{
+"id": "odisha-05-013",
+"q": "What nicknames does Bhubaneswar have?",
+"a": "Temple City (also called the Cathedral City)"
+},
+{
+"id": "odisha-05-014",
+"q": "Look at the map. Name the neighbours of Odisha from north to south.",
+"a": "Jharkhand (north), West Bengal (north-east), Chhattisgarh (west), Andhra Pradesh (south), and the Bay of Bengal (east)",
+"img": "img/odisha/location-map.jpg"
+},
+{
+"id": "odisha-05-015",
+"q": "Into how many physiographic regions is Odisha divided?",
+"a": "Five"
+},
+{
+"id": "odisha-05-016",
+"q": "Name the five physiographic regions of Odisha.",
+"a": "1. Coastal Plains (east)\n2. Middle Mountainous and Highlands Region\n3. Central Plateaus\n4. Western Rolling Uplands\n5. River Valleys and Flood Plains"
+},
+{
+"id": "odisha-05-017",
+"q": "Which physiographic region of Odisha covers about three-fourths of the state?",
+"a": "The Middle Mountainous and Highlands Region"
+},
+{
+"id": "odisha-05-018",
+"q": "The coastal plains of Odisha belong to which geological period?",
+"a": "Post-Tertiary (recent depositional landforms)"
+},
+{
+"id": "odisha-05-019",
+"q": "The coastal plains of Odisha stretch between which two rivers?",
+"a": "From the Subarnarekha (north-east) to the Rushikulya (south-west)"
+},
+{
+"id": "odisha-05-020",
+"q": "Which contour line marks the western boundary of Odisha's coastal plains?",
+"a": "The 75 m contour"
+},
+{
+"id": "odisha-05-021",
+"q": "Which region of Odisha is called the \"Rice Bowl of Odisha\"?",
+"a": "The coastal plains"
+},
+{
+"id": "odisha-05-022",
+"q": "Which region of Odisha is called the \"Hexadeltaic region\" or \"Gift of Six Rivers\"?",
+"a": "The coastal plains"
+},
+{
+"id": "odisha-05-023",
+"q": "Name the six rivers that form the Hexadeltaic region of Odisha.",
+"a": "Subarnarekha, Budhabalanga, Baitarani, Brahmani, Mahanadi and Rushikulya"
+},
+{
+"id": "odisha-05-024",
+"q": "Where are the coastal plains of Odisha widest and where narrowest?",
+"a": "Widest in the middle (Mahanadi delta), narrowest along the Chilika coast"
+},
+{
+"id": "odisha-05-025",
+"q": "What are the three sub-divisions of Odisha's coastal plains?",
+"a": "1. Northern Coastal Plains (Balasore Plains)\n2. Middle Coastal Plains (Cuttack–Puri Plain)\n3. Southern Coastal Plains (Rushikulya Plains)"
+},
+{
+"id": "odisha-05-026",
+"q": "The Northern Coastal Plains (Balasore Plains) are formed by which rivers?",
+"a": "Subarnarekha and Budhabalanga, up to the Baitarani"
+},
+{
+"id": "odisha-05-027",
+"q": "The Middle Coastal Plains are formed by the deltas of which rivers?",
+"a": "Baitarani, Brahmani and Mahanadi (with the Salandi)"
+},
+{
+"id": "odisha-05-028",
+"q": "The Mahanadi delta lies in which coastal plain?",
+"a": "The Middle Coastal Plain (Cuttack–Puri Plain). It is the widest delta."
+},
+{
+"id": "odisha-05-029",
+"q": "Which coastal plain includes the lacustrine (lake) plain of Chilika?",
+"a": "The Southern Coastal Plains (Rushikulya Plains)"
+},
+{
+"id": "odisha-05-030",
+"q": "What are the three zones of the coastal plains, from the sea inland?",
+"a": "Salt Tract, Arable Tract, Sub-montane Tract"
+},
+{
+"id": "odisha-05-031",
+"q": "What is the Salt Tract of Odisha's coast?",
+"a": "A belt 4.8 to 9.6 km wide along the shore, salty, with tidal forest and no farming"
+},
+{
+"id": "odisha-05-032",
+"q": "Which part of Odisha's coast is called the \"Little Sunderbans\"?",
+"a": "The Salt Tract in the Mahanadi delta, covered with tidal (mangrove) forest"
+},
+{
+"id": "odisha-05-033",
+"q": "Which tract of the coastal plains is called the \"rice country\"?",
+"a": "The Arable Tract, the richest farming part of the state"
+},
+{
+"id": "odisha-05-034",
+"q": "Which tract of the coastal plains is called the \"zone of transition\"?",
+"a": "The Sub-montane Tract, where the arable plain meets the spurs of the Eastern Ghats"
+},
+{
+"id": "odisha-05-035",
+"q": "Which soil is mostly found in the Sub-montane Tract?",
+"a": "Red soil (with some laterite)"
+},
+{
+"id": "odisha-05-036",
+"q": "What is the elevation of Odisha's Middle Mountainous region?",
+"a": "About 610 to 1,068 m"
+},
+{
+"id": "odisha-05-037",
+"q": "The Middle Mountainous region is mostly made of which hills?",
+"a": "The Eastern Ghats"
+},
+{
+"id": "odisha-05-038",
+"q": "Which rivers cut deep, narrow valleys through Odisha's middle mountainous region?",
+"a": "Baitarani, Brahmani, Mahanadi, Rushikulya, Vamsadhara and Nagavali"
+},
+{
+"id": "odisha-05-039",
+"q": "Odisha's middle mountains run between which two districts?",
+"a": "From Mayurbhanj (north-east) to Malkangiri (south-west)\n(The book says north-west for Malkangiri. It is in the south-west.)"
+},
+{
+"id": "odisha-05-040",
+"q": "Which mountains of Odisha are said to be of volcanic origin with a dome shape?",
+"a": "Simlipal and Meghasani mountains"
+},
+{
+"id": "odisha-05-041",
+"q": "What is the height of Meghasani peak?",
+"a": "About 1,147 m (Mayurbhanj)"
+},
+{
+"id": "odisha-05-042",
+"q": "Name the mountains of the Baitarani–Brahmani interfluve.",
+"a": "Malayagiri (1,170 m), Mankadnacha (1,092 m) and Gandhamardan (1,044 m)"
+},
+{
+"id": "odisha-05-043",
+"q": "Which part of the middle mountains is called a \"poly-cyclic\" region?",
+"a": "The Malayagiri–Mankadnacha–Gandhamardan mountains"
+},
+{
+"id": "odisha-05-044",
+"q": "Which peaks lie in the common interfluve of the Mahanadi, Rushikulya and Vamsadhara?",
+"a": "Singaraju, Mahendragiri (both above 1,500 m) and Devagiri"
+},
+{
+"id": "odisha-05-045",
+"q": "Which are the highest mountain ranges of Odisha?",
+"a": "The Potangi and Chandragiri ranges"
+},
+{
+"id": "odisha-05-046",
+"q": "The Potangi and Chandragiri ranges separate which river basins?",
+"a": "The Sabari basin and the Nagavali basin"
+},
+{
+"id": "odisha-05-047",
+"q": "Name some high peaks of the Potangi–Chandragiri range besides Deomali.",
+"a": "Sinkaram (1,620 m), Golikonda and Turiakonda (1,598 m)"
+},
+{
+"id": "odisha-05-048",
+"q": "What is the height of Mahendragiri?",
+"a": "About 1,501 m (Gajapati district)"
+},
+{
+"id": "odisha-05-049",
+"q": "What is the height of Niyamgiri?",
+"a": "About 1,515 m"
+},
+{
+"id": "odisha-05-050",
+"q": "Which peaks of Odisha are above 1,600 m?",
+"a": "Deomali (1,672 m), Sinkaram (1,620 m) and Golikonda (1,617 m)\n(The book's text gives Golikonda 1,643 m but its table gives 1,617 m.)"
+},
+{
+"id": "odisha-05-051",
+"q": "What is the elevation of Odisha's Central Plateaus?",
+"a": "About 305 to 610 m"
+},
+{
+"id": "odisha-05-052",
+"q": "How many central plateaus does Odisha have?",
+"a": "Two"
+},
+{
+"id": "odisha-05-053",
+"q": "Name the two central plateaus of Odisha.",
+"a": "1. Panposh–Keonjhar–Pallahara Plateau (upper Baitarani basin)\n2. Nabarangpur–Jeypore Plateau (upper Sabari basin)"
+},
+{
+"id": "odisha-05-054",
+"q": "Which river drains the Panposh–Keonjhar–Pallahara Plateau?",
+"a": "The Baitarani"
+},
+{
+"id": "odisha-05-055",
+"q": "Which plateau of Odisha gets the most rain, over 178 cm a year?",
+"a": "The Nabarangpur–Jeypore Plateau (upper Sabari basin)"
+},
+{
+"id": "odisha-05-056",
+"q": "Which river drains the Nabarangpur–Jeypore Plateau?",
+"a": "The Sabari"
+},
+{
+"id": "odisha-05-057",
+"q": "What is the elevation of the Western Rolling Uplands?",
+"a": "About 153 to 305 m"
+},
+{
+"id": "odisha-05-058",
+"q": "Which landform of Odisha is lower: Western Rolling Uplands or Central Plateaus?",
+"a": "Western Rolling Uplands (153 to 305 m)"
+},
+{
+"id": "odisha-05-059",
+"q": "Name the units of the Western Rolling Uplands with their river basins.",
+"a": "Rajgangpur–Panposh (Koel, Sankh)\nJharsuguda (Ib)\nBargarh (Jira, Jhaun)\nBalangir–Titilagarh–Patnagarh (north Tel)\nBhawanipatna (south Tel)\nMalkangiri (Sabari)"
+},
+{
+"id": "odisha-05-060",
+"q": "The Jharsuguda uplands lie in which river basin?",
+"a": "The Ib basin"
+},
+{
+"id": "odisha-05-061",
+"q": "What is the elevation of Odisha's river valleys and flood plains?",
+"a": "About 75 to 150 m"
+},
+{
+"id": "odisha-05-062",
+"q": "Name the important river valleys of Odisha.",
+"a": "Mahanadi, Brahmani and Vamsadhara valleys"
+},
+{
+"id": "odisha-05-063",
+"q": "Which physiographic part of Odisha is best for farming?",
+"a": "The flood plains of the rivers (like the Mahanadi)"
+},
+{
+"id": "odisha-05-064",
+"q": "Look at the physical map. Which lake lies on the coast between the Puri coast and the Ganjam coast?",
+"a": "Chilika Lake",
+"img": "img/odisha/physical-map.jpg"
+},
+{
+"id": "odisha-05-065",
+"q": "Name some natural lakes of Odisha.",
+"a": "Chilika, Ansupa, Sar, Tampara"
+},
+{
+"id": "odisha-05-066",
+"q": "Name some artificial lakes (reservoirs) of Odisha.",
+"a": "Hirakud, Rengali, Balimela, Naraj, Jobra, Mandira, Hadagarh, Poteru"
+},
+{
+"id": "odisha-05-067",
+"q": "Which is the only major port of Odisha?",
+"a": "Paradip, a deep-water port opened in 1966\n(The book calls it India's deepest natural port. Sources do not agree that it is natural, so learn it as a deep-water port.)"
+},
+{
+"id": "odisha-05-068",
+"q": "Name the medium ports of Odisha mentioned with Paradip.",
+"a": "Gopalpur and Chandbali"
+},
+{
+"id": "odisha-05-069",
+"q": "What kind of port is Dhamra?",
+"a": "Today a large deep-water, all-weather port (run by Adani Ports)\n(The book calls it a fishing port.)"
+}
+]
+}
