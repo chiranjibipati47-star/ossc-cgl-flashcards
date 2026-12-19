@@ -1,0 +1,683 @@
+{
+"id": "odisha-06",
+"name": "Climate and Soils of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-06-001",
+"q": "What type of climate does Odisha have?",
+"a": "Tropical monsoon climate"
+},
+{
+"id": "odisha-06-002",
+"q": "Why is Odisha's weather fairly equable through the year?",
+"a": "Because of the moderating influence of the nearby sea"
+},
+{
+"id": "odisha-06-003",
+"q": "What are the three main seasons of Odisha?",
+"a": "Summer, Rainy (monsoon) and Winter"
+},
+{
+"id": "odisha-06-004",
+"q": "When is the summer season in Odisha?",
+"a": "March to June"
+},
+{
+"id": "odisha-06-005",
+"q": "What is the usual maximum summer temperature in Odisha?",
+"a": "Above 40°C"
+},
+{
+"id": "odisha-06-006",
+"q": "Which western districts of Odisha reach 40–46°C in summer?",
+"a": "Sundargarh, Sambalpur, Bargarh, Balangir and Kalahandi (the book also lists Mayurbhanj)\n(The book says \"almost throughout the year\". These highs come in the summer months.)"
+},
+{
+"id": "odisha-06-007",
+"q": "When is the rainy season in Odisha?",
+"a": "From June–July to mid-October"
+},
+{
+"id": "odisha-06-008",
+"q": "Which monsoon brings most of Odisha's rain?",
+"a": "The South-West monsoon"
+},
+{
+"id": "odisha-06-009",
+"q": "When does the South-West monsoon reach Odisha's coastal plain?",
+"a": "Around 5 to 10 June"
+},
+{
+"id": "odisha-06-010",
+"q": "By when does the whole of Odisha come under the South-West monsoon?",
+"a": "By mid-June to July\n(The book's text says July, but its answer key says June. IMD's normal date for covering Odisha is about mid-June.)"
+},
+{
+"id": "odisha-06-011",
+"q": "When does the South-West monsoon withdraw from Odisha?",
+"a": "By mid-October"
+},
+{
+"id": "odisha-06-012",
+"q": "In which season do Odisha's coastal areas face cyclones and tornadoes?",
+"a": "The rainy (monsoon) season"
+},
+{
+"id": "odisha-06-013",
+"q": "What is the average annual rainfall of Odisha?",
+"a": "About 145 cm (normal about 1,450 mm), most of it from July to September\n(The book says 200 cm. If an exam offers 200 cm and not 145–150 cm, pick 200 cm.)"
+},
+{
+"id": "odisha-06-014",
+"q": "Which is the wettest month in Odisha?",
+"a": "July (the book's answer). August gets about as much rain."
+},
+{
+"id": "odisha-06-015",
+"q": "How variable is rainfall in north and north-east Odisha compared to the south and south-west?",
+"a": "Below 15% in the north and north-east; 15–20% in the south and south-west"
+},
+{
+"id": "odisha-06-016",
+"q": "What is the relative humidity of coastal and inland Odisha in the monsoon?",
+"a": "About 75% on the coast and about 60% inland"
+},
+{
+"id": "odisha-06-017",
+"q": "Which rainfall counts as \"high annual rainfall\" in Odisha?",
+"a": "Above 155 cm"
+},
+{
+"id": "odisha-06-018",
+"q": "Which river basins form the high annual rainfall region of northern Odisha?",
+"a": "Budhabalanga, Baitarani, Brahmani and the Ib (a tributary of the Mahanadi)"
+},
+{
+"id": "odisha-06-019",
+"q": "Which districts lie in the high annual rainfall region of northern Odisha?",
+"a": "Mayurbhanj, north and west Kendujhar, Pallahara (Lahara) sub-division of Angul, Sundargarh and east Sambalpur"
+},
+{
+"id": "odisha-06-020",
+"q": "Why does northern Odisha get high annual rainfall?",
+"a": "Because of cyclones (depressions) in the monsoon season"
+},
+{
+"id": "odisha-06-021",
+"q": "Which area of south-east Odisha also gets high annual rainfall?",
+"a": "The horseshoe-shaped lower Brahmani–Mahanadi area, edged by Bhadrak, Sukinda, Kendrapara and Cuttack"
+},
+{
+"id": "odisha-06-022",
+"q": "Which rainfall counts as \"low annual rainfall\" in Odisha?",
+"a": "135 cm or less"
+},
+{
+"id": "odisha-06-023",
+"q": "Where is the low annual rainfall region of Odisha mostly found?",
+"a": "South-east Odisha (Vamsadhara and Rushikulya basins, Ganjam, east Koraput, west Puri), plus the upper Tel basin, the Bargarh uplands and the middle Brahmani basin"
+},
+{
+"id": "odisha-06-024",
+"q": "Why do Odisha's low rainfall areas get less rain?",
+"a": "They lie in the direct path of neither the cyclones nor the monsoon winds from the Bay of Bengal"
+},
+{
+"id": "odisha-06-025",
+"q": "When is the winter season in Odisha?",
+"a": "Mid-October to February"
+},
+{
+"id": "odisha-06-026",
+"q": "What are winter temperatures on Odisha's coast and in the interior?",
+"a": "About 18–25°C on the coast; down to about 7°C in the interior"
+},
+{
+"id": "odisha-06-027",
+"q": "Which parts of Odisha have the coldest winters, down to 3–4°C?",
+"a": "Koraput and Kandhamal"
+},
+{
+"id": "odisha-06-028",
+"q": "Which months of Odisha's winter are dry?",
+"a": "January and February (some rain falls in October and November)"
+},
+{
+"id": "odisha-06-029",
+"q": "Into how many local seasons is the Odia year divided?",
+"a": "Six"
+},
+{
+"id": "odisha-06-030",
+"q": "Name the six local seasons of Odisha in order.",
+"a": "Grishma (summer), Barsa (rainy), Sarata (autumn), Hemanta (early winter), Sisira (winter), Basanta (spring)"
+},
+{
+"id": "odisha-06-031",
+"q": "Which Odia months make up Grishma, and when is it?",
+"a": "Vaisakha and Jyestha (mid-April to mid-June)"
+},
+{
+"id": "odisha-06-032",
+"q": "Which Odia months make up Barsa, and when is it?",
+"a": "Ashadha and Shravana (mid-June to mid-August)"
+},
+{
+"id": "odisha-06-033",
+"q": "Which Odia months make up Sarata (autumn), and when is it?",
+"a": "Bhadraba and Aswina (mid-August to mid-October)"
+},
+{
+"id": "odisha-06-034",
+"q": "Which Odia months make up Hemanta, and when is it?",
+"a": "Kartika and Margasira (mid-October to mid-December)"
+},
+{
+"id": "odisha-06-035",
+"q": "Which Odia months make up Sisira, and when is it?",
+"a": "Pausa and Magha (mid-December to mid-February)"
+},
+{
+"id": "odisha-06-036",
+"q": "Which Odia months make up Basanta (spring), and when is it?",
+"a": "Phalguna and Chaitra (mid-February to mid-April)"
+},
+{
+"id": "odisha-06-037",
+"q": "Why is monsoon rainfall the most important rain for Odisha?",
+"a": "It directly controls crop production and crop conditions"
+},
+{
+"id": "odisha-06-038",
+"q": "When is monsoon rainfall in Odisha called high, and when low?",
+"a": "High above 140 cm; low below 120 cm (hardly enough for a good paddy harvest)"
+},
+{
+"id": "odisha-06-039",
+"q": "Which areas of Odisha get high monsoon rainfall?",
+"a": "The Ib basin and north Baitarani basin (east Sambalpur, west Sundargarh, Keonjhar Sadar), and Phulbani and Phiringia"
+},
+{
+"id": "odisha-06-040",
+"q": "Which areas of Odisha get low monsoon rainfall?",
+"a": "South-west Odisha and the middle Baitarani basin north-east of Talcher"
+},
+{
+"id": "odisha-06-041",
+"q": "Which crop does winter rainfall help in Odisha?",
+"a": "Rabi crops"
+},
+{
+"id": "odisha-06-042",
+"q": "When is winter rainfall in Odisha called high, and when low?",
+"a": "High above 5 cm; low below 2.5 cm"
+},
+{
+"id": "odisha-06-043",
+"q": "Where is the high winter rainfall region of Odisha?",
+"a": "North Odisha, from Baripada (east) to Sundargarh (west): north-east Sambalpur, north Keonjhar, almost all Mayurbhanj, middle Balasore"
+},
+{
+"id": "odisha-06-044",
+"q": "Which coastal areas of Odisha get more than 5 cm of winter rain?",
+"a": "Puri and Khurda (also the Phulbani–Phiringia plateau)"
+},
+{
+"id": "odisha-06-045",
+"q": "Which district of Odisha gets low winter rainfall and is mostly a single-crop area?",
+"a": "Koraput (south-west Odisha)"
+},
+{
+"id": "odisha-06-046",
+"q": "What is Odisha's climate under Köppen's classification?",
+"a": "Tropical savanna (Aw)"
+},
+{
+"id": "odisha-06-047",
+"q": "What is Odisha's climate under Thornthwaite's classification?",
+"a": "Sub-humid, with deficient winter rain"
+},
+{
+"id": "odisha-06-048",
+"q": "Under SB Chatterjee's classification, which climate does coastal Odisha have?",
+"a": "Tropical savanna"
+},
+{
+"id": "odisha-06-049",
+"q": "Into how many agro-climatic zones is Odisha divided?",
+"a": "10"
+},
+{
+"id": "odisha-06-050",
+"q": "Name the 10 agro-climatic zones of Odisha.",
+"a": "North-Western Plateau, North-Central Plateau, North-Eastern Coastal Plain, East & South-Eastern Coastal Plain, North-Eastern Ghats, Eastern Ghats Highland, South-Eastern Ghats, Western Undulating Zone, Western Central Table Land, Mid Central Table Land"
+},
+{
+"id": "odisha-06-051",
+"q": "Which districts are in the North-Western Plateau agro-climatic zone, and what is its climate?",
+"a": "Sundargarh, Jharsuguda, parts of Deogarh and Sambalpur. Hot and moist sub-humid."
+},
+{
+"id": "odisha-06-052",
+"q": "Which districts are in the North-Central Plateau agro-climatic zone?",
+"a": "Mayurbhanj and most of Keonjhar (except Anandapur and Ghasipura blocks). Hot and moist sub-humid."
+},
+{
+"id": "odisha-06-053",
+"q": "Which districts are in the North-Eastern Coastal Plain agro-climatic zone, and what is its climate?",
+"a": "Balasore, Bhadrak, parts of Jajpur and Hatadihi block of Keonjhar. Moist sub-humid."
+},
+{
+"id": "odisha-06-054",
+"q": "Which agro-climatic zone of Odisha has a \"hot and humid\" climate?",
+"a": "East & South-Eastern Coastal Plain (Kendrapara, Khurda, Jagatsinghpur, Puri, parts of Cuttack, Nayagarh and Ganjam)"
+},
+{
+"id": "odisha-06-055",
+"q": "Which districts are in the North-Eastern Ghats agro-climatic zone?",
+"a": "Phulbani (Kandhamal), Rayagada, Gajapati, part of Ganjam, small patches of Koraput"
+},
+{
+"id": "odisha-06-056",
+"q": "Which districts are in the Eastern Ghats Highland zone, and what is its climate?",
+"a": "Most of Koraput and Nabarangpur. Warm and humid."
+},
+{
+"id": "odisha-06-057",
+"q": "Which district makes up the South-Eastern Ghats agro-climatic zone?",
+"a": "Malkangiri (and parts of Koraput). Warm and humid.\n(The book says parts of Keonjhar, which is a misprint.)"
+},
+{
+"id": "odisha-06-058",
+"q": "Which districts are in the Western Undulating Zone, and which soils are found there?",
+"a": "Kalahandi and Nuapada. Red and Mixed Red & Black soils."
+},
+{
+"id": "odisha-06-059",
+"q": "Which districts are in the Western Central Table Land zone?",
+"a": "Bargarh, Balangir, Boudh, Sonepur, parts of Sambalpur and Jharsuguda"
+},
+{
+"id": "odisha-06-060",
+"q": "Which districts are in the Mid Central Table Land zone?",
+"a": "Angul, Dhenkanal, parts of Cuttack and Jajpur"
+},
+{
+"id": "odisha-06-061",
+"q": "Match the agro-climatic zones with their climate: North-Western Plateau, Eastern Ghats Highland, North-Eastern Coastal Plain, East & South-Eastern Coastal Plain.",
+"a": "North-Western Plateau: hot and moist sub-humid\nEastern Ghats Highland: warm and humid\nNorth-Eastern Coastal Plain: moist sub-humid\nEast & South-Eastern Coastal Plain: hot and humid"
+},
+{
+"id": "odisha-06-062",
+"q": "What is a cyclone?",
+"a": "A large rotating mass of air with low pressure at the centre, surrounded by higher pressure"
+},
+{
+"id": "odisha-06-063",
+"q": "Which way do cyclone winds rotate in the Northern Hemisphere?",
+"a": "Anticlockwise (clockwise in the Southern Hemisphere)"
+},
+{
+"id": "odisha-06-064",
+"q": "What were the dates of the 1999 Odisha Super Cyclone?",
+"a": "25 October to 4 November 1999 (landfall near Paradip on 29 October)"
+},
+{
+"id": "odisha-06-065",
+"q": "Which was the most severe cyclone ever to hit Odisha?",
+"a": "The 1999 Odisha Super Cyclone"
+},
+{
+"id": "odisha-06-066",
+"q": "Which cyclone hit Odisha in October 2018, and which districts did it hit?",
+"a": "Cyclone Titli (8–12 Oct 2018), mostly Ganjam and Gajapati. It made landfall near Palasa, Andhra Pradesh, just south of Odisha.\n(The book calls it a severe cyclonic storm. IMD rated it a very severe cyclonic storm.)"
+},
+{
+"id": "odisha-06-067",
+"q": "Which cyclone of October 2014 affected 16 districts of Odisha?",
+"a": "Cyclone Hudhud (8–14 Oct 2014). It made landfall at Visakhapatnam (Andhra Pradesh)."
+},
+{
+"id": "odisha-06-068",
+"q": "Which cyclone hit Gopalpur (Ganjam) in October 2013?",
+"a": "Cyclone Phailin (5–14 Oct 2013), an extremely severe cyclonic storm"
+},
+{
+"id": "odisha-06-069",
+"q": "Name the cyclones in the book's list besides the big ones (Titli, Hudhud, Phailin, 1999).",
+"a": "Helen (Nov 2013), Viyaru (May 2013) and Bijli (April 2009)\n(These made landfall outside Odisha: Helen in Andhra Pradesh, Viyaru and Bijli in Bangladesh–Myanmar.)"
+},
+{
+"id": "odisha-06-070",
+"q": "Which cyclone hit Puri on 3 May 2019? (Not in the book)",
+"a": "Cyclone Fani, an extremely severe cyclonic storm"
+},
+{
+"id": "odisha-06-071",
+"q": "Which cyclone hit near Dhamra–Balasore in May 2021? (Not in the book)",
+"a": "Cyclone Yaas, a very severe cyclonic storm"
+},
+{
+"id": "odisha-06-072",
+"q": "Which cyclone hit near Bhitarkanika–Dhamra in October 2024? (Not in the book)",
+"a": "Cyclone Dana, a severe cyclonic storm"
+},
+{
+"id": "odisha-06-073",
+"q": "What factors decide a soil's characteristics?",
+"a": "Parent rock, climate, relief, vegetation, time and organisms"
+},
+{
+"id": "odisha-06-074",
+"q": "Why is the average crop yield low on many Odisha soils?",
+"a": "The parent rock materials are heterogeneous (mixed)"
+},
+{
+"id": "odisha-06-075",
+"q": "Which is the most heterogeneous in Odisha: soil parent material, natural vegetation or the soils?",
+"a": "The soils of Odisha (the book's answer)"
+},
+{
+"id": "odisha-06-076",
+"q": "On the basis of formation, what are the two kinds of soil in Odisha?",
+"a": "Transported soils (mixed eroded material) and residual soils (formed in place, on interfluves, mountains and plateaus)"
+},
+{
+"id": "odisha-06-077",
+"q": "How many major soil groups does Odisha have by relief?",
+"a": "Eight"
+},
+{
+"id": "odisha-06-078",
+"q": "Name the eight major soil groups of Odisha.",
+"a": "Red; Laterite; Red & Yellow; Coastal Saline & Alluvial; Deltaic Alluvial; Black; Mixed Red & Black; Brown Forest"
+},
+{
+"id": "odisha-06-079",
+"q": "Which soil covers the largest area of Odisha?",
+"a": "Red soil (about 7.14 million hectares)"
+},
+{
+"id": "odisha-06-080",
+"q": "Which soil covers the second largest area of Odisha?",
+"a": "Red and Yellow soil (about 5 million hectares)"
+},
+{
+"id": "odisha-06-081",
+"q": "Why is red soil red?",
+"a": "Iron oxides"
+},
+{
+"id": "odisha-06-082",
+"q": "How is red soil formed in Odisha?",
+"a": "From the iron-rich rocks of the upper Dharwar series, by decomposition during rain"
+},
+{
+"id": "odisha-06-083",
+"q": "What are the main features of Odisha's red soil?",
+"a": "Coarse texture, porous, low water-holding, non-saline, moderately acidic; poor in nitrogen, organic matter and molybdenum"
+},
+{
+"id": "odisha-06-084",
+"q": "How does red soil differ from laterite soil?",
+"a": "Red soil has a higher share of silica and some bases"
+},
+{
+"id": "odisha-06-085",
+"q": "In which districts is red soil found in Odisha?",
+"a": "Koraput, Rayagada, Nabarangpur, Malkangiri, Keonjhar, Ganjam, Kalahandi, Nuapada, Balangir, Dhenkanal, Mayurbhanj"
+},
+{
+"id": "odisha-06-086",
+"q": "Which crops grow in Odisha's red soil?",
+"a": "Rice, finger millet (ragi), minor millets, potato, brinjal; fruits like mango, jackfruit, guava, papaya, sapota"
+},
+{
+"id": "odisha-06-087",
+"q": "Which soil occurs in Odisha's undulating and rolling terrain?",
+"a": "Red and Yellow soil"
+},
+{
+"id": "odisha-06-088",
+"q": "In which districts is Red and Yellow soil found?",
+"a": "Sambalpur, Bargarh, Deogarh and Sundargarh"
+},
+{
+"id": "odisha-06-089",
+"q": "How do upland and lowland Red and Yellow soils differ?",
+"a": "Upland: coarse, red to yellowish red, shallow, well drained, more acidic\nLowland: very fine, pale yellow, greyish or olive, often mottled from flooding"
+},
+{
+"id": "odisha-06-090",
+"q": "Which crops grow in Red and Yellow soils?",
+"a": "Uplands: rice, ragi, sugarcane, potato, brinjal, tomato\nLowlands: paddy, pulses, mango, guava, banana"
+},
+{
+"id": "odisha-06-091",
+"q": "How is black soil formed in Odisha?",
+"a": "By weathering of basic rock in low-lying areas"
+},
+{
+"id": "odisha-06-092",
+"q": "How much area does black soil cover in Odisha, and where?",
+"a": "About 0.96 million ha, in patches in Puri, Ganjam, Malkangiri, Kalahandi, Nuapada, Balangir, Sonepur, Boudh, Sambalpur, Bargarh, Angul"
+},
+{
+"id": "odisha-06-093",
+"q": "What are the features of black soil?",
+"a": "Deep, wide cracks in summer; pH 7.5–8.5; clay texture, angular blocky structure; low to medium nitrogen and potassium"
+},
+{
+"id": "odisha-06-094",
+"q": "What gives black soil its colour?",
+"a": "Titaniferous magnetite, humus and bitumen-like matter"
+},
+{
+"id": "odisha-06-095",
+"q": "Which crops grow in black soil in Odisha?",
+"a": "Rice, jowar, bajra, maize, Bengal gram, sunflower, mustard, cotton"
+},
+{
+"id": "odisha-06-096",
+"q": "In which climate does laterite soil form?",
+"a": "Hot and wet tropical areas"
+},
+{
+"id": "odisha-06-097",
+"q": "Which elements is laterite soil rich in?",
+"a": "Iron and aluminium (also manganese)"
+},
+{
+"id": "odisha-06-098",
+"q": "Where is laterite soil best developed in Odisha?",
+"a": "On high plateaus and hills with heavy rain, especially the Eastern Ghats"
+},
+{
+"id": "odisha-06-099",
+"q": "How much area does laterite soil cover in Odisha, and where?",
+"a": "About 0.70 million ha, in Puri, Khurda, Nayagarh, Cuttack, Dhenkanal, Keonjhar, Mayurbhanj, Sambalpur"
+},
+{
+"id": "odisha-06-100",
+"q": "What are the features of laterite soil?",
+"a": "Highly permeable, acidic, poor in nitrogen, phosphorus, potassium and calcium"
+},
+{
+"id": "odisha-06-101",
+"q": "Which crops grow in laterite soil?",
+"a": "Groundnut, pulses, rice, ragi, minor millets, sesame, potato; mango, jackfruit, banana, guava, sapota"
+},
+{
+"id": "odisha-06-102",
+"q": "How much area does deltaic alluvial soil cover in Odisha?",
+"a": "About 0.67 million ha"
+},
+{
+"id": "odisha-06-103",
+"q": "In which districts is deltaic alluvial soil found?",
+"a": "Balasore, Bhadrak, Jajpur, Kendrapara, Jagatsinghpur, Cuttack, Puri, Gajapati, Ganjam"
+},
+{
+"id": "odisha-06-104",
+"q": "Name the four divisions of deltaic alluvial soil from north to south.",
+"a": "1. North Balasore: sandy / sandy loam\n2. Baitarani–Brahmani delta: clay loam to stiff clay\n3. Mahanadi delta: layered clay and silty sand\n4. Rushikulya delta: more sandy"
+},
+{
+"id": "odisha-06-105",
+"q": "Which soil of Odisha loses fertility if not recharged by floods?",
+"a": "Deltaic alluvial soil"
+},
+{
+"id": "odisha-06-106",
+"q": "Which crops grow in deltaic alluvial soil?",
+"a": "Rice, groundnut, mustard, sesame, potato, black gram, vegetables"
+},
+{
+"id": "odisha-06-107",
+"q": "Why are Odisha's coastal saline soils salty?",
+"a": "Salty tidal water enters through creeks"
+},
+{
+"id": "odisha-06-108",
+"q": "Which salts are found in coastal saline soils?",
+"a": "Chlorides and sulphates of sodium and magnesium (less of calcium and potassium)"
+},
+{
+"id": "odisha-06-109",
+"q": "How far inland does coastal saline soil extend, and how much area does it cover?",
+"a": "A strip 5–25 km wide; about 0.254 million ha"
+},
+{
+"id": "odisha-06-110",
+"q": "In which districts are coastal saline and alluvial soils found?",
+"a": "Balasore, Bhadrak, Jagatsinghpur, Kendrapara, Puri, Khurda, Ganjam (and around Chilika)"
+},
+{
+"id": "odisha-06-111",
+"q": "Which crops grow in coastal saline soils?",
+"a": "Rice, mustard, barley, linseed, chilli, sugar beet, tomato, spinach, cotton"
+},
+{
+"id": "odisha-06-112",
+"q": "Where is brown forest soil found in Odisha?",
+"a": "In forest areas: Phulbani/Kandhamal, Rayagada, parts of Ganjam and Nayagarh (about 0.17 million ha)"
+},
+{
+"id": "odisha-06-113",
+"q": "What are the features of brown forest soil?",
+"a": "Brown to grey-brown, light texture, acidic; medium to high organic matter and nitrogen"
+},
+{
+"id": "odisha-06-114",
+"q": "Which crops grow in brown forest soil?",
+"a": "Maize, tapioca, wheat, mustard; jackfruit, mango, guava, citrus"
+},
+{
+"id": "odisha-06-115",
+"q": "What is mixed red and black soil?",
+"a": "Black soil in patches within red soil: red on higher ground, black in low areas"
+},
+{
+"id": "odisha-06-116",
+"q": "Which soil of Odisha is rich in both calcium and iron, with light to medium texture?",
+"a": "Mixed red and black soil (black part rich in calcium, red part rich in iron)"
+},
+{
+"id": "odisha-06-117",
+"q": "In which districts is mixed red and black soil found?",
+"a": "Sambalpur, Bargarh, Sonepur and Balangir (about 0.16 million ha)"
+},
+{
+"id": "odisha-06-118",
+"q": "Which crops grow in mixed red and black soil?",
+"a": "Rice, sugarcane, maize, ragi, groundnut, sesame, vegetables"
+},
+{
+"id": "odisha-06-119",
+"q": "Which soils are found in Sambalpur district?",
+"a": "Red & Yellow, Laterite, Black, and Mixed Red & Black"
+},
+{
+"id": "odisha-06-120",
+"q": "Look at the soil map. Which soil covers most of south-western Odisha (Koraput, Rayagada, Kalahandi)?",
+"a": "Red soil",
+"img": "img/odisha/soil-map.jpg"
+},
+{
+"id": "odisha-06-121",
+"q": "What are the three problem soils of Odisha?",
+"a": "1. Low-fertility acidic soils\n2. Lowland soils with iron toxicity\n3. Coastal salt-affected soils"
+},
+{
+"id": "odisha-06-122",
+"q": "Which soils of Odisha are low-fertility and acidic, and how much area do they cover?",
+"a": "Red, laterite and lateritic soils, about two-thirds of the state"
+},
+{
+"id": "odisha-06-123",
+"q": "How are Odisha's acidic soils managed?",
+"a": "By adding organic manure and lime"
+},
+{
+"id": "odisha-06-124",
+"q": "How is iron toxicity in lowland soils reduced?",
+"a": "Deep drains around fields and check embankments across the slope to stop seepage"
+},
+{
+"id": "odisha-06-125",
+"q": "How are coastal salt-affected soils managed?",
+"a": "Adding nutrients, not leaving land fallow, and growing suitable crops"
+},
+{
+"id": "odisha-06-126",
+"q": "Why does salt in coastal soils fall during the rainy season?",
+"a": "Heavy rain dilutes and washes the salt out (leaching)"
+},
+{
+"id": "odisha-06-127",
+"q": "True or false: Monsoon rainfall in Odisha is called \"high\" when it is above 240 cm.",
+"a": "False. It is high above 140 cm. (Monsoon rain directly controls crops: true.)"
+},
+{
+"id": "odisha-06-128",
+"q": "True or false: In northern Odisha, the area of high monsoon rainfall is smaller than the area of high annual rainfall.",
+"a": "True. The \"monsoon high\" is less widespread than the \"annual high\" of the same region."
+},
+{
+"id": "odisha-06-129",
+"q": "True or false: The middle Baitarani basin gets low monsoon rainfall.",
+"a": "True (the part north-east of Talcher)"
+},
+{
+"id": "odisha-06-130",
+"q": "True or false: Low annual rainfall is most widespread in south-east Odisha, including the Bargarh uplands and middle Brahmani basin.",
+"a": "True, both parts are correct"
+},
+{
+"id": "odisha-06-131",
+"q": "True or false: Odisha's red soil is saline.",
+"a": "False. Red soil is non-saline."
+},
+{
+"id": "odisha-06-132",
+"q": "Which soils are found in Odisha's Western Undulating Zone: red, mixed red & black, alluvial, black & brown?",
+"a": "Red and Mixed Red & Black"
+},
+{
+"id": "odisha-06-133",
+"q": "Odd one out: Red soil areas: Koraput, Rayagada, Kalahandi, Kendrapara.",
+"a": "Kendrapara (it is coastal, with alluvial and saline soils)"
+},
+{
+"id": "odisha-06-134",
+"q": "Odd one out: Seasons of Odisha: Grishma, Barsa, Sarata, Vaisakha.",
+"a": "Vaisakha (it is a month, part of Grishma)"
+},
+{
+"id": "odisha-06-135",
+"q": "Odd one out: Cyclones that made landfall in Odisha: Phailin, Fani, Yaas, Hudhud.",
+"a": "Hudhud (landfall at Visakhapatnam, Andhra Pradesh)"
+}
+]
+}
