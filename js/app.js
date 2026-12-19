@@ -1,4 +1,4 @@
-/* OSSC CGL Prep: flashcards and progress. Plain script, no build step. */
+/* Prepo: flashcards and progress for OSSC CGL. Plain script, no build step. */
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -47,6 +47,7 @@ cloud:'<path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/>',
 gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.8 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.8-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3.1 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.8 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 20.9 10h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
 x:'<path d="M6 6l12 12M18 6L6 18"/>',
 play:'<path d="M7 4l13 8-13 8z"/>',
+sliders:'<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>',
 temple:'<path d="M12 2v3M8 9c0-2.5 1.8-4 4-4s4 1.5 4 4M6 21V12h12v9M4 21h16M6 12l-1-3h14l-1 3M10 21v-5h4v5"/>'};
 const ic=(n,cls='i')=>`<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${IP[n]||IP.book}</svg>`;
 
@@ -142,45 +143,70 @@ const bmCount=()=>Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]).length;
 /* ---------- navigation ---------- */
 let tab='home',stack=[];
 const TABS=[['home','Home','home'],['topics','Topics','topics'],['flash','Flashcards','cards'],['progress','Progress','chart']];
-$('#tabs').innerHTML='<div class="in">'+TABS.map(([id,n,i])=>`<button data-tab="${id}" aria-selected="false" type="button">${ic(i)}${n}</button>`).join('')+'</div>';
-$('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){stack=[];go(b.dataset.tab)}};
+const tabBtn=([id,n,i])=>`<button data-tab="${id}" aria-selected="false" type="button">${ic(i)}${n}</button>`;
+$('#tabs').innerHTML='<div class="in">'+TABS.slice(0,2).map(tabBtn).join('')+`<button class="fab" id="fab" type="button" aria-label="Start revision">${ic('play')}</button>`+TABS.slice(2).map(tabBtn).join('')+'</div>';
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='fab'){if(decks.length)startStudy(decks.map(d=>d.id),'Today\'s revision');return}if(b.dataset.tab){stack=[];go(b.dataset.tab)}};
+$('#gear').onclick=()=>go('settings',null,true);
 function go(v,arg,push){if(push)stack.push([tab,cur.arg]);tab=v;cur.arg=arg;render();scrollTo(0,0)}
 const cur={arg:null};
 function backNav(){const p=stack.pop();if(p){tab=p[0];cur.arg=p[1];render()}}
 $('#back').onclick=backNav;
-function setTitle(t,back){$('#ttl').textContent=t;$('#back').classList.toggle('hidden',!back)}
+function setTitle(t,back,sub){$('#ttl').textContent=t;$('#sub').innerHTML=sub||'';$('#sub').classList.toggle('hidden',!sub);$('#back').classList.toggle('hidden',!back);$('#gear').classList.toggle('hidden',tab!=='home')}
 function render(){
  const root=['home','topics','flash','progress'].includes(tab)?tab:({subject:'topics',read:'topics',bm:'flash',settings:'progress'})[tab];
  document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===root));
  const V={home:vHome,topics:vTopics,subject:vSubject,flash:vFlash,progress:vProgress,read:vRead,bm:vBm,settings:vSettings}[tab]||vHome;
  $('#main').innerHTML=V(cur.arg);
+ if(decks.length)$('#fab').classList.toggle('off',!countsFor(decks.map(d=>d.id)).due);
  if(tab==='settings')renderSyncBox();
 }
 
 /* ---------- views ---------- */
 function daysToExam(){const e=P.meta.settings.exam;if(!e)return null;const t=new Date(e+'T00:00:00').getTime();return Math.ceil((t-Date.now())/DAY)}
+function stats(){
+ let seen=0,mature=0,total=0,reps=0,laps=0,young=0;const fs={},lapsed=[];
+ for(const d of decks){const o=fs[d.subject]||(fs[d.subject]=[0,0,0]);let dl=0;
+  for(const c of d.cards){total++;o[2]++;const st=(P.prog[d.id]||{})[c.id];if(st&&st.s){seen++;o[1]++;if(st.s===2&&st.i>=21){mature++;o[0]++}else if(st.s===2)young++;reps+=st.r||0;laps+=st.l||0;dl+=st.l||0}}
+  if(dl)lapsed.push([d,dl])}
+ lapsed.sort((a,b)=>b[1]-a[1]);
+ const ret=reps?Math.max(0,Math.round((1-laps/reps)*100)):0;
+ const t=dayStart(),mon=addDays(t,-((new Date(t).getDay()+6)%7)),week=[];
+ for(let i=0;i<7;i++){const d=addDays(mon,i);week.push([d,P.meta.log[dayKey(d)]||0,dayKey(d)===dayKey(t)])}
+ return{seen,mature,total,reps,laps,young,fs,lapsed,ret,week,wk:week.reduce((a,w)=>a+w[1],0)};
+}
+const recDecks=()=>decks.map(d=>[d,deckCounts(d.id)]).filter(([,c])=>c.l+c.d>0).sort((a,b)=>(b[1].l+b[1].d)-(a[1].l+a[1].d)).slice(0,3);
+function metricTiles(S){
+ const pct=S.total?Math.round(S.seen/S.total*100):0,mx=Math.max(1,...S.week.map(w=>w[1]));
+ return `<div class="metrics">
+ <div class="mt g"><div class="h">${ic('target')}Recall</div><div class="ring" style="--p:${S.ret}"><div><b>${S.reps?S.ret+'%':'–'}</b></div></div></div>
+ <div class="mt o"><div class="h">${ic('chart')}This week</div><b>${S.wk}</b><div class="sp">${S.week.map(([,n])=>`<i class="${n?'':'z'}" style="height:${n?Math.max(10,n/mx*100):8}%"></i>`).join('')}</div></div>
+ <div class="mt v"><div class="h">${ic('cards')}Started</div><b>${pct}%</b><div class="dots">${Array.from({length:20},(_,i)=>`<i class="${i<Math.round(pct/5)?'f':''}"></i>`).join('')}</div></div></div>`;
+}
 function vHome(){
- setTitle('OSSC CGL Prep');
- const all=countsFor(decks.map(d=>d.id)),done=P.meta.log[dayKey()]||0,goal=P.meta.settings.goal||50,sk=streak(),de=daysToExam();
- const gs=subjects.filter(s=>s.group==='GS'),cs=subjects.filter(s=>s.group==='Computer');
- const rec=decks.map(d=>[d,deckCounts(d.id)]).filter(([,c])=>c.l+c.d>0).sort((a,b)=>(b[1].l+b[1].d)-(a[1].l+a[1].d)).slice(0,3);
- return `<div class="hero"><svg class="art" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1">${IP.temple}</svg><h2>Hi, Aspirant!</h2><p>Stay consistent. Crack OSSC CGL.</p>${de!=null?`<p style="margin-top:12px"><span class="pill">${de>0?de+' days':'Exam day'}</span> to your exam</p>`:''}</div>
- <div class="grid2"><div class="card streak" style="margin:0"><div class="f">${ic('flame')}</div><div><small class="note">Study streak</small><br><b>${sk}</b> ${sk===1?'day':'days'}</div></div>
- <div class="card streak" style="margin:0"><div class="f" style="background:var(--tealbg);color:var(--teal)">${ic('target')}</div><div><small class="note">Today's goal</small><br><b>${done}</b> / ${goal}</div></div></div>
- <div class="sec"><h3>Today's plan</h3><small>${new Date().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}</small></div>
- <div class="card"><div class="grid2" style="margin-bottom:14px"><div class="stat"><b style="color:var(--teal)">${all.l+all.d}</b><span>cards to revise</span></div><div class="stat"><b style="color:var(--blue)">${all.n}</b><span>new cards for today</span></div></div>
- <button class="prim wide" data-act="studyall" type="button" ${all.due?'':'disabled'}>${all.due?'Start revision':'All revised for today'}</button></div>
- <button class="wtile" style="background:var(--navy);color:#fff" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small style="color:#cfe0ee">${bmCount()?bmCount()+' weak cards saved for extra revision':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
- <div class="sec"><h3>Quick access: General Studies</h3></div>
- <div class="grid3">${gs.map(s=>{const n=decksOf(s.id).reduce((a,d)=>a+d.cards.length,0);return `<button class="tile" data-subj="${esc(s.id)}" type="button">${ic(s.icon)}${esc(s.name)}<small>${n?n+' cards':'Add notes'}</small></button>`}).join('')}</div>
- ${cs.length?`<button class="wtile" data-act="computer" type="button">${ic('monitor')}<div><b>Computer</b><small>${cs.map(s=>esc(s.name)).join(', ')}</small></div>${ic('chev')}</button>`:''}
+ const now=new Date();
+ setTitle('Hi, Aspirant!',false,ic('calendar')+esc(now.toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'})));
+ const all=countsFor(decks.map(d=>d.id)),done=P.meta.log[dayKey()]||0,goal=P.meta.settings.goal||50,sk=streak(),de=daysToExam(),S=stats();
+ const gs=subjects.filter(s=>s.group==='GS'),cs=subjects.filter(s=>s.group==='Computer'),rec=recDecks();
+ const days=S.week.filter(w=>w[1]).length;
+ return `<div class="hero"><div><div class="lab"><span>${ic('zap')}</span>Today's revision</div><h2>${all.due?all.due+(all.due===1?' card':' cards')+' waiting':'All done for today'}</h2><p>${de!=null?(de>0?de+' days to your exam':'Exam day. All the best!'):'Stay consistent. Crack OSSC CGL.'}</p></div><div class="ring" style="--p:${Math.min(100,Math.round(done/goal*100))}"><div><b>${done}</b><small>of ${goal} today</small></div></div></div>
+ <div class="grid2"><div class="mini"><div class="h">Study<br>streak<span style="color:var(--orange)">${ic('flame')}</span></div><b>${sk}<small>${sk===1?'day':'days'}</small></b></div>
+ <div class="mini"><div class="h">Cards to<br>revise<span style="color:var(--green)">${ic('cards')}</span></div><b>${all.l+all.d}<small>+ ${all.n} new</small></b></div></div>
+ <button class="dark wide" data-act="studyall" type="button" style="margin-top:14px" ${all.due?'':'disabled'}>${all.due?'Start revision':'All revised for today'}</button>
+ <div class="card" style="margin-top:14px"><div class="calh"><h3>${esc(now.toLocaleDateString(undefined,{month:'long',year:'numeric'}))}</h3><span class="chip">${days}/7 days</span></div>
+ <div class="week">${S.week.map(([d,n,td])=>`<div class="${td?'now':''} ${n?'on':''}" title="${n} cards">${'MTWTFSS'[(new Date(d).getDay()+6)%7]}<b>${new Date(d).getDate()}</b><i></i></div>`).join('')}</div></div>
+ <div class="sec"><h3>Your stats</h3><button class="chip" data-tab-go="progress" type="button" style="min-height:0">See all</button></div>
+ ${metricTiles(S)}
+ <button class="wtile v" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small>${bmCount()?bmCount()+' weak cards saved for extra revision':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
+ <div class="sec"><h3>General Studies</h3></div>
+ <div class="grid3">${gs.map(s=>{const n=decksOf(s.id).reduce((a,d)=>a+d.cards.length,0);return `<button class="tile" data-subj="${esc(s.id)}" type="button"><span class="ic">${ic(s.icon)}</span>${esc(s.name)}<small>${n?n+' cards':'Add notes'}</small></button>`}).join('')}</div>
+ ${cs.length?`<button class="wtile o" data-act="computer" type="button">${ic('monitor')}<div><b>Computer</b><small>${cs.map(s=>esc(s.name)).join(', ')}</small></div>${ic('chev')}</button>`:''}
  ${rec.length?`<div class="sec"><h3>Recommended to review</h3></div><div class="group">${rec.map(([d,c])=>`<button class="li" data-study="${esc(d.id)}" type="button"><span class="ic">${ic(subjOf(d.subject).icon)}</span><span class="tx"><b>${esc(d.name)}</b><small>${c.l+c.d} due</small></span>${ic('chev','i chev')}</button>`).join('')}</div>`:''}`;
 }
 function subjRow(s){const ds=decksOf(s.id),n=ds.reduce((a,d)=>a+d.cards.length,0);return `<button class="li" data-subj="${esc(s.id)}" type="button"><span class="ic">${ic(s.icon)}</span><span class="tx"><b>${esc(s.name)}</b><small>${esc(s.desc||'')}${n?' · '+n+' cards':''}</small></span>${ic('chev','i chev')}</button>`}
 function vTopics(focus){
- setTitle('Topic map');
+ setTitle('Topics',false,'Your syllabus, topic by topic');
  const g=[['GS','General Studies (GS)','book'],['Computer','Computer','monitor']];
- return `<p class="note" style="margin-top:0">Explore the syllabus topic by topic.</p>`+g.map(([k,n,i])=>{const ss=subjects.filter(s=>s.group===k);return ss.length?`<div class="group" id="g-${k}"><div class="gh">${ic(i)}${n}</div>${ss.map(subjRow).join('')}</div>`:''}).join('');
+ return g.map(([k,n,i])=>{const ss=subjects.filter(s=>s.group===k);return ss.length?`<div class="group" id="g-${k}"><div class="gh">${ic(i)}${n}</div>${ss.map(subjRow).join('')}</div>`:''}).join('');
 }
 function deckBlock(d){
  const c=deckCounts(d.id),pct=c.total?Math.round(c.learned/c.total*100):0,mp=mapOf(d),due=c.n+c.l+c.d;
@@ -191,17 +217,17 @@ function deckBlock(d){
 function vSubject(sid){
  const s=subjOf(sid),ds=decksOf(sid);setTitle(s.name,true);
  const c=countsFor(ds.map(d=>d.id));
- return `<div class="hero"><svg class="art" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1">${IP[s.icon]||IP.book}</svg><h2>${esc(s.name)}</h2><p>${esc(s.desc||'')}</p>${ds.length?`<p style="margin-top:12px">${ds.length} decks · ${c.total} cards · ${c.total?Math.round(c.learned/c.total*100):0}% learned</p>`:''}</div>
+ return `<div class="hero"><div><div class="lab"><span>${ic(s.icon)}</span>${esc(s.desc||'Subject')}</div><h2>${esc(s.name)}</h2>${ds.length?`<p>${ds.length} decks · ${c.total} cards</p>`:''}</div>${ds.length?`<div class="ring" style="--p:${c.total?Math.round(c.learned/c.total*100):0}"><div><b>${c.total?Math.round(c.learned/c.total*100):0}%</b><small>learned</small></div></div>`:''}</div>
  ${ds.length?`${ds.length>1?`<button class="sun wide" data-studysubj="${esc(sid)}" type="button" ${c.due?'':'disabled'} style="margin-bottom:14px">${c.due?'Study all '+esc(s.name)+' ('+c.due+')':'Nothing due right now'}</button>`:''}${ds.map(deckBlock).join('')}<p class="note">Blue is new, red is learning, green is due for review.</p>`
  :`<div class="card empty">${ic('file')}<p><b>No cards here yet.</b></p><p>Send your ${esc(s.name)} PDFs or notes and they'll be turned into flashcards, picture cards and quick-read lists here.</p></div>`}`;
 }
 function vFlash(){
- setTitle('Flashcards');
+ setTitle('Flashcards',false,'All your decks');
  const all=countsFor(decks.map(d=>d.id)),bm=bmCount();
  const groups=subjects.map(s=>[s,decksOf(s.id)]).filter(([,d])=>d.length);
- return `<div class="hero"><svg class="art" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1">${IP.cards}</svg><h2>Flashcard study</h2><p>Quick, effective revision with spaced repetition.</p></div>
+ return `<div class="hero"><div><div class="lab"><span>${ic('cards')}</span>Spaced repetition</div><h2>Flashcard study</h2><p>${all.due?all.due+' cards waiting today':'All revised for today'}</p></div><svg class="art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">${IP.cards}</svg></div>
  <button class="prim wide" data-act="studyall" type="button" ${all.due?'':'disabled'}>${all.due?'Study all due ('+all.due+')':'All revised for today'}</button>
- <button class="wtile" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small>${bm?bm+' weak cards saved':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
+ <button class="wtile v" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small>${bm?bm+' weak cards saved':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
  <div class="sec"><h3>Choose a deck</h3><small>${decks.length} decks</small></div>
  ${groups.map(([s,ds])=>`<div class="sec" style="margin-top:8px"><h3 style="font-size:16px;display:flex;gap:8px;align-items:center">${ic(s.icon)}${esc(s.name)}</h3></div>${ds.map(deckBlock).join('')}`).join('')}`;
 }
@@ -230,29 +256,29 @@ function renderSearch(){
 
 /* ---------- progress ---------- */
 function vProgress(){
- setTitle('Progress');
- let seen=0,mature=0,total=0,reps=0,laps=0,young=0;const fs={},lapsed=[];
- for(const d of decks){const o=fs[d.subject]||(fs[d.subject]=[0,0,0]);let dl=0;
-  for(const c of d.cards){total++;o[2]++;const st=(P.prog[d.id]||{})[c.id];if(st&&st.s){seen++;o[1]++;if(st.s===2&&st.i>=21){mature++;o[0]++}else if(st.s===2)young++;reps+=st.r||0;laps+=st.l||0;dl+=st.l||0}}
-  if(dl)lapsed.push([d,dl])}
- lapsed.sort((a,b)=>b[1]-a[1]);
- const ret=reps?Math.max(0,Math.round((1-laps/reps)*100)):0,today=P.meta.log[dayKey()]||0,goal=P.meta.settings.goal||50;
- let wk=0;for(let i=0;i<7;i++)wk+=P.meta.log[dayKey(addDays(dayStart(),-i))]||0;
- const heat=[];const t=dayStart();for(let i=13;i>=0;i--){const d=addDays(t,-i);heat.push([d,P.meta.log[dayKey(d)]||0])}
- const mx=Math.max(1,...heat.map(h=>h[1]));
- const rec=decks.map(d=>[d,deckCounts(d.id)]).filter(([,c])=>c.l+c.d>0).sort((a,b)=>(b[1].l+b[1].d)-(a[1].l+a[1].d)).slice(0,3);
- const bars=Object.entries(fs).filter(([,v])=>v[2]);
+ setTitle('Progress',false,'Your revision insights');
+ const S=stats(),goal=P.meta.settings.goal||50,t=dayStart(),rec=recDecks();
+ const bars=Object.entries(S.fs).filter(([,v])=>v[2]);
  const due7=[];for(let i=1;i<=7;i++){const a=addDays(t,i),b=addDays(t,i+1);let n=0;for(const d of decks)for(const c of d.cards){const st=(P.prog[d.id]||{})[c.id];if(st&&st.s===2&&st.d>=a&&st.d<b)n++}due7.push([a,n])}
  const mx7=Math.max(1,...due7.map(x=>x[1]));
- return `<div class="card"><div class="row" style="gap:18px;flex-wrap:nowrap"><div class="ring" style="--p:${Math.min(100,Math.round(today/goal*100))}"><div><b>${today}</b><small>of ${goal} today</small></div></div><div style="flex:1"><h3 style="font-size:17px;margin-bottom:8px">${ic('trophy')} Your revision</h3><div class="kv"><span>This week</span><b>${wk}</b><span>Streak</span><b>${streak()} ${streak()===1?'day':'days'}</b><span>Recall rate</span><b>${reps?ret+'%':'–'}</b></div></div></div></div>
- <div class="grid2"><div class="card" style="margin:0"><h4 style="display:flex;gap:6px;align-items:center;color:var(--red)">${ic('target')}Weak areas</h4><ul class="weak note" style="padding-left:18px;margin:8px 0 0">${lapsed.length?lapsed.slice(0,4).map(([d,l])=>`<li>${esc(d.name)} (forgot ${l}×)</li>`).join(''):'<li>None yet. Cards you forget will show here.</li>'}</ul></div>
- <div class="card" style="margin:0"><h4 style="display:flex;gap:6px;align-items:center;color:var(--teal)">${ic('cards')}Cards</h4><div class="kv" style="margin-top:8px;font-size:14px"><span>Started</span><b>${seen}/${total}</b><span>Learning</span><b>${young}</b><span>Mature</span><b>${mature}</b></div></div></div>
- <div class="card" style="margin-top:14px"><h4 style="margin-bottom:6px">Progress by subject <span class="note">(cards started)</span></h4>${bars.map(([s,[m,sn,n]])=>`<div class="hbar"><span>${esc(subjOf(s).name)}</span><div class="tr"><i style="width:${sn/n*100}%"></i></div><b>${Math.round(sn/n*100)}%</b></div>`).join('')}</div>
- <div class="card"><h4 style="margin-bottom:10px">${ic('calendar')} Revision heatmap <span class="note">(last 14 days)</span></h4><div class="heat">${heat.map(([d,n])=>`<i title="${n} cards" style="${n?`background:color-mix(in srgb,var(--teal) ${25+75*n/mx}%,transparent)`:''}"></i>`).join('')}${heat.map(([d])=>`<span>${'SMTWTFS'[new Date(d).getDay()]}</span>`).join('')}</div></div>
- <div class="card"><h4 style="margin-bottom:6px">Coming up <span class="note">(reviews due, next 7 days)</span></h4>${due7.map(([d,n])=>`<div class="hbar"><span>${new Date(d).toLocaleDateString(undefined,{weekday:'short',day:'numeric'})}</span><div class="tr"><i style="width:${n/mx7*100}%;background:var(--sun)"></i></div><b>${n}</b></div>`).join('')}</div>
- ${rec.length?`<div class="sec"><h3>Recommended decks to review</h3></div><div class="group">${rec.map(([d,c])=>`<button class="li" data-study="${esc(d.id)}" type="button"><span class="ic">${ic('book')}</span><span class="tx"><b>${esc(d.name)}</b></span><span class="chip y">${c.l+c.d} due</span>${ic('chev','i chev')}</button>`).join('')}</div>`:''}
+ const now=new Date(t),first=new Date(now.getFullYear(),now.getMonth(),1),dim=new Date(now.getFullYear(),now.getMonth()+1,0).getDate(),pad=(first.getDay()+6)%7;
+ let cal='';for(let i=0;i<pad;i++)cal+='<i class="x"></i>';
+ for(let d=1;d<=dim;d++){const k=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),n=P.meta.log[k]||0;cal+=`<i class="${n?(n>=goal?'l3':n>=goal/2?'l2':'l1'):''} ${d===now.getDate()?'td':''}" title="${n} cards">${d}</i>`}
+ const wsum=S.week.reduce((a,w)=>a+w[1],0);
+ return `<div class="card"><h3 style="font-size:17px;font-weight:700">Cards revised this week</h3>
+ <div class="big" style="margin-top:6px"><b>${wsum}</b><span>cards</span><em>Target: <b>${goal*7}</b></em></div>
+ <div class="wbars">${S.week.map(([d,n,td])=>{const p=Math.round(n/goal*100);return `<div class="c ${td?'now':''}"><span class="p">${n?p+'%':''}</span><div class="t"><s></s><i style="height:${n?Math.min(100,Math.max(6,p)):0}%"></i></div><span class="d">${new Date(d).toLocaleDateString(undefined,{weekday:'short'})}</span></div>`}).join('')}</div></div>
+ ${metricTiles(S)}
+ <div class="grid2" style="margin-top:14px"><div class="mini"><div class="h">Weak areas<span style="color:var(--red)">${ic('target')}</span></div><ul class="weak note" style="padding-left:18px;margin:0">${S.lapsed.length?S.lapsed.slice(0,4).map(([d,l])=>`<li>${esc(d.name)} (forgot ${l}×)</li>`).join(''):'<li>None yet. Cards you forget will show here.</li>'}</ul></div>
+ <div class="mini"><div class="h">Your cards<span style="color:var(--green)">${ic('cards')}</span></div><div class="kv" style="font-size:14px"><span>Started</span><b>${S.seen}/${S.total}</b><span>Learning</span><b>${S.young}</b><span>Mature</span><b>${S.mature}</b><span>Streak</span><b>${streak()}d</b></div></div></div>
+ <div class="card" style="margin-top:14px"><div class="calh"><h3>Revision calendar</h3><span class="chip">${esc(now.toLocaleDateString(undefined,{month:'short',year:'numeric'}))}</span></div>
+ <div class="month">${['M','T','W','T','F','S','S'].map(x=>`<span>${x}</span>`).join('')}${cal}</div>
+ <div class="legend"><span><i style="background:#e4f5c4"></i>Some</span><span><i style="background:var(--lime)"></i>Half goal</span><span><i style="background:var(--lime2)"></i>Goal met</span></div></div>
+ <div class="card"><h3 style="font-size:17px;font-weight:700;margin-bottom:4px">Progress by subject <span class="note">(cards started)</span></h3>${bars.map(([s,[m,sn,n]])=>`<div class="hbar"><span>${esc(subjOf(s).name)}</span><div class="tr"><i style="width:${sn/n*100}%"></i></div><b>${Math.round(sn/n*100)}%</b></div>`).join('')}</div>
+ <div class="card"><h3 style="font-size:17px;font-weight:700;margin-bottom:4px">Coming up <span class="note">(reviews due, next 7 days)</span></h3>${due7.map(([d,n])=>`<div class="hbar"><span>${new Date(d).toLocaleDateString(undefined,{weekday:'short',day:'numeric'})}</span><div class="tr"><i style="width:${n/mx7*100}%;background:var(--orange)"></i></div><b>${n}</b></div>`).join('')}</div>
+ ${rec.length?`<div class="sec"><h3>Recommended decks</h3></div><div class="group">${rec.map(([d,c])=>`<button class="li" data-study="${esc(d.id)}" type="button"><span class="ic">${ic('book')}</span><span class="tx"><b>${esc(d.name)}</b></span><span class="chip y">${c.l+c.d} due</span>${ic('chev','i chev')}</button>`).join('')}</div>`:''}
  <button class="wtile" data-go="settings" type="button">${ic('gear')}<div><b>Settings, sync and backup</b><small>Daily goal, exam date, GitHub sync, backup file</small></div>${ic('chev')}</button>
- <button class="wtile" data-read="__search" type="button">${ic('list')}<div><b>Search all cards</b><small>Find any fact in your decks</small></div>${ic('chev')}</button>`;
+ <button class="wtile o" data-read="__search" type="button">${ic('list')}<div><b>Search all cards</b><small>Find any fact in your decks</small></div>${ic('chev')}</button>`;
 }
 function vSettings(){
  setTitle('Settings',true);
@@ -263,13 +289,13 @@ function vSettings(){
  <button class="prim" id="saveSet" type="button" style="margin-top:12px">Save</button><p class="note" style="margin-bottom:0">Reviews of cards you've already seen are never limited.</p></div>
  <div class="card" id="syncBox"><h3 style="font-size:18px;margin-bottom:8px">${ic('cloud')} Cloud sync with GitHub</h3>
   <div id="ghOff"><p class="note" style="margin-top:0">Saves your progress and bookmarks to a private gist in your GitHub account, so clearing your phone never loses them.</p>
-   <ol class="note" style="padding-left:20px"><li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=OSSC%20flashcards" target="_blank" rel="noopener">Open GitHub's token page</a>. Only the gist box is ticked. Set Expiration to No expiration, then tap Generate token.</li><li>Copy the token and save it in your iPhone Passwords or Notes.</li><li>Paste it here and tap Connect.</li></ol>
+   <ol class="note" style="padding-left:20px"><li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Prepo%20flashcards" target="_blank" rel="noopener">Open GitHub's token page</a>. Only the gist box is ticked. Set Expiration to No expiration, then tap Generate token.</li><li>Copy the token and save it in your iPhone Passwords or Notes.</li><li>Paste it here and tap Connect.</li></ol>
    <label for="ghToken">GitHub token</label><div class="row"><input id="ghToken" type="password" autocomplete="off" placeholder="ghp_…" style="flex:1"><button class="prim" id="ghConnect" type="button">Connect</button></div></div>
   <div id="ghOn" class="hidden"><p class="note" style="margin-top:0" id="syncState"></p><div class="row"><button class="btn" id="ghSyncNow" type="button">Sync now</button><button class="btn" id="ghOff2" type="button">Turn off on this phone</button></div></div></div>
  <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Backup file</h3><p class="note" style="margin-top:0">An extra copy of your progress, saved to Files or iCloud Drive.</p>
   <div class="row"><button class="btn" id="exp" type="button">Save backup</button><button class="btn" id="copy" type="button">Copy backup</button><label class="btn" style="display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;margin:0;cursor:pointer">Restore from file<input id="imp" type="file" accept=".json,application/json,text/plain" class="hidden"></label></div>
   <details style="margin-top:12px"><summary>Paste a backup instead</summary><textarea id="paste" rows="4" style="margin-top:8px"></textarea><button class="btn" id="pasteGo" type="button" style="margin-top:8px">Restore pasted backup</button></details></div>
- <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">App version 3.</p></div>`;
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 4.</p></div>`;
 }
 
 /* ---------- study screen ---------- */
@@ -414,7 +440,7 @@ function restore(txt){
  toast(JSON.stringify(P.prog)!==before?'Backup restored.':'Your current progress is already newer than this backup.');
 }
 async function exportFile(){
- const name='ossc-cards-backup-'+dayKey()+'.json',file=new File([backup()],name,{type:'application/json'});
+ const name='prepo-backup-'+dayKey()+'.json',file=new File([backup()],name,{type:'application/json'});
  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});return}}catch(e){if(e&&e.name==='AbortError')return}
  const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);toast('Backup file saved.')}
 let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.add('hidden'),3500)}
@@ -431,6 +457,7 @@ $('#main').addEventListener('click',e=>{
  else if(ds.map){openZoom(ds.map)}
  else if(ds.read){go('read',ds.read,true);if(ds.read==='__search')renderSearch()}
  else if(ds.go){go(ds.go,null,true)}
+ else if(ds.tabGo){stack=[];go(ds.tabGo)}
  else if(ds.act==='studyall'){startStudy(decks.map(d=>d.id))}
  else if(ds.act==='studybm'){const ids=Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]);startStudy([...new Set(ids.map(c=>cardMap[c].deck))],'Bookmarked cards',ids)}
  else if(ds.act==='computer'){stack=[];go('topics');setTimeout(()=>$('#g-Computer')?.scrollIntoView({behavior:'smooth'}),50)}

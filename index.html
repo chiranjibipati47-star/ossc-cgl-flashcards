@@ -3,26 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>OSSC CGL Prep</title>
-<meta name="description" content="Spaced repetition flashcards for OSSC CGL mains: General Studies and Computer.">
-<meta name="theme-color" content="#0d3b66">
+<title>Prepo</title>
+<meta name="description" content="Prepo: spaced repetition flashcards for OSSC CGL mains, General Studies and Computer.">
+<meta name="theme-color" content="#f4f1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15120f" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="OSSC Prep">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Prepo">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&family=Noto+Sans+Oriya:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<header class="top"><div class="in"><button class="back hidden" id="back" type="button" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h1 id="ttl">OSSC CGL Prep</h1><button id="sync" data-s="local" type="button"><i></i><span>Not synced</span></button></div></header>
+<header class="top"><div class="in"><button class="rb o hidden" id="back" type="button" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="tt"><small id="sub"></small><h1 id="ttl">Prepo</h1></div><button class="rb" id="sync" data-s="local" type="button" aria-label="Sync status"><svg class="i" viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/></svg><i></i><span>Not synced</span></button><button class="rb k" id="gear" type="button" aria-label="Settings"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button></div></header>
 <main id="main"><p class="note">Loading your cards…</p></main>
 <nav class="tabs" id="tabs"></nav>
 <div id="study" class="over hidden">
- <div class="obar"><button id="sback" type="button" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="t" id="sname"></div><button id="undo" type="button" disabled>Undo</button></div>
+ <div class="obar"><button class="rb o" id="sback" type="button" aria-label="Back"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="t" id="sname"></div><button id="undo" type="button" disabled>Undo</button></div>
  <div class="prog" id="sprog"></div>
  <div class="fc" id="face"></div>
  <div class="act" id="act"></div>

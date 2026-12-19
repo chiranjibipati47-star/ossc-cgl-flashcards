@@ -1,11 +1,11 @@
-# OSSC CGL flashcards
+# Prepo
 
-Anki-style spaced repetition flashcards for OSSC CGL mains. It is a web app you add to the iPhone home screen. It works offline, and progress can sync to a private GitHub gist.
+Prepo is an Anki-style spaced repetition flashcard app for OSSC CGL mains. It is a web app you add to the iPhone home screen. It works offline, and progress can sync to a private GitHub gist.
 
 ## Install on iPhone
 1. Open the app's GitHub Pages link in **Safari**.
 2. Tap Share, then **Add to Home Screen**.
-3. Open it from the home screen. In the app, go to Stats & backup and connect GitHub sync.
+3. Open it from the home screen. In the app, tap the settings button on Home and connect GitHub sync.
 
 ## Where things are
 - `index.html`, `css/app.css`, `js/app.js` – the app (home, topic map, flashcard study, progress, sync).

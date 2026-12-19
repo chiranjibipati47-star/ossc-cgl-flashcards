@@ -1,12 +1,12 @@
 {
- "name": "OSSC CGL flashcards",
- "short_name": "OSSC Cards",
- "description": "Anki-style spaced repetition flashcards for OSSC CGL mains.",
+ "name": "Prepo",
+ "short_name": "Prepo",
+ "description": "Prepo: spaced repetition flashcards for OSSC CGL mains.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#a3201c",
- "theme_color": "#a3201c",
+ "background_color": "#f4f1ec",
+ "theme_color": "#f4f1ec",
  "icons": [
   {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
   {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
