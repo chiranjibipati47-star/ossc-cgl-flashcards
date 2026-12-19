@@ -1,0 +1,440 @@
+{
+"id": "odisha-00",
+"name": "Odisha: Basic Information",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-00-001",
+"q": "When was Odisha formed as a separate province?",
+"a": "1st April 1936 (celebrated as Utkal Divas / Odisha Day)"
+},
+{
+"id": "odisha-00-002",
+"q": "What is the capital of Odisha?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-00-003",
+"q": "What is the latitudinal extent of Odisha?",
+"a": "17°49′ N to 22°34′ N"
+},
+{
+"id": "odisha-00-004",
+"q": "What is the longitudinal extent of Odisha?",
+"a": "81°29′ E to 87°29′ E"
+},
+{
+"id": "odisha-00-005",
+"q": "Which states border Odisha?",
+"a": "West Bengal (north-east), Jharkhand (north), Chhattisgarh (west), Andhra Pradesh (south)\n(The book says Madhya Pradesh in the west. That was before Chhattisgarh was formed in 2000.)"
+},
+{
+"id": "odisha-00-006",
+"q": "What is the geographical area of Odisha?",
+"a": "1,55,707 sq km"
+},
+{
+"id": "odisha-00-007",
+"q": "What is Odisha's rank among Indian states by area?",
+"a": "8th\n(The book says 9th. Larger states are Rajasthan, MP, Maharashtra, UP, Gujarat, Karnataka and Andhra Pradesh.)"
+},
+{
+"id": "odisha-00-008",
+"q": "What share of Odisha's area is recorded forest area?",
+"a": "About 37.34%"
+},
+{
+"id": "odisha-00-009",
+"q": "What is the official language of Odisha?",
+"a": "Odia (English is also used for official work)"
+},
+{
+"id": "odisha-00-010",
+"q": "What is the state dance of Odisha?",
+"a": "Odissi"
+},
+{
+"id": "odisha-00-011",
+"q": "What is the population of Odisha as per Census 2011?",
+"a": "4,19,74,218 (11th in India)\n(The book gives 4,19,47,358, which was the provisional figure.)"
+},
+{
+"id": "odisha-00-012",
+"q": "What is the male and female population of Odisha (Census 2011)?",
+"a": "Male 2,12,12,136; Female 2,07,62,082"
+},
+{
+"id": "odisha-00-013",
+"q": "What is the sex ratio of Odisha (Census 2011)?",
+"a": "979 females per 1,000 males (the provisional figure in the book is 978)"
+},
+{
+"id": "odisha-00-014",
+"q": "What is the population density of Odisha (Census 2011)?",
+"a": "270 persons per sq km (the provisional figure in the book is 269)"
+},
+{
+"id": "odisha-00-015",
+"q": "What is the literacy rate of Odisha (Census 2011)?",
+"a": "72.87% (male 81.59%, female 64.01%)\n(The book's 73.45% was the provisional figure.)"
+},
+{
+"id": "odisha-00-016",
+"q": "What was Odisha's decadal population growth rate in 2001–2011?",
+"a": "14.05% (the provisional figure in the book is 13.97%)"
+},
+{
+"id": "odisha-00-017",
+"q": "What share of Odisha's people live in rural areas (Census 2011)?",
+"a": "About 83.3% (urban about 16.7%)"
+},
+{
+"id": "odisha-00-018",
+"q": "What are the main religions of Odisha by share (Census 2011)?",
+"a": "Hindu 93.63%, Christian 2.77%, Muslim 2.17%"
+},
+{
+"id": "odisha-00-019",
+"q": "How many revenue divisions does Odisha have and what are they?",
+"a": "3: Central (Cuttack), Northern (Sambalpur), Southern (Berhampur)"
+},
+{
+"id": "odisha-00-020",
+"q": "How many districts does Odisha have?",
+"a": "30"
+},
+{
+"id": "odisha-00-021",
+"q": "How many Lok Sabha seats does Odisha have?",
+"a": "21"
+},
+{
+"id": "odisha-00-022",
+"q": "How many Rajya Sabha seats does Odisha have?",
+"a": "10"
+},
+{
+"id": "odisha-00-023",
+"q": "How many seats are there in the Odisha Legislative Assembly?",
+"a": "147"
+},
+{
+"id": "odisha-00-024",
+"q": "Is the Odisha Legislature unicameral or bicameral?",
+"a": "Unicameral (only the Vidhan Sabha)"
+},
+{
+"id": "odisha-00-025",
+"q": "Where is the Orissa High Court located?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-00-026",
+"q": "Where is North Orissa University?",
+"a": "Baripada (Mayurbhanj)"
+},
+{
+"id": "odisha-00-027",
+"q": "Where is Berhampur University?",
+"a": "Berhampur (Ganjam)"
+},
+{
+"id": "odisha-00-028",
+"q": "Where is Biju Patnaik University of Technology (BPUT)?",
+"a": "Rourkela"
+},
+{
+"id": "odisha-00-029",
+"q": "Where is the National Institute of Technology (NIT) of Odisha?",
+"a": "Rourkela"
+},
+{
+"id": "odisha-00-030",
+"q": "Where is Ravenshaw University?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-00-031",
+"q": "Where is Shri Jagannath Sanskrit Vishvavidyalaya?",
+"a": "Puri"
+},
+{
+"id": "odisha-00-032",
+"q": "Where is Fakir Mohan University?",
+"a": "Balasore"
+},
+{
+"id": "odisha-00-033",
+"q": "Where is Utkal University?",
+"a": "Bhubaneswar (Vani Vihar)"
+},
+{
+"id": "odisha-00-034",
+"q": "Where is Odisha University of Agriculture and Technology (OUAT)?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-00-035",
+"q": "Who was the first Premier (head of government) of Orissa Province in 1937?",
+"a": "Maharaja Krushna Chandra Gajapati Narayan Deo of Paralakhemundi"
+},
+{
+"id": "odisha-00-036",
+"q": "Who was the first Chief Minister of Odisha after Independence?",
+"a": "Dr. Harekrushna Mahtab\n(The book lists Krushna Chandra Gajapati as first CM. He was the first Premier of the province in 1937.)"
+},
+{
+"id": "odisha-00-037",
+"q": "Who was the first woman Chief Minister of Odisha?",
+"a": "Nandini Satpathy"
+},
+{
+"id": "odisha-00-038",
+"q": "Who was the first Governor of Orissa Province (1936)?",
+"a": "Sir John Austen Hubback\n(The book names Chandulal Madhavlal Trivedi. He was the first Indian Governor, from 1946.)"
+},
+{
+"id": "odisha-00-039",
+"q": "Who was the first Indian Governor of Odisha?",
+"a": "Sir Chandulal Madhavlal Trivedi (1946)"
+},
+{
+"id": "odisha-00-040",
+"q": "Who was the first Union (Central) Minister from Odisha?",
+"a": "Dr. Harekrushna Mahtab"
+},
+{
+"id": "odisha-00-041",
+"q": "Who was the first Chief Justice of India from Odisha?",
+"a": "Justice Ranganath Misra"
+},
+{
+"id": "odisha-00-042",
+"q": "Who was the first Odia Speaker of the Lok Sabha?",
+"a": "Rabi Ray"
+},
+{
+"id": "odisha-00-043",
+"q": "Who wrote the first autobiography in Odia?",
+"a": "Fakir Mohan Senapati (\"Atma Jibana Charita\")"
+},
+{
+"id": "odisha-00-044",
+"q": "Which was the first colour Odia film?",
+"a": "Gapa Hele Bi Sata (1976)"
+},
+{
+"id": "odisha-00-045",
+"q": "Which was the first Odia newspaper of lasting importance (1866)?",
+"a": "Utkal Dipika, edited by Gourishankar Ray"
+},
+{
+"id": "odisha-00-046",
+"q": "Where and when was the first printing press in Odisha set up?",
+"a": "Cuttack, 1837, by Baptist missionaries (Orissa Mission Press)\n(The book says Utkal Printing Press.)"
+},
+{
+"id": "odisha-00-047",
+"q": "Which is regarded as the first Odia daily newspaper?",
+"a": "Dainika Asha (Asha), started by Sasibhusan Rath at Berhampur"
+},
+{
+"id": "odisha-00-048",
+"q": "What was the first river dam of Odisha?",
+"a": "Hirakud Dam (on the Mahanadi)"
+},
+{
+"id": "odisha-00-049",
+"q": "Which was the first college of Odisha?",
+"a": "Ravenshaw College, Cuttack (1868)"
+},
+{
+"id": "odisha-00-050",
+"q": "Which was the first medical college of Odisha?",
+"a": "SCB (Srirama Chandra Bhanja) Medical College, Cuttack (1944)"
+},
+{
+"id": "odisha-00-051",
+"q": "Which was the first engineering college of Odisha?",
+"a": "University College of Engineering, Burla (1956), now VSSUT"
+},
+{
+"id": "odisha-00-052",
+"q": "Who is the first (Adi) poet of Odia literature?",
+"a": "Sarala Das (author of the Odia Mahabharata)"
+},
+{
+"id": "odisha-00-053",
+"q": "Who was the first Odia mountaineer to climb Mount Everest?",
+"a": "Kalpana Dash (21 May 2008)\n(The book says Chetana Sahu, who is not from Odisha.)"
+},
+{
+"id": "odisha-00-054",
+"q": "Who was the first Padma Bhushan awardee from Odisha?",
+"a": "Prof. Pranakrushna Parija"
+},
+{
+"id": "odisha-00-055",
+"q": "Who was the first Odia ICS officer?",
+"a": "Nilamani Senapati"
+},
+{
+"id": "odisha-00-056",
+"q": "Who was the first Bharat Ratna awardee from Odisha?",
+"a": "V. V. Giri (born in Berhampur), awarded in 1975"
+},
+{
+"id": "odisha-00-057",
+"q": "Which is the largest district of Odisha by area?",
+"a": "Mayurbhanj"
+},
+{
+"id": "odisha-00-058",
+"q": "Which is the largest district of Odisha by population?",
+"a": "Ganjam"
+},
+{
+"id": "odisha-00-059",
+"q": "Which is the largest fair of Odisha?",
+"a": "Bali Yatra, Cuttack"
+},
+{
+"id": "odisha-00-060",
+"q": "Which is the largest lake of Odisha?",
+"a": "Chilika Lake"
+},
+{
+"id": "odisha-00-061",
+"q": "Which is the largest hot spring of Odisha?",
+"a": "Atri (near Bhubaneswar)"
+},
+{
+"id": "odisha-00-062",
+"q": "Which is the largest port of Odisha?",
+"a": "Paradip Port"
+},
+{
+"id": "odisha-00-063",
+"q": "Which is the largest airport of Odisha?",
+"a": "Biju Patnaik International Airport, Bhubaneswar"
+},
+{
+"id": "odisha-00-064",
+"q": "Which is the largest railway junction of Odisha?",
+"a": "Khurda Road"
+},
+{
+"id": "odisha-00-065",
+"q": "Which is the largest fort of Odisha?",
+"a": "Barabati Fort, Cuttack"
+},
+{
+"id": "odisha-00-066",
+"q": "Which is the largest stadium of Odisha?",
+"a": "Barabati Stadium, Cuttack"
+},
+{
+"id": "odisha-00-067",
+"q": "Which is the largest library of Odisha?",
+"a": "Harekrushna Mahtab State Library, Bhubaneswar"
+},
+{
+"id": "odisha-00-068",
+"q": "Which is the largest temple of Odisha?",
+"a": "Sri Jagannath Temple, Puri"
+},
+{
+"id": "odisha-00-069",
+"q": "Which is the largest zoo of Odisha?",
+"a": "Nandankanan Zoological Park"
+},
+{
+"id": "odisha-00-070",
+"q": "Which is the largest city of Odisha by population?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-00-071",
+"q": "Where is Odisha's missile test range?",
+"a": "Chandipur (Balasore), the Integrated Test Range"
+},
+{
+"id": "odisha-00-072",
+"q": "Which is the largest coal mining area of Odisha?",
+"a": "Talcher coalfield"
+},
+{
+"id": "odisha-00-073",
+"q": "Which is the longest river of Odisha?",
+"a": "Mahanadi"
+},
+{
+"id": "odisha-00-074",
+"q": "Which is the highest peak of Odisha?",
+"a": "Deomali (about 1,672 m, Koraput)"
+},
+{
+"id": "odisha-00-075",
+"q": "What is the state animal of Odisha?",
+"a": "Sambar deer"
+},
+{
+"id": "odisha-00-076",
+"q": "What is the state bird of Odisha?",
+"a": "Indian Roller (Bhadrapakshi / Neelkanth)"
+},
+{
+"id": "odisha-00-077",
+"q": "What is the state flower of Odisha?",
+"a": "Ashoka"
+},
+{
+"id": "odisha-00-078",
+"q": "What is the state tree of Odisha?",
+"a": "Ashvattha (Peepal / Sacred fig)"
+},
+{
+"id": "odisha-00-079",
+"q": "What is the state fish of Odisha?",
+"a": "Mahanadi Mahseer"
+},
+{
+"id": "odisha-00-080",
+"q": "What is the state song of Odisha, and who wrote it?",
+"a": "\"Bande Utkala Janani\" by Kantakabi Laxmikanta Mohapatra (made state song in June 2020)"
+},
+{
+"id": "odisha-00-081",
+"q": "Under which tree is Gautama Buddha believed to have attained enlightenment? (Odisha's state tree)",
+"a": "Ashvattha (Peepal / Bodhi tree)"
+},
+{
+"id": "odisha-00-082",
+"q": "In which months does the Ashoka (state flower) bloom?",
+"a": "February to April"
+},
+{
+"id": "odisha-00-083",
+"q": "What is the IUCN status of the Sambar (state animal)?",
+"a": "Vulnerable (since 2008)"
+},
+{
+"id": "odisha-00-084",
+"q": "This bird is a state symbol of Odisha. Name it.",
+"a": "Indian Roller (Bhadrapakshi), the state bird",
+"img": "img/odisha/roller.jpg"
+},
+{
+"id": "odisha-00-085",
+"q": "This flower is a state symbol of Odisha. Name it.",
+"a": "Ashoka, the state flower",
+"img": "img/odisha/ashoka.jpg"
+},
+{
+"id": "odisha-00-086",
+"q": "These leaves belong to Odisha's state tree. Name it.",
+"a": "Ashvattha (Peepal / Sacred fig)",
+"img": "img/odisha/peepal.jpg"
+}
+]
+}

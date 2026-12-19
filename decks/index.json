@@ -115,7 +115,6 @@
   "polity-13.json",
   "polity-14.json",
   "polity-15.json",
-  "odisha-gk.json",
   "history.json",
   "science.json",
   "cc-basics.json",
@@ -153,6 +152,11 @@
   "cx-ai.json",
   "cx-inv.json",
   "cx-abbr-q.json",
-  "cx-abbr.json"
+  "cx-abbr.json",
+  "odisha-00.json",
+  "odisha-01.json",
+  "odisha-02.json",
+  "odisha-03.json",
+  "odisha-04.json"
  ]
 }

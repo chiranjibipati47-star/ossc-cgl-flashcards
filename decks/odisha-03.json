@@ -1,0 +1,282 @@
+{
+"id": "odisha-03",
+"name": "Modern History of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-03-001",
+"q": "Who were the first Europeans to settle in Odisha?",
+"a": "The Portuguese"
+},
+{
+"id": "odisha-03-002",
+"q": "Where did the Portuguese set up their settlement in Odisha?",
+"a": "Pipli (Balasore district)"
+},
+{
+"id": "odisha-03-003",
+"q": "Where and when was the first British settlement in Odisha?",
+"a": "Hariharpur (now in Jagatsinghpur district), 1633\n(The book also calls it \"Harishpur\".)"
+},
+{
+"id": "odisha-03-004",
+"q": "From whom did Robert Clive get the Diwani of Bengal, Bihar and Odisha in 1765?",
+"a": "Mughal emperor Shah Alam II (after the Battle of Buxar)"
+},
+{
+"id": "odisha-03-005",
+"q": "Which Odia-speaking area did the British get as part of the Northern Circars?",
+"a": "Ganjam"
+},
+{
+"id": "odisha-03-006",
+"q": "Which British officer marched from Ganjam and captured Puri?",
+"a": "Colonel Harcourt"
+},
+{
+"id": "odisha-03-007",
+"q": "When did the British capture Puri?",
+"a": "18 September 1803"
+},
+{
+"id": "odisha-03-008",
+"q": "When did the British take Barabati Fort, ending Maratha rule in Odisha?",
+"a": "14 October 1803"
+},
+{
+"id": "odisha-03-009",
+"q": "Who captured Balasore for the British (September 1803)?",
+"a": "Captain Morgan"
+},
+{
+"id": "odisha-03-010",
+"q": "By which treaty (17 December 1803) did Raghuji Bhonsle give Cuttack and Balasore to the British?",
+"a": "Treaty of Deogaon (Deogarh)\n(The book links it to the Battle of Laswari. It followed the British wins at Assaye and Argaon.)"
+},
+{
+"id": "odisha-03-011",
+"q": "Under which Governor-General was British rule established in Odisha (1803)?",
+"a": "Lord Wellesley\n(The book's MCQ key says Robert Clive, but its own text says Wellesley.)"
+},
+{
+"id": "odisha-03-012",
+"q": "Who conquered Sambalpur for the British in January 1804?",
+"a": "Major Broughton"
+},
+{
+"id": "odisha-03-013",
+"q": "Which Governor-General returned Sambalpur to the Marathas?",
+"a": "Sir George Barlow"
+},
+{
+"id": "odisha-03-014",
+"q": "When was Sambalpur annexed under the Doctrine of Lapse?",
+"a": "1849 (Lord Dalhousie)"
+},
+{
+"id": "odisha-03-015",
+"q": "Under British rule, how was Odisha split between three administrations?",
+"a": "Cuttack under Bengal Presidency, Ganjam and Koraput under Madras Presidency, Sambalpur under the Central Provinces"
+},
+{
+"id": "odisha-03-016",
+"q": "Which revolt is called the first war of independence of Odisha?",
+"a": "Paika Rebellion of 1817"
+},
+{
+"id": "odisha-03-017",
+"q": "Who led the Paika Rebellion?",
+"a": "Bakshi Jagabandhu (Jagabandhu Bidyadhar), former general of the Khurda Raja"
+},
+{
+"id": "odisha-03-018",
+"q": "When did the Paika Rebellion begin?",
+"a": "29 March 1817, at Khurda"
+},
+{
+"id": "odisha-03-019",
+"q": "What was the main cause of the Paika Rebellion?",
+"a": "The British land revenue policy took away the Paikas' rent-free service lands. Salt monopoly was another cause."
+},
+{
+"id": "odisha-03-020",
+"q": "Which tribals joined the Paikas in 1817?",
+"a": "The Khonds of Ghumsur and Banapur (with the Chuhars)"
+},
+{
+"id": "odisha-03-021",
+"q": "When did Bakshi Jagabandhu surrender?",
+"a": "1825"
+},
+{
+"id": "odisha-03-022",
+"q": "Which Muslim fighter supported Bakshi Jagabandhu?",
+"a": "Dumuduma Dalabehera Mir Haidar Ali of Jadupur"
+},
+{
+"id": "odisha-03-023",
+"q": "What changes followed the Paika Rebellion?",
+"a": "Judicial and administrative reforms, Odias employed in government, cheaper salt, lower revenue burden"
+},
+{
+"id": "odisha-03-024",
+"q": "Who is called the first martyr of Odisha's freedom struggle?",
+"a": "Jayee Rajguru (Jayee Krushna Rajguru Mahapatra)"
+},
+{
+"id": "odisha-03-025",
+"q": "Jayee Rajguru was the royal preceptor of which king?",
+"a": "Mukunda Deva II of Khurda"
+},
+{
+"id": "odisha-03-026",
+"q": "When was Jayee Rajguru hanged?",
+"a": "6 December 1806 (after the Khurda revolt of 1804)"
+},
+{
+"id": "odisha-03-027",
+"q": "Who is called the great nationalist of Odisha in the 1857 revolt?",
+"a": "Veer Surendra Sai"
+},
+{
+"id": "odisha-03-028",
+"q": "In which year and region did Surendra Sai first revolt against the British?",
+"a": "1827, Sambalpur (the book says 1833)"
+},
+{
+"id": "odisha-03-029",
+"q": "From which jail did Surendra Sai escape in 1857?",
+"a": "Hazaribagh Jail"
+},
+{
+"id": "odisha-03-030",
+"q": "Which 1857 leader was also called Chakhi Khuntia?",
+"a": "Chandan Hajuri (a Puri panda, arrested at Gaya)"
+},
+{
+"id": "odisha-03-031",
+"q": "Which zamindar of Balia joined the 1857 revolt?",
+"a": "Ramakrushna Samantasinghar"
+},
+{
+"id": "odisha-03-032",
+"q": "Which two Garhjat rulers helped the British in 1857 and got the title of Maharaja?",
+"a": "The Rajas of Mayurbhanj and Keonjhar"
+},
+{
+"id": "odisha-03-033",
+"q": "Who led the Ghumsar uprising of 1835?",
+"a": "Dora Bisoi (Head Agent of the Khonds)"
+},
+{
+"id": "odisha-03-034",
+"q": "Which practice did the British suppress among the Khonds, sparking the Ghumsar uprising?",
+"a": "Meriah (human sacrifice)"
+},
+{
+"id": "odisha-03-035",
+"q": "Who led the Ghumsar uprising after Dora Bisoi was arrested?",
+"a": "Chakra Bisoi"
+},
+{
+"id": "odisha-03-036",
+"q": "Who led the Bhuyan uprising of 1868 in Keonjhar?",
+"a": "Ratna Naik"
+},
+{
+"id": "odisha-03-037",
+"q": "Against which Keonjhar king was the Bhuyan uprising?",
+"a": "Dhanurjay Bhanja"
+},
+{
+"id": "odisha-03-038",
+"q": "What was the Na'anka famine?",
+"a": "The great famine of Odisha in 1866 (Odia year \"Na'anka\"). About one million people died."
+},
+{
+"id": "odisha-03-039",
+"q": "Who chaired the commission on the 1866 famine?",
+"a": "Sir George Campbell"
+},
+{
+"id": "odisha-03-040",
+"q": "Who was the Commissioner of Odisha during the 1866 famine?",
+"a": "T. E. Ravenshaw\n(The book's MCQ key says George Campbell, who headed the inquiry commission.)"
+},
+{
+"id": "odisha-03-041",
+"q": "Who was the first graduate of Odisha?",
+"a": "Madhusudan Das"
+},
+{
+"id": "odisha-03-042",
+"q": "Which was the first political organisation of the Odias?",
+"a": "Utkal Sabha (Cuttack, 1882)"
+},
+{
+"id": "odisha-03-043",
+"q": "Who were the first President and Secretary of the Utkal Sabha?",
+"a": "Chaudhury Kasinath Das (President), Gourishankar Ray (Secretary)"
+},
+{
+"id": "odisha-03-044",
+"q": "Where was the first meeting of the Utkal Sabha held?",
+"a": "Cuttack Printing Company premises, 16 August 1882"
+},
+{
+"id": "odisha-03-045",
+"q": "Who founded Mahima Dharma?",
+"a": "Mahima Gosain"
+},
+{
+"id": "odisha-03-046",
+"q": "Which disciple of Mahima Gosain was a famous poet of the faith?",
+"a": "Bhima Bhoi (with Govinda Baba)"
+},
+{
+"id": "odisha-03-047",
+"q": "Which one deity does Mahima Dharma worship?",
+"a": "Alekh Param Brahma (formless God)"
+},
+{
+"id": "odisha-03-048",
+"q": "Who brought out the Odia New Testament in 1809?",
+"a": "William Carey of Serampore (translated by Purushottam Pandit)"
+},
+{
+"id": "odisha-03-049",
+"q": "Name the Baptist missionaries who came to Odisha in the 1820s.",
+"a": "William Bampton, James Peggs, Charles Lacey and Amos Sutton"
+},
+{
+"id": "odisha-03-050",
+"q": "Who set up the first printing press in Odisha (Cuttack, 1837)?",
+"a": "Christian missionaries"
+},
+{
+"id": "odisha-03-051",
+"q": "Who founded the Utkal Brahmo Samaj at Cuttack, and when?",
+"a": "Haranath Bhattacharya, in 1869"
+},
+{
+"id": "odisha-03-052",
+"q": "Which were the two main centres of the Brahmo movement in Odisha?",
+"a": "Cuttack and Balasore"
+},
+{
+"id": "odisha-03-053",
+"q": "Name Odia writers influenced by the Brahmo faith.",
+"a": "Fakir Mohan Senapati, Madhusudan Rao, Biswanath Kar, Nanda Kishore Bal"
+},
+{
+"id": "odisha-03-054",
+"q": "When did railways reach coastal Odisha (Cuttack–Bhubaneswar–Khurda)?",
+"a": "In the late 1890s (about 1896–97)"
+},
+{
+"id": "odisha-03-055",
+"q": "Which two Odia writers were giants of the post-Na'anka period?",
+"a": "Fakir Mohan Senapati (1843–1918) and Radhanath Ray (1848–1908)"
+}
+]
+}

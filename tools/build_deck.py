@@ -5,6 +5,7 @@ Usage: python3 tools/build_deck.py source/polity polity polity polity
 Each source file pNN.txt starts with "## Deck title", then one card per line:
     Question || Answer        (use \\n for a line break in the answer)
     Question || IMG:img/path.jpg   (answer is a picture)
+    [img/path.jpg] Question || Answer   (picture on the question side)
 Card ids come from the line order, so only ever ADD lines at the end of a file.
 A "recall the mind map" card is added per page if img/<prefix>/map-NN.jpg exists.
 """
@@ -25,13 +26,17 @@ for f in sorted(glob.glob(os.path.join(ROOT, src, 'p*.txt'))):
             c.update(q=q.replace('Picture: ', '', 1), a='', aimg=a[4:])
         else:
             c.update(q=q, a=a.replace('\\n', '\n'))
+        m2 = re.match(r'^\[(img/[^\]]+)\]\s*(.*)$', c['q'])
+        if m2:
+            c['img'], c['q'] = m2.group(1), m2.group(2)
         cards.append(c)
     m = f'img/{imgdir}/map-{n:02d}.jpg'
     if os.path.exists(os.path.join(ROOT, m)):
         cards.append({'id': f'{did}-map', 'q': f'Recall the whole mind map: {title}. Name as many branches as you can, then check.', 'a': '', 'aimg': m})
     for c in cards:
-        if c.get('aimg') and not os.path.exists(os.path.join(ROOT, c['aimg'])):
-            print('MISSING IMAGE', c['aimg'])
+        for k in ('aimg', 'img'):
+            if c.get(k) and not os.path.exists(os.path.join(ROOT, c[k])):
+                print('MISSING IMAGE', c[k])
     json.dump({'id': did, 'name': title, 'subject': subject, 'cards': cards},
               open(os.path.join(ROOT, 'decks', did + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     out.append(did + '.json')

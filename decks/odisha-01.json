@@ -1,0 +1,522 @@
+{
+"id": "odisha-01",
+"name": "Ancient History of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-01-001",
+"q": "Name the main ancient names of Odisha.",
+"a": "Kalinga, Udra/Odra, Utkala, Kosala, Tosali, Kongoda (also Trikalinga, Mahakantara, Jajnagar)"
+},
+{
+"id": "odisha-01-002",
+"q": "The name \"Odia\" comes from which ancient tribe?",
+"a": "The Odra (Udra) tribe of the central coastal belt (today's Khurda–Nayagarh area)"
+},
+{
+"id": "odisha-01-003",
+"q": "What is the pre-historic name of Odisha?",
+"a": "Udra"
+},
+{
+"id": "odisha-01-004",
+"q": "According to the Puranas and Mahabharata, Kalinga was named after whom?",
+"a": "Prince Kalinga, son of King Bali and Queen Sudesna"
+},
+{
+"id": "odisha-01-005",
+"q": "According to the Mahabharata, which part of Kalinga was Utkala, and who conquered it?",
+"a": "The northern part of Kalinga. It was conquered by Karna."
+},
+{
+"id": "odisha-01-006",
+"q": "The name Mahakantara (Gupta period) refers to which region?",
+"a": "Today's Kalahandi and Jeypore (Koraput) region"
+},
+{
+"id": "odisha-01-007",
+"q": "Which name of Odisha comes from the Odra tribe and meant the hilly land between Kalinga and South Kosala?",
+"a": "Odra"
+},
+{
+"id": "odisha-01-008",
+"q": "Which name of Odisha is found in Buddhist texts (besides Odivissa)?",
+"a": "Oddiyana"
+},
+{
+"id": "odisha-01-009",
+"q": "\"Kamala Mandala\" (Lotus region) referred to which area?",
+"a": "Narla in Kalahandi"
+},
+{
+"id": "odisha-01-010",
+"q": "South Kosala covered which areas?",
+"a": "Today's Chhattisgarh and western Odisha (ruled by Kush, son of Rama, as per the Ramayana)"
+},
+{
+"id": "odisha-01-011",
+"q": "Where was the name \"Kongoda\" found?",
+"a": "On a copper plate in Ganjam district"
+},
+{
+"id": "odisha-01-012",
+"q": "What does \"Trikalinga\" mean, and where was the name found?",
+"a": "\"Three Kalingas\" (Kalinga, South Kosala, Kongoda). Found on copper plates of Sonepur."
+},
+{
+"id": "odisha-01-013",
+"q": "Tosali, the capital of Kalinga under Ashoka, is placed at which modern site?",
+"a": "Dhauli (near Bhubaneswar)"
+},
+{
+"id": "odisha-01-014",
+"q": "Which name for Odisha is used in Tarikh-i-Nasiri and Tarikh-i-Firuz Shahi?",
+"a": "Jajnagar"
+},
+{
+"id": "odisha-01-015",
+"q": "Which epic makes the earliest reference to Kalinga and Odra, the river Baitarani and Goddess Viraja?",
+"a": "The Mahabharata"
+},
+{
+"id": "odisha-01-016",
+"q": "Which epic mentions Kalinganagara to the west of the river Gomati?",
+"a": "The Ramayana"
+},
+{
+"id": "odisha-01-017",
+"q": "Name two Sanskrit texts (besides the Puranas) used as sources of Odisha's history.",
+"a": "Kapila Samhita and Prachi Mahatmya"
+},
+{
+"id": "odisha-01-018",
+"q": "Name some Buddhist texts that describe Kalinga.",
+"a": "Digha Nikaya, Majjhima Nikaya, Kurudharma Jataka, Kalinga Bodhi Jataka, Dathavamsa, Mahavastu, Kumbhakara Jataka"
+},
+{
+"id": "odisha-01-019",
+"q": "Name a Jaina text that describes Kalinga.",
+"a": "Avasyaka Niryukti (also Harivamsa)"
+},
+{
+"id": "odisha-01-020",
+"q": "Which Greek writers mention the people of Kalinga?",
+"a": "Pliny, Diodorus, Curtius, Plutarch (and Megasthenes in Indica)"
+},
+{
+"id": "odisha-01-021",
+"q": "Into which three parts did Pliny divide Kalinga?",
+"a": "Gangaridae Kalinga (Gangetic), Middle (Macco) Kalinga and Kalinga proper"
+},
+{
+"id": "odisha-01-022",
+"q": "Which Greek geographer named places of Kalinga such as Palur and Katikardama?",
+"a": "Ptolemy"
+},
+{
+"id": "odisha-01-023",
+"q": "Which Chinese pilgrim visited Odisha in 638–639 AD, and what was his book?",
+"a": "Hiuen Tsang (Xuanzang). His book is Si-yu-ki."
+},
+{
+"id": "odisha-01-024",
+"q": "What name did Hiuen Tsang use for Odra?",
+"a": "Wu-cha"
+},
+{
+"id": "odisha-01-025",
+"q": "Who explored pre-historic sites at Angul, Talcher and Dhenkanal in 1875?",
+"a": "Valentine Ball"
+},
+{
+"id": "odisha-01-026",
+"q": "Who discovered the palaeolithic site at Kuliana (Mayurbhanj)?",
+"a": "Paramananda Acharya"
+},
+{
+"id": "odisha-01-027",
+"q": "Where are the two separate Kalinga Edicts of Ashoka found?",
+"a": "Dhauli and Jaugada"
+},
+{
+"id": "odisha-01-028",
+"q": "Udayagiri and Khandagiri caves near Bhubaneswar were built for whom?",
+"a": "Jain monks (2nd–1st century BCE)"
+},
+{
+"id": "odisha-01-029",
+"q": "Which site's excavation tells about the maritime activities of ancient Odisha?",
+"a": "Manikapatna (near Chilika)"
+},
+{
+"id": "odisha-01-030",
+"q": "Who led the major excavation at Ratnagiri?",
+"a": "Debala Mitra"
+},
+{
+"id": "odisha-01-031",
+"q": "Which three Buddhist sites form the \"Diamond Triangle\" of Odisha?",
+"a": "Ratnagiri, Udayagiri and Lalitgiri (Jajpur–Cuttack area)"
+},
+{
+"id": "odisha-01-032",
+"q": "Which ancient Buddhist monastery was at Udayagiri (7th–8th century AD)?",
+"a": "Sri Madhavapura Mahavihara"
+},
+{
+"id": "odisha-01-033",
+"q": "Which are the earliest forms of inscriptions in Odisha?",
+"a": "Pictographs in rock shelters"
+},
+{
+"id": "odisha-01-034",
+"q": "Name two rock-art sites with pictographs in Odisha.",
+"a": "Vikramkhol (Jharsuguda) and Gudahandi (Kalahandi)"
+},
+{
+"id": "odisha-01-035",
+"q": "Which inscription at Udayagiri is the main source on Kharavela?",
+"a": "Hathigumpha inscription"
+},
+{
+"id": "odisha-01-036",
+"q": "What is the study of coins called?",
+"a": "Numismatics"
+},
+{
+"id": "odisha-01-037",
+"q": "Which are the earliest coins found in Odisha?",
+"a": "Punch-marked coins (silver and copper, about 4th century BC onwards)"
+},
+{
+"id": "odisha-01-038",
+"q": "What are Puri-Kushana coins?",
+"a": "Kushana coins and their local copies, found from Mayurbhanj to Ganjam (about 1st–3rd century AD)"
+},
+{
+"id": "odisha-01-039",
+"q": "Where have Gupta gold coins (archer type) been found in Odisha?",
+"a": "Bhanapur, Khiching and Angul"
+},
+{
+"id": "odisha-01-040",
+"q": "What is special about the Nala coins?",
+"a": "The back is blank. The front has a humped bull, a crescent and the king's name in box-headed script."
+},
+{
+"id": "odisha-01-041",
+"q": "What is the typical Odishan temple style called?",
+"a": "Kalinga style (Rekha / curvilinear Shikhara)"
+},
+{
+"id": "odisha-01-042",
+"q": "Which temple group marks the early phase of Odisha temple architecture?",
+"a": "Lakshmaneswara, Bharateswara and Satrughneswara temples (Bhubaneswar)"
+},
+{
+"id": "odisha-01-043",
+"q": "Name some early Odia newspapers that are archival sources of history.",
+"a": "Utkal Dipika, Utkal Darpan, Asha, Mukura, Sahakara"
+},
+{
+"id": "odisha-01-044",
+"q": "Where are Upper Palaeolithic rock paintings found in Odisha?",
+"a": "Gudahandi hills (Kalahandi)"
+},
+{
+"id": "odisha-01-045",
+"q": "Where were Neolithic tools like hoes and chisels found?",
+"a": "Baripada (Mayurbhanj)"
+},
+{
+"id": "odisha-01-046",
+"q": "Where are Neolithic cave paintings found near Khariar?",
+"a": "Yogimath (Nuapada)"
+},
+{
+"id": "odisha-01-047",
+"q": "What was the capital of ancient Kalinga as per Jain and Buddhist texts?",
+"a": "Dantapura (city of ivory)"
+},
+{
+"id": "odisha-01-048",
+"q": "Who was the Nanda ruler who first brought Kalinga under Magadha (about 350 BC)?",
+"a": "Mahapadmananda"
+},
+{
+"id": "odisha-01-049",
+"q": "Who ruled Kalinga before the Mauryas?",
+"a": "The Nandas"
+},
+{
+"id": "odisha-01-050",
+"q": "Which inscription mentions an irrigation canal dug by a Nanda king?",
+"a": "Hathigumpha inscription"
+},
+{
+"id": "odisha-01-051",
+"q": "In which year was the Kalinga War fought?",
+"a": "261 BC"
+},
+{
+"id": "odisha-01-052",
+"q": "Which edict of Ashoka describes the Kalinga War?",
+"a": "Rock Edict XIII"
+},
+{
+"id": "odisha-01-053",
+"q": "Who is said to have guided Ashoka to Buddhism after the Kalinga War?",
+"a": "Upagupta (as per Buddhist tradition)"
+},
+{
+"id": "odisha-01-054",
+"q": "What was the capital of Kalinga after Ashoka annexed it?",
+"a": "Tosali"
+},
+{
+"id": "odisha-01-055",
+"q": "Under Ashoka, who looked after the moral upliftment of people (Dhamma)?",
+"a": "Dhamma Mahamattas"
+},
+{
+"id": "odisha-01-056",
+"q": "Under Ashoka, who were the Antamahamatras?",
+"a": "Officers of the border provinces"
+},
+{
+"id": "odisha-01-057",
+"q": "Who founded the Mahameghavahana dynasty, and from which clan?",
+"a": "Mahameghavahana, of the Chedi clan (so it is also called the Chedi dynasty)"
+},
+{
+"id": "odisha-01-058",
+"q": "Who was the greatest ruler of the Chedi (Mahameghavahana) dynasty?",
+"a": "Kharavela, the third ruler"
+},
+{
+"id": "odisha-01-059",
+"q": "Which religion did Kharavela follow?",
+"a": "Jainism (he was tolerant of other faiths)"
+},
+{
+"id": "odisha-01-060",
+"q": "Which kingdom did Kharavela invade and capture territory from?",
+"a": "The Satavahana kingdom"
+},
+{
+"id": "odisha-01-061",
+"q": "Which capital city did Kharavela repair after a cyclone?",
+"a": "Kalinganagari"
+},
+{
+"id": "odisha-01-062",
+"q": "Who were the Murundas?",
+"a": "Probably a foreign tribe that came with the Kushanas. The Bhadrak inscription of Maharaja Ganabhadra links them to Odisha."
+},
+{
+"id": "odisha-01-063",
+"q": "Into which four principalities was Kalinga divided during Samudragupta's campaign (about 350 AD)?",
+"a": "Kottura, Erandapalla, Devarashtra and Pishtapura"
+},
+{
+"id": "odisha-01-064",
+"q": "Which inscription mentions Samudragupta's victory over kings of Kalinga?",
+"a": "Allahabad Pillar Inscription"
+},
+{
+"id": "odisha-01-065",
+"q": "Which dynasty ruled coastal Kalinga in the 4th–5th century with Vardhamanapura as capital?",
+"a": "Matharas"
+},
+{
+"id": "odisha-01-066",
+"q": "Who founded the Mathara dynasty?",
+"a": "Visakhavarman"
+},
+{
+"id": "odisha-01-067",
+"q": "Which Mathara king declared himself Lord of Kalinga?",
+"a": "Umavarman"
+},
+{
+"id": "odisha-01-068",
+"q": "Which Mathara ruler shifted the capital from Simhapura to Pishtapura?",
+"a": "Shaktivarman"
+},
+{
+"id": "odisha-01-069",
+"q": "Which god did the Mathara kings worship?",
+"a": "Narayana (Vishnu)"
+},
+{
+"id": "odisha-01-070",
+"q": "Which great port city lay in the Mathara territory?",
+"a": "Dantapura (Palur)"
+},
+{
+"id": "odisha-01-071",
+"q": "Which dynasty ruled the Koraput–Kalahandi region with Pushkari as capital?",
+"a": "The Nalas"
+},
+{
+"id": "odisha-01-072",
+"q": "Who founded the Nala dynasty?",
+"a": "Vrishadhvaja (about 400 AD)"
+},
+{
+"id": "odisha-01-073",
+"q": "Which dynasty ruled the Belkhandi–Narla region of Kalahandi in the late 5th century?",
+"a": "Parvatadvarakas (capital Parvatadvaraka)"
+},
+{
+"id": "odisha-01-074",
+"q": "Which dynasty ruled South Kosala and is known from the Puranas as nine kings?",
+"a": "The Meghas"
+},
+{
+"id": "odisha-01-075",
+"q": "Which dynasty (Nagas of Vindhyatavi) ruled Keonjhar and Dhenkanal in the 4th century?",
+"a": "The Vindhyatavi Nagas (king Satrubhanja, known from the Asanapat inscription)"
+},
+{
+"id": "odisha-01-076",
+"q": "Who founded the Sarabhapuriya dynasty of South Kosala?",
+"a": "Sarabharaja (capital Sarabhapura)"
+},
+{
+"id": "odisha-01-077",
+"q": "Which dynasty ruled South Tosali in the late 6th century?",
+"a": "The Vigrahas (powerful king Prithvivigraha)"
+},
+{
+"id": "odisha-01-078",
+"q": "Which dynasty ruled North Tosali, and who was its great king?",
+"a": "The Mudgalas, king Sambhuyasa"
+},
+{
+"id": "odisha-01-079",
+"q": "Name the three copper plate grants of Sambhuyasa.",
+"a": "Erbang, Soro and Patiakela"
+},
+{
+"id": "odisha-01-080",
+"q": "What titles did rulers of the Mandala states take?",
+"a": "\"Ranaka\" and \"Samadhigata-Panchamahasabda\""
+},
+{
+"id": "odisha-01-081",
+"q": "Which Mandala did the Bhanjas rule?",
+"a": "Khinjali Mandala (and Khijjinga Mandala)"
+},
+{
+"id": "odisha-01-082",
+"q": "Who founded the Sailodbhava dynasty, and when?",
+"a": "Ranabhita, in about 553 AD"
+},
+{
+"id": "odisha-01-083",
+"q": "What was the territory of the Sailodbhavas called?",
+"a": "Kongoda Mandala"
+},
+{
+"id": "odisha-01-084",
+"q": "Which temple in Bhubaneswar was built by the Sailodbhavas (about 650 AD)?",
+"a": "Parashurameswara temple"
+},
+{
+"id": "odisha-01-085",
+"q": "Which religion did the Sailodbhavas follow?",
+"a": "Shaivism"
+},
+{
+"id": "odisha-01-086",
+"q": "When did the Bhauma-Kara dynasty rise, and where was its capital?",
+"a": "First half of the 8th century AD. Capital Guhadevapataka, near Jajpur."
+},
+{
+"id": "odisha-01-087",
+"q": "Who founded the Bhauma-Kara dynasty?",
+"a": "Kshemankaradeva"
+},
+{
+"id": "odisha-01-088",
+"q": "Which dynasty of Odisha is famous for many women rulers?",
+"a": "Bhauma-Kara dynasty"
+},
+{
+"id": "odisha-01-089",
+"q": "Who was the first woman ruler of the Bhauma-Kara dynasty?",
+"a": "Tribhuvana Mahadevi I, widow of Shantikaradeva I"
+},
+{
+"id": "odisha-01-090",
+"q": "Which Bhauma-Kara queen built the Gauri temple at Bhubaneswar?",
+"a": "Gauri Mahadevi"
+},
+{
+"id": "odisha-01-091",
+"q": "Which Bhauma-Kara queen was the last known ruler of the dynasty?",
+"a": "Dharma Mahadevi"
+},
+{
+"id": "odisha-01-092",
+"q": "With which places did Odisha trade in the Bhauma-Kara period?",
+"a": "Ceylon (Sri Lanka), China and South-East Asia"
+},
+{
+"id": "odisha-01-093",
+"q": "What was the main industry in the Bhauma-Kara period?",
+"a": "Cloth making"
+},
+{
+"id": "odisha-01-094",
+"q": "Which religion did the Bhauma-Kara kings mainly follow?",
+"a": "Buddhism (they also supported Shaiva, Vaishnava and Shakta faiths)"
+},
+{
+"id": "odisha-01-095",
+"q": "The Somavamsis are also called?",
+"a": "Panduvamsis"
+},
+{
+"id": "odisha-01-096",
+"q": "Which dynasty first united Kalinga, Utkala, Kongoda and Kosala under one rule?",
+"a": "Somavamsi dynasty"
+},
+{
+"id": "odisha-01-097",
+"q": "Who established Somavamsi rule in Odisha (about 882 AD)?",
+"a": "Janmejaya I (Mahabhavagupta I)"
+},
+{
+"id": "odisha-01-098",
+"q": "Who started building the Lingaraj temple?",
+"a": "Yayati II (Chandihara Yayati Keshari)"
+},
+{
+"id": "odisha-01-099",
+"q": "Who completed the Lingaraj temple, as per the book?",
+"a": "Udyotakesari"
+},
+{
+"id": "odisha-01-100",
+"q": "Who was the last Somavamsi ruler?",
+"a": "Karnadeva"
+},
+{
+"id": "odisha-01-101",
+"q": "What was the later capital of the Somavamsis?",
+"a": "Yayatinagara (Jajpur)"
+},
+{
+"id": "odisha-01-102",
+"q": "Into which units was the Somavamsi kingdom divided?",
+"a": "Mandalas, then Bhuktis, then Bhoga, Khanda and Grama"
+},
+{
+"id": "odisha-01-103",
+"q": "Which ruler conquered Kalinga in about 350 BCE (timeline)?",
+"a": "Mahapadmananda"
+}
+]
+}
