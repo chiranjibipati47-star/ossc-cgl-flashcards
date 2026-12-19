@@ -435,6 +435,71 @@
 "q": "These leaves belong to Odisha's state tree. Name it.",
 "a": "Ashvattha (Peepal / Sacred fig)",
 "img": "img/odisha/peepal.jpg"
+},
+{
+"id": "odisha-00-087",
+"q": "True or false: Odisha's legislature has two houses.",
+"a": "False. It is unicameral (only the Vidhan Sabha, 147 seats)."
+},
+{
+"id": "odisha-00-088",
+"q": "True or false: Odisha has 21 Lok Sabha and 10 Rajya Sabha seats.",
+"a": "True"
+},
+{
+"id": "odisha-00-089",
+"q": "True or false: The Orissa High Court is at Bhubaneswar.",
+"a": "False. It is at Cuttack."
+},
+{
+"id": "odisha-00-090",
+"q": "True or false: Krushna Chandra Gajapati was the first Chief Minister of Odisha after Independence.",
+"a": "False. He was the first Premier (1937). The first CM after Independence was Harekrushna Mahtab."
+},
+{
+"id": "odisha-00-091",
+"q": "True or false: Nandini Satpathy was the first woman Chief Minister of Odisha.",
+"a": "True"
+},
+{
+"id": "odisha-00-092",
+"q": "True or false: Mayurbhanj is the largest district by area and Ganjam the largest by population.",
+"a": "True"
+},
+{
+"id": "odisha-00-093",
+"q": "True or false: Odisha's state animal is the spotted deer.",
+"a": "False. It is the Sambar deer."
+},
+{
+"id": "odisha-00-094",
+"q": "True or false: \"Bande Utkala Janani\" was written by Kantakabi Laxmikanta Mohapatra.",
+"a": "True (made the state song in 2020)"
+},
+{
+"id": "odisha-00-095",
+"q": "Odd one out: Institutions in Cuttack: Ravenshaw University, Orissa High Court, SCB Medical College, Utkal University.",
+"a": "Utkal University (it is in Bhubaneswar)"
+},
+{
+"id": "odisha-00-096",
+"q": "Odd one out: State symbols of Odisha: Sambar, Indian Roller, Ashoka, Lotus.",
+"a": "Lotus (Odisha's state flower is the Ashoka)"
+},
+{
+"id": "odisha-00-097",
+"q": "Odd one out: Revenue division headquarters of Odisha: Cuttack, Sambalpur, Berhampur, Rourkela.",
+"a": "Rourkela"
+},
+{
+"id": "odisha-00-098",
+"q": "Odd one out: Institutions in Rourkela: NIT, BPUT, Utkal University.",
+"a": "Utkal University (Bhubaneswar)"
+},
+{
+"id": "odisha-00-099",
+"q": "Match the firsts: first college, first medical college, first engineering college of Odisha.",
+"a": "First college: Ravenshaw, Cuttack (1868)\nFirst medical college: SCB, Cuttack (1944)\nFirst engineering college: UCE Burla (1956)"
 }
 ]
 }

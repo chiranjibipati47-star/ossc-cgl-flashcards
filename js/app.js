@@ -53,8 +53,8 @@ const ic=(n,cls='i')=>`<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true
 
 /* ---------- state ---------- */
 let subjects=[],decks=[],deckMap={},cardMap={};
-let P={prog:{},meta:{settings:{newPerDay:10,newTotal:40,goal:50,exam:'',st:0},log:{},nw:{},bm:{},qz:[]},ver:0,syncedVer:0};
-try{const j=JSON.parse(localStorage.getItem(LKEY)||'null');if(j&&j.prog){P.prog=j.prog;P.meta=Object.assign(P.meta,j.meta||{});P.meta.settings=Object.assign({newPerDay:10,newTotal:40,goal:50,exam:'',st:0},P.meta.settings||{});P.meta.bm=P.meta.bm||{};P.meta.qz=P.meta.qz||[];P.ver=j.ver||0;P.syncedVer=j.syncedVer||0}}catch(e){}
+let P={prog:{},meta:{settings:{newPerDay:10,newTotal:40,goal:50,exam:'',st:0},log:{},nw:{},bm:{},hide:{},qz:[]},ver:0,syncedVer:0};
+try{const j=JSON.parse(localStorage.getItem(LKEY)||'null');if(j&&j.prog){P.prog=j.prog;P.meta=Object.assign(P.meta,j.meta||{});P.meta.settings=Object.assign({newPerDay:10,newTotal:40,goal:50,exam:'',st:0},P.meta.settings||{});P.meta.bm=P.meta.bm||{};P.meta.hide=P.meta.hide||{};P.meta.qz=P.meta.qz||[];P.ver=j.ver||0;P.syncedVer=j.syncedVer||0}}catch(e){}
 P.meta.day=P.meta.day||{};P.meta.hr=Array.isArray(P.meta.hr)&&P.meta.hr.length===24?P.meta.hr:Array(24).fill(0);
 const saveLocal=()=>{try{localStorage.setItem(LKEY,JSON.stringify(P))}catch(e){}};
 
@@ -102,12 +102,13 @@ const newTotalLeft=()=>{const o=P.meta.nw[dayKey()]||{};return Math.max(0,(P.met
 function deckCounts(id,now=Date.now()){
  const dk=deckMap[id],pr=P.prog[id]||{};let n=0,l=0,d=0,learned=0;
  const end=addDays(dayStart(now),1);
- for(const c of dk.cards){const st=pr[c.id];
+ let hid=0;
+ for(const c of dk.cards){const st=pr[c.id];if(isHid(c.id)){hid++;continue}
   if(!st||st.s===0){n++;continue}
   if(st.s===2)learned++;
   if(st.s===2){if(st.d<end)d++}else if(st.d<end)l++}
  n=Math.min(n,Math.max(0,P.meta.settings.newPerDay-newDone(id)),newTotalLeft());
- return{n,l,d,total:dk.cards.length,learned};
+ return{n,l,d,total:dk.cards.length-hid,learned};
 }
 function countsFor(ids){let n=0,l=0,d=0,total=0,learned=0;for(const id of ids){const c=deckCounts(id);n+=c.n;l+=c.l;d+=c.d;total+=c.total;learned+=c.learned}return{n:Math.min(n,newTotalLeft()),l,d,total,learned,due:l+d+Math.min(n,newTotalLeft())}}
 let Q=null;
@@ -118,7 +119,7 @@ function buildQueue(ids,only){
   return{ids,L,R,N,cur:null,shown:false,count:0,undo:null,total:only.length,cram:true}}
  for(const id of ids){const dk=deckMap[id],pr=P.prog[id]||{};
   let left=Math.min(gl,Math.max(0,P.meta.settings.newPerDay-newDone(id)));
-  for(const c of dk.cards){const st=pr[c.id];
+  for(const c of dk.cards){const st=pr[c.id];if(isHid(c.id))continue;
    if(!st||st.s===0){if(left>0){N.push(c.id);left--;gl--}}
    else if(st.s===2){if(isDueReview(st,now))R.push(c.id)}
    else if(st.d<end)L.push(c.id)}}
@@ -140,6 +141,8 @@ const subjOf=id=>subjects.find(s=>s.id===id)||{id,name:id,group:'GS',icon:'book'
 const decksOf=sid=>decks.filter(d=>d.subject===sid);
 const mapOf=dk=>safeImg((dk.cards.find(x=>/-map$/.test(x.id))||{}).aimg);
 const isBm=cid=>{const b=P.meta.bm[cid];return !!(b&&b[0])};
+const isHid=cid=>{const h=P.meta.hide&&P.meta.hide[cid];return !!(h&&h[0])};
+const hidIds=()=>Object.keys(P.meta.hide).filter(k=>isHid(k)&&cardMap[k]);
 const bmCount=()=>Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]).length;
 
 /* ---------- navigation ---------- */
@@ -155,9 +158,9 @@ function backNav(){const p=stack.pop();if(p){tab=p[0];cur.arg=p[1];render()}}
 $('#back').onclick=backNav;
 function setTitle(t,back,sub){$('#ttl').textContent=t;$('#sub').innerHTML=sub||'';$('#sub').classList.toggle('hidden',!sub);$('#back').classList.toggle('hidden',!back);$('#gear').classList.toggle('hidden',tab!=='home')}
 function render(){
- const root=['home','topics','flash','progress'].includes(tab)?tab:({subject:'topics',read:'topics',bm:'flash',settings:'progress'})[tab];
+ const root=['home','topics','flash','progress'].includes(tab)?tab:({subject:'topics',read:'topics',bm:'flash',hid:'flash',settings:'progress'})[tab];
  document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===root));
- const V={home:vHome,topics:vTopics,subject:vSubject,flash:vFlash,progress:vProgress,read:vRead,bm:vBm,settings:vSettings}[tab]||vHome;
+ const V={home:vHome,topics:vTopics,subject:vSubject,flash:vFlash,progress:vProgress,read:vRead,bm:vBm,hid:vHid,settings:vSettings}[tab]||vHome;
  $('#main').innerHTML=V(cur.arg);
  if(decks.length)$('#fab').classList.toggle('off',!countsFor(mainIds()).due);
  if(tab==='settings')renderSyncBox();
@@ -230,6 +233,7 @@ function vFlash(){
  return `<div class="hero"><div><div class="lab"><span>${ic('cards')}</span>Spaced repetition</div><h2>Flashcard study</h2><p>${all.due?all.due+' cards waiting today':'All revised for today'}</p></div><svg class="art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">${IP.cards}</svg></div>
  <button class="prim wide" data-act="studyall" type="button" ${all.due?'':'disabled'}>${all.due?'Study all due ('+all.due+')':'All revised for today'}</button>
  <button class="wtile v" data-go="bm" type="button">${ic('bookmark')}<div><b>Bookmarked cards</b><small>${bm?bm+' weak cards saved':'Bookmark hard cards while studying'}</small></div>${ic('chev')}</button>
+ <button class="wtile o" data-go="hid" type="button">${ic('x')}<div><b>Not relevant cards</b><small>${hidIds().length?hidIds().length+(hidIds().length===1?' card':' cards')+' moved out of your revision':'Tap Not relevant on a card to move it here'}</small></div>${ic('chev')}</button>
  <div class="sec"><h3>Choose a deck</h3><small>${decks.length} decks</small></div>
  ${groups.map(([s,ds])=>`<div class="sec" style="margin-top:8px"><h3 style="font-size:16px;display:flex;gap:8px;align-items:center">${ic(s.icon)}${esc(s.name)}</h3></div>${ds.map(deckBlock).join('')}`).join('')}`;
 }
@@ -238,6 +242,12 @@ function vBm(){
  const ids=Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]);
  if(!ids.length)return `<div class="card empty">${ic('bookmark')}<p>No bookmarks yet. Tap Bookmark on any card while studying to save it here.</p></div>`;
  return `<button class="prim wide" data-act="studybm" type="button">Revise ${ids.length} bookmarked cards</button><div class="card list" style="margin-top:14px">${ids.map(cid=>{const {card,deck}=cardMap[cid];return `<div class="it"><div class="q">${fmt(card.q)}</div><div class="a">${card.a?fmt(card.a):'Answer is a picture'}</div><small>${esc(deckMap[deck].name)}</small></div>`}).join('')}</div>`;
+}
+function vHid(){
+ setTitle('Not relevant cards',true,'Restore any card to its deck');
+ const ids=hidIds();
+ if(!ids.length)return `<div class="card empty">${ic('x')}<p>No cards here. While studying, show the answer and tap Not relevant to move a card here. It will stop coming up in revision.</p></div>`;
+ return `<button class="prim wide" data-act="unhideall" type="button">${ids.length===1?'Restore this card':'Restore all '+ids.length+' cards'}</button><div class="card list" style="margin-top:14px">${ids.map(cid=>{const {card,deck}=cardMap[cid];return `<div class="it"><div class="q">${fmt(card.q)}</div><div class="a">${card.a?fmt(card.a):'Answer is a picture'}</div><div class="row" style="justify-content:space-between;align-items:center;margin-top:6px"><small>${esc(deckMap[deck].name)}</small><button class="unh" data-unhide="${esc(cid)}" type="button">Restore</button></div></div>`}).join('')}</div>`;
 }
 function statusText(cid){const st=stOf(cid);if(!st||st.s===0)return'New';if(st.s!==2)return'Learning';return'Next review '+fmtDate(st.d)}
 let readQ='';
@@ -374,7 +384,7 @@ function vSettings(){
  <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Backup file</h3><p class="note" style="margin-top:0">An extra copy of your progress, saved to Files or iCloud Drive.</p>
   <div class="row"><button class="btn" id="exp" type="button">Save backup</button><button class="btn" id="copy" type="button">Copy backup</button><label class="btn" style="display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;margin:0;cursor:pointer">Restore from file<input id="imp" type="file" accept=".json,application/json,text/plain" class="hidden"></label></div>
   <details style="margin-top:12px"><summary>Paste a backup instead</summary><textarea id="paste" rows="4" style="margin-top:8px"></textarea><button class="btn" id="pasteGo" type="button" style="margin-top:8px">Restore pasted backup</button></details></div>
- <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 5.</p></div>`;
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 6.</p></div>`;
 }
 
 /* ---------- study screen ---------- */
@@ -403,7 +413,7 @@ function renderCard(){
   if(card.exp)h+=`<div class="xbox e"><b>${ic('check')}Explanation</b>${fmt(card.exp)}</div>`;
   if(card.mnemonic)h+=`<div class="xbox m"><b>${ic('zap')}Mnemonic</b>${fmt(card.mnemonic)}</div>`;
   if(card.oneliner)h+=`<div class="xbox o"><b>${ic('target')}One-liner revision</b>${fmt(card.oneliner)}</div>`;
-  h+=`<div class="fbar"><button type="button" data-f="bm" class="${isBm(Q.cur)?'on':''}">${ic('bookmark')}${isBm(Q.cur)?'Bookmarked':'Bookmark'}</button><button type="button" data-f="say">${ic('volume')}Listen</button>${mp?`<button type="button" data-f="map" data-m="${esc(mp)}">${ic('map')}Mind map</button>`:''}</div>`}
+  h+=`<div class="fbar"><button type="button" data-f="bm" class="${isBm(Q.cur)?'on':''}">${ic('bookmark')}${isBm(Q.cur)?'Bookmarked':'Bookmark'}</button><button type="button" data-f="say">${ic('volume')}Listen</button><button type="button" data-f="hide">${ic('x')}Not relevant</button>${mp?`<button type="button" data-f="map" data-m="${esc(mp)}">${ic('map')}Mind map</button>`:''}</div>`}
  h+='</div>';
  if(Q.shown)h+='<p class="hint">Swipe left for Again, right for Good</p>';
  $('#face').innerHTML=h;
@@ -436,6 +446,8 @@ function undo(){
  Object.assign(Q,{L:u.L,R:u.R,N:u.N,count:u.count,undo:null});
  Q.cur=u.cid;Q.shown=false;Q.at=Date.now();sprog();$('#undo').disabled=true;renderCard();flushSoon();
 }
+function hideCard(cid){P.meta.hide[cid]=[1,Date.now()];flushSoon(1500)}
+function unhideCard(cid){P.meta.hide[cid]=[0,Date.now()];flushSoon(1500)}
 function toggleBm(cid){const on=!isBm(cid);P.meta.bm[cid]=[on?1:0,Date.now()];flushSoon(1500);return on}
 function say(cid){try{const {card}=cardMap[cid];speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(card.q+'. '+(card.a||''));u.lang='en-IN';u.rate=.95;speechSynthesis.speak(u)}catch(e){toast('Listening is not available on this device.')}}
 
@@ -471,6 +483,8 @@ function mergeIn(r){
  for(const[k,o]of Object.entries(m.nw||{})){const mine=P.meta.nw[k]||(P.meta.nw[k]={});for(const[d,v]of Object.entries(o||{}))if(typeof v==='number'&&v>(mine[d]||0))mine[d]=v}
  for(const[cid,v]of Object.entries(m.bm||{})){if(!Array.isArray(v))continue;const l=P.meta.bm[cid];if(!l||v[1]>l[1])P.meta.bm[cid]=v;else if(l[1]>v[1])newer=true}
  for(const cid of Object.keys(P.meta.bm))if(!(m.bm&&cid in m.bm))newer=true;
+ for(const[cid,v]of Object.entries(m.hide||{})){if(!Array.isArray(v))continue;const l=P.meta.hide[cid];if(!l||v[1]>l[1])P.meta.hide[cid]=v;else if(l[1]>v[1])newer=true}
+ for(const cid of Object.keys(P.meta.hide))if(!(m.hide&&cid in m.hide))newer=true;
  const ids=new Set(P.meta.qz.map(a=>a.id));let addq=false;for(const a of m.qz||[])if(a&&a.id&&!ids.has(a.id)){P.meta.qz.push(a);addq=true}
  if(addq)P.meta.qz.sort((a,b)=>a.t-b.t);
  const rid=new Set((m.qz||[]).map(a=>a&&a.id));if(P.meta.qz.some(a=>!rid.has(a.id)))newer=true;
@@ -551,6 +565,8 @@ $('#main').addEventListener('click',e=>{
  else if(ds.cal){calM=Math.min(0,calM+(+ds.cal));const y=scrollY;render();scrollTo(0,y)}
  else if(ds.act==='studyall'){startStudy(mainIds(),'All decks')}
  else if(ds.act==='studybm'){const ids=Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]);startStudy([...new Set(ids.map(c=>cardMap[c].deck))],'Bookmarked cards',ids)}
+ else if(ds.unhide){unhideCard(ds.unhide);const y=scrollY;render();scrollTo(0,y);toast('Card restored to its deck.')}
+ else if(ds.act==='unhideall'){for(const c of hidIds())unhideCard(c);render();toast('All cards restored.')}
  else if(ds.act==='computer'){stack=[];go('topics');setTimeout(()=>$('#g-Computer')?.scrollIntoView({behavior:'smooth'}),50)}
  else if(t.id==='saveSet'){const n=(id,a,b,d)=>Math.max(a,Math.min(b,parseInt($('#'+id).value,10)||d));P.meta.settings={newPerDay:n('newPerDay',0,500,10),newTotal:n('newTotal',0,1000,40),goal:n('goal',1,1000,50),exam:$('#exam').value||'',st:Date.now()};flushSoon(100);toast('Saved.')}
  else if(t.id==='ghConnect')ghConnect();
@@ -565,7 +581,7 @@ $('#main').addEventListener('input',e=>{if(e.target.id==='q'){readQ=e.target.val
 $('#sback').onclick=endStudy;$('#undo').onclick=undo;
 $('#act').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='reveal'){Q.shown=true;renderCard()}else if(b.id==='fin')endStudy();else if(b.dataset.g)answer(+b.dataset.g)};
 $('#face').onclick=e=>{
- const f=e.target.closest('[data-f]');if(f&&Q){if(f.dataset.f==='bm'){const on=toggleBm(Q.cur);f.classList.toggle('on',on);f.innerHTML=ic('bookmark')+(on?'Bookmarked':'Bookmark')}else if(f.dataset.f==='say')say(Q.cur);else if(f.dataset.f==='map')openZoom(f.dataset.m);return}
+ const f=e.target.closest('[data-f]');if(f&&Q){if(f.dataset.f==='bm'){const on=toggleBm(Q.cur);f.classList.toggle('on',on);f.innerHTML=ic('bookmark')+(on?'Bookmarked':'Bookmark')}else if(f.dataset.f==='say')say(Q.cur);else if(f.dataset.f==='hide'){const c=Q.cur;hideCard(c);Q.R=Q.R.filter(x=>x!==c);Q.N=Q.N.filter(x=>x!==c);Q.L=Q.L.filter(x=>x!==c);Q.total=Math.max(0,Q.total-1);Q.undo=null;toast('Moved to Not relevant cards. You can restore it from Flashcards.');next()}else if(f.dataset.f==='map')openZoom(f.dataset.m);return}
  const im=e.target.closest('img');if(im&&Q&&Q.shown){openZoom(im.getAttribute('src'));return}
  if(Q&&Q.cur&&!Q.shown){Q.shown=true;renderCard()}};
 let sx=null,sy=null;

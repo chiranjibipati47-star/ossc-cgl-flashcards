@@ -89,3 +89,14 @@ What vegetation grows in the Sub-montane Tract? || From thorns and stunted shrub
 Which problem is common in the Sub-montane Tract? || Soil erosion
 Which natural lake of Odisha does the book list besides Chilika, Ansupa, Sar and Tampara? || Udyankhanda (the book also lists "Samagarh")
 In the book's matching question, what are the "Zone of Transition", "Little Sundarbans" and "Rice Bowl"? || Zone of Transition = Sub-montane tract\nLittle Sundarbans = Salt tract along the coast\nRice Bowl = Coastal plains
+True or false: Odisha is the 9th largest state by area. || False. It is the 8th largest by area (11th by population).
+True or false: Chhattisgarh borders Odisha to the west. || True
+True or false: The coastal plains are called the "Gift of Six Rivers". || True
+True or false: The Middle Mountainous region covers about three-fourths of Odisha and the coastline is about 230 km. || First part true; second false (the coastline is about 480 km)
+True or false: The rivers of Odisha have deep valleys, and the Bay of Bengal bounds Odisha on the south-east. || Both true
+True or false: Simlipal and Meghasani are said to be of volcanic origin. || True (as per the book)
+Odd one out: Rivers of the Hexadeltaic region: Subarnarekha, Baitarani, Mahanadi, Vamsadhara. || Vamsadhara (the six are Subarnarekha, Budhabalanga, Baitarani, Brahmani, Mahanadi, Rushikulya)
+Odd one out: Neighbours of Odisha: Jharkhand, West Bengal, Chhattisgarh, Madhya Pradesh. || Madhya Pradesh
+Odd one out: Peaks above 1,600 m: Deomali, Sinkaram, Golikonda, Mahendragiri. || Mahendragiri (about 1,501 m)
+Odd one out: Artificial lakes: Hirakud, Rengali, Balimela, Ansupa. || Ansupa (natural)
+Odd one out: Units of the Western Rolling Uplands: Jharsuguda, Bargarh, Bhawanipatna, Panposh–Keonjhar–Pallahara. || Panposh–Keonjhar–Pallahara (a central plateau)

@@ -102,3 +102,18 @@ Who was the last Somavamsi ruler? || Karnadeva
 What was the later capital of the Somavamsis? || Yayatinagara (Jajpur)
 Into which units was the Somavamsi kingdom divided? || Mandalas, then Bhuktis, then Bhoga, Khanda and Grama
 Which ruler conquered Kalinga in about 350 BCE (timeline)? || Mahapadmananda
+True or false: The Kalinga War was fought in 261 BC and is described in Ashoka's Rock Edict XIII. || True
+True or false: Kharavela was a Buddhist king. || False. He followed Jainism.
+True or false: The Hathigumpha inscription is at Dhauli. || False. It is at Udayagiri (near Bhubaneswar). Dhauli has Ashoka's Kalinga Edicts.
+True or false: Ashoka's separate Kalinga Edicts are at Dhauli and Jaugada. || True
+True or false: The Bhauma-Kara dynasty is known for its women rulers. || True
+True or false: The Sailodbhavas built the Parashurameswara temple. || True (about 650 AD)
+True or false: The Somavamsis first united Kalinga, Utkala, Kongoda and Kosala. || True
+True or false: Hiuen Tsang visited Odisha in 638–639 AD and called Odra "Wu-cha". || True
+Assertion: Kharavela invaded the Satavahana kingdom. Reason: Chandravarman declared himself Lord of Kalinga. || The assertion is true, but the reason is false (it was the Mathara king Umavarman who called himself Lord of Kalinga)
+Odd one out: Principalities of Kalinga in Samudragupta's time: Kottura, Erandapalla, Devarashtra, Kongoda. || Kongoda (the four were Kottura, Erandapalla, Devarashtra and Pishtapura)
+Odd one out: Regional kingdoms of 6th–9th century Odisha: Vigrahas, Mudgalas, Mandala states, Nagas. || Nagas (the Vindhyatavi Nagas ruled in the 4th century)
+Odd one out: Diamond Triangle sites: Ratnagiri, Udayagiri, Lalitgiri, Dhauli. || Dhauli
+Odd one out: Ancient names of Odisha: Kalinga, Utkala, Tosali, Magadha. || Magadha (a separate kingdom in Bihar)
+Match the dynasties with their regions: Parvatadvarakas, Sarabhapuriyas, Sailodbhavas, Bhauma-Karas. || Parvatadvarakas: Kalahandi\nSarabhapuriyas: South Kosala\nSailodbhavas: Ganjam (Kongoda)\nBhauma-Karas: Jajpur
+Match the Mathara kings: founder, "Lord of Kalinga", shifted capital to Pishtapura. || Founder: Visakhavarman\nLord of Kalinga: Umavarman\nShifted capital: Shaktivarman

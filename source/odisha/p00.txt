@@ -85,3 +85,16 @@ What is the IUCN status of the Sambar (state animal)? || Vulnerable (since 2008)
 [img/odisha/roller.jpg] This bird is a state symbol of Odisha. Name it. || Indian Roller (Bhadrapakshi), the state bird
 [img/odisha/ashoka.jpg] This flower is a state symbol of Odisha. Name it. || Ashoka, the state flower
 [img/odisha/peepal.jpg] These leaves belong to Odisha's state tree. Name it. || Ashvattha (Peepal / Sacred fig)
+True or false: Odisha's legislature has two houses. || False. It is unicameral (only the Vidhan Sabha, 147 seats).
+True or false: Odisha has 21 Lok Sabha and 10 Rajya Sabha seats. || True
+True or false: The Orissa High Court is at Bhubaneswar. || False. It is at Cuttack.
+True or false: Krushna Chandra Gajapati was the first Chief Minister of Odisha after Independence. || False. He was the first Premier (1937). The first CM after Independence was Harekrushna Mahtab.
+True or false: Nandini Satpathy was the first woman Chief Minister of Odisha. || True
+True or false: Mayurbhanj is the largest district by area and Ganjam the largest by population. || True
+True or false: Odisha's state animal is the spotted deer. || False. It is the Sambar deer.
+True or false: "Bande Utkala Janani" was written by Kantakabi Laxmikanta Mohapatra. || True (made the state song in 2020)
+Odd one out: Institutions in Cuttack: Ravenshaw University, Orissa High Court, SCB Medical College, Utkal University. || Utkal University (it is in Bhubaneswar)
+Odd one out: State symbols of Odisha: Sambar, Indian Roller, Ashoka, Lotus. || Lotus (Odisha's state flower is the Ashoka)
+Odd one out: Revenue division headquarters of Odisha: Cuttack, Sambalpur, Berhampur, Rourkela. || Rourkela
+Odd one out: Institutions in Rourkela: NIT, BPUT, Utkal University. || Utkal University (Bhubaneswar)
+Match the firsts: first college, first medical college, first engineering college of Odisha. || First college: Ravenshaw, Cuttack (1868)\nFirst medical college: SCB, Cuttack (1944)\nFirst engineering college: UCE Burla (1956)

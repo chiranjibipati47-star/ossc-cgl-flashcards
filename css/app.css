@@ -242,3 +242,4 @@ table.qr td:first-child{font-weight:600;width:45%}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .rb.sm{width:34px;height:34px}.rb.sm svg.i{width:16px;height:16px}
 .mini small.note{font-size:12px;margin-top:-4px}
+.unh{min-height:34px;padding:0 14px;border-radius:99px;background:var(--lime);color:var(--limeink);font-size:13px;font-weight:600}

@@ -308,6 +308,66 @@
 "q": "This carved stone wheel is from which temple, and who built it?",
 "a": "Konark Sun Temple, built by Ganga king Narasimhadeva I (13th century)",
 "img": "img/odisha/konark-wheel.jpg"
+},
+{
+"id": "odisha-02-062",
+"q": "True or false: Narasimhadeva I built the Konark Sun Temple.",
+"a": "True (about 1250 AD)"
+},
+{
+"id": "odisha-02-063",
+"q": "True or false: Kapilendra Deva founded the Bhoi dynasty.",
+"a": "False. He founded the Gajapati (Suryavamsi) dynasty. Govinda Vidyadhara founded the Bhoi dynasty."
+},
+{
+"id": "odisha-02-064",
+"q": "True or false: Sri Chaitanya came to Odisha during Prataparudra Deva's reign.",
+"a": "True"
+},
+{
+"id": "odisha-02-065",
+"q": "True or false: Mukunda Deva was the last independent Hindu king of Odisha.",
+"a": "True (killed in 1568)"
+},
+{
+"id": "odisha-02-066",
+"q": "True or false: Sulaiman Karrani established the first Muslim rule in Odisha in 1568.",
+"a": "True"
+},
+{
+"id": "odisha-02-067",
+"q": "True or false: Odisha became a separate Mughal Subah under Akbar.",
+"a": "False. It became a separate Subah under Jahangir."
+},
+{
+"id": "odisha-02-068",
+"q": "True or false: The Marathas divided Odisha into Mughalbandi and Garhjat.",
+"a": "True"
+},
+{
+"id": "odisha-02-069",
+"q": "Odd one out: Ganga kings: Chodagangadeva, Narasimhadeva I, Bhanudeva IV, Kapilendra Deva.",
+"a": "Kapilendra Deva (Gajapati)"
+},
+{
+"id": "odisha-02-070",
+"q": "Odd one out: Nagara (Kalinga) style temples of Bhubaneswar: Lingaraj, Mukteswara, Parasurameswara, Konark.",
+"a": "Konark (it is at Konark, not Bhubaneswar)"
+},
+{
+"id": "odisha-02-071",
+"q": "Odd one out: Mughal sarkars of Odisha under Akbar: Jaleswar, Bhadrak, Katak, Sambalpur.",
+"a": "Sambalpur (the five were Jaleswar, Bhadrak, Katak, Kalinga Dandapat and Rajmahendri)"
+},
+{
+"id": "odisha-02-072",
+"q": "Odd one out: Events of Daud Khan Karrani: Battle of Tukaroi, Treaty of Katak, Battle of Rajmahal, Battle of Giria.",
+"a": "Battle of Giria (1740, Alivardi Khan vs Sarfaraz Khan)"
+},
+{
+"id": "odisha-02-073",
+"q": "Match the dynasties with their periods: Ganga, Gajapati, Bhoi, Maratha rule began.",
+"a": "Ganga: 1038–1435\nGajapati: 1434–1541\nBhoi: from 1541\nMaratha rule: from 1751"
 }
 ]
 }

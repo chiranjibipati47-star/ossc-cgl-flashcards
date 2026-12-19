@@ -1,0 +1,973 @@
+{
+"id": "odisha-07",
+"name": "Drainage System of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-07-001",
+"q": "Name the important rivers of Odisha.",
+"a": "Mahanadi, Brahmani, Baitarani, Subarnarekha, Budhabalanga, Rushikulya, Vamsadhara, Nagavali, Indravati and others"
+},
+{
+"id": "odisha-07-002",
+"q": "What kind of rivers are Odisha's rivers?",
+"a": "Peninsular, rain-fed and non-perennial"
+},
+{
+"id": "odisha-07-003",
+"q": "Into which sea do most rivers of Odisha flow?",
+"a": "The Bay of Bengal"
+},
+{
+"id": "odisha-07-004",
+"q": "Into how many groups are Odisha's rivers divided by their source?",
+"a": "Six"
+},
+{
+"id": "odisha-07-005",
+"q": "Name the six source groups of Odisha's rivers.",
+"a": "1. Chota Nagpur Plateau\n2. Amarkantak (Chhattisgarh) plateau\n3. Mahanadi Delta\n4. Keonjhar Plateau\n5. Eastern slopes of the Eastern Ghats\n6. Other rivers of the Eastern Ghats"
+},
+{
+"id": "odisha-07-006",
+"q": "Which rivers of Odisha rise on the Chota Nagpur Plateau?",
+"a": "Subarnarekha and Brahmani"
+},
+{
+"id": "odisha-07-007",
+"q": "Which river of Odisha rises on the Amarkantak / Chhattisgarh plateau group?",
+"a": "The Mahanadi"
+},
+{
+"id": "odisha-07-008",
+"q": "Which rivers rise in the Mahanadi delta?",
+"a": "Soamoli, Gobari, Prachi, Kadua, Dhanua, Ratnachira and Nuna (distributaries of the Mahanadi)"
+},
+{
+"id": "odisha-07-009",
+"q": "Which river rises on the Keonjhar Plateau?",
+"a": "The Baitarani"
+},
+{
+"id": "odisha-07-010",
+"q": "Which rivers rise on the eastern slopes of the Eastern Ghats?",
+"a": "Budhabalanga, Rushikulya and Salandi"
+},
+{
+"id": "odisha-07-011",
+"q": "Which rivers form the \"other rivers of the Eastern Ghats\" group?",
+"a": "Bahuda, Nagavali, Vamsadhara and the Godavari system (Indravati, Kolab, Machkund–Sileru)"
+},
+{
+"id": "odisha-07-012",
+"q": "Where does the Subarnarekha rise?",
+"a": "Southern slopes of the Chota Nagpur plateau, near Ranchi, Jharkhand\n(The book says Bihar. It is now in Jharkhand.)"
+},
+{
+"id": "odisha-07-013",
+"q": "What is the total length of the Subarnarekha, and how much is in Odisha?",
+"a": "About 433 km in all (book figure); about 70 km in Odisha"
+},
+{
+"id": "odisha-07-014",
+"q": "What is the catchment area of the Subarnarekha?",
+"a": "19,500 sq km in all; 3,200 sq km in Odisha"
+},
+{
+"id": "odisha-07-015",
+"q": "Through which states does the Subarnarekha flow?",
+"a": "Jharkhand, Odisha and West Bengal"
+},
+{
+"id": "odisha-07-016",
+"q": "Which river forms part of the Odisha–West Bengal boundary?",
+"a": "The Subarnarekha"
+},
+{
+"id": "odisha-07-017",
+"q": "Where does the Subarnarekha enter Odisha?",
+"a": "At Lakshmannath, north-east of Jaleswar"
+},
+{
+"id": "odisha-07-018",
+"q": "Through which districts of Odisha does the Subarnarekha flow?",
+"a": "Mayurbhanj and Balasore"
+},
+{
+"id": "odisha-07-019",
+"q": "Which is the longest tributary of the Subarnarekha?",
+"a": "Kharkai"
+},
+{
+"id": "odisha-07-020",
+"q": "Name the tributaries of the Subarnarekha.",
+"a": "Right bank: Kanchi, Karkari, Kharkai, Raru, Garru\nLeft bank: Dulang"
+},
+{
+"id": "odisha-07-021",
+"q": "Where does the Brahmani rise?",
+"a": "Southern slope of the Chota Nagpur plateau (Jharkhand)\n(The book says Bihar. It is now in Jharkhand.)"
+},
+{
+"id": "odisha-07-022",
+"q": "Which two rivers join to form the Brahmani, and where?",
+"a": "Sankh and South Koel, at Vedvyas near Rourkela (Sundargarh)"
+},
+{
+"id": "odisha-07-023",
+"q": "Through which district does the Brahmani enter Odisha?",
+"a": "Sundargarh"
+},
+{
+"id": "odisha-07-024",
+"q": "What is the length of the Brahmani, and how much is in Odisha?",
+"a": "799 km in all; about 480 km in Odisha"
+},
+{
+"id": "odisha-07-025",
+"q": "What is the catchment area of the Brahmani in Odisha?",
+"a": "39,055 sq km"
+},
+{
+"id": "odisha-07-026",
+"q": "Which is the second largest river of Odisha?",
+"a": "The Brahmani"
+},
+{
+"id": "odisha-07-027",
+"q": "Where does the Brahmani form a minor gorge used for irrigation and hydel power?",
+"a": "At Rengali, south of Barkot"
+},
+{
+"id": "odisha-07-028",
+"q": "Between which towns does the Brahmani run north to south?",
+"a": "Rourkela to Talcher"
+},
+{
+"id": "odisha-07-029",
+"q": "Through which districts does the Brahmani flow?",
+"a": "Sundargarh, Deogarh, Angul, Dhenkanal, Jajpur, Cuttack and Kendrapara"
+},
+{
+"id": "odisha-07-030",
+"q": "Through which outlet do the Brahmani and Mahanadi share flood water?",
+"a": "Maipura"
+},
+{
+"id": "odisha-07-031",
+"q": "Which islands did the Brahmani and Mahanadi form at their mouth?",
+"a": "Wheeler Island (now Dr Abdul Kalam Island)"
+},
+{
+"id": "odisha-07-032",
+"q": "Where does the Brahmani enter the Bay of Bengal?",
+"a": "Near Dhamra, after receiving spill water from the Baitarani"
+},
+{
+"id": "odisha-07-033",
+"q": "Name the tributaries of the Brahmani.",
+"a": "Left bank: Ramial, Samakoi, Mankada, Kurali\nRight bank: Gohira, Lingarajara, Tikra, Singda, Nandia"
+},
+{
+"id": "odisha-07-034",
+"q": "Which branch of the Mahanadi links it with the Brahmani?",
+"a": "Birupa"
+},
+{
+"id": "odisha-07-035",
+"q": "Where does the Mahanadi rise?",
+"a": "Near Sihawa in Dhamtari district, Chhattisgarh\n(The book says the Amarkantak hills of the Bastar plateau in Raipur district. Its answer key also wrongly accepts \"Madhya Pradesh\".)"
+},
+{
+"id": "odisha-07-036",
+"q": "What is the length of the Mahanadi, and how much is in Odisha?",
+"a": "About 851–858 km in all (the book says 858 km); about 494 km in Odisha"
+},
+{
+"id": "odisha-07-037",
+"q": "What is the catchment area of the Mahanadi in Odisha?",
+"a": "65,580 sq km"
+},
+{
+"id": "odisha-07-038",
+"q": "Which is the largest river of Odisha?",
+"a": "The Mahanadi (the book calls it the sixth largest river of India)"
+},
+{
+"id": "odisha-07-039",
+"q": "Which river is called the \"Sorrow of Odisha\"?",
+"a": "The Mahanadi, because of its frequent floods"
+},
+{
+"id": "odisha-07-040",
+"q": "Where does the Mahanadi enter Odisha?",
+"a": "Near Padigan, from Chhattisgarh"
+},
+{
+"id": "odisha-07-041",
+"q": "Which dam on the Mahanadi is among the longest dams in the world?",
+"a": "Hirakud Dam, the longest earthen dam (the book says \"longest dam in the world\")"
+},
+{
+"id": "odisha-07-042",
+"q": "Which tributaries join the Mahanadi between Sambalpur and Sonepur and drain the Bargarh plain?",
+"a": "Jira and Jhaun (right bank)"
+},
+{
+"id": "odisha-07-043",
+"q": "Which is the largest tributary of the Mahanadi in Odisha, and where does it join?",
+"a": "The Tel, at Sonepur (right bank)"
+},
+{
+"id": "odisha-07-044",
+"q": "Which distributary does the Mahanadi form before Cuttack?",
+"a": "Kathajodi"
+},
+{
+"id": "odisha-07-045",
+"q": "Where does the Mahanadi cut through the Eastern Ghats to form a gorge?",
+"a": "Satkosia gorge, between Boudh and Banki"
+},
+{
+"id": "odisha-07-046",
+"q": "Where does the Mahanadi enter the plains and begin its delta?",
+"a": "At Naraj, Cuttack district"
+},
+{
+"id": "odisha-07-047",
+"q": "In which district does the Mahanadi enter the Bay of Bengal?",
+"a": "Jagatsinghpur (near Paradip)"
+},
+{
+"id": "odisha-07-048",
+"q": "Through which places does the Mahanadi flow in Odisha?",
+"a": "Sambalpur, Sonepur, Boudh, Subalaya, Kantilo, Banki, Cuttack"
+},
+{
+"id": "odisha-07-049",
+"q": "Name the tributaries of the Mahanadi.",
+"a": "Right bank: Silari, Sondur, Jonk, Sukha, Kharkhara, Brutanga (and Tel)\nLeft bank: Chhinar, Seonath, Hasdeo, Son, Mand, Kelo, Surli, Bhidan (and Ib)"
+},
+{
+"id": "odisha-07-050",
+"q": "Which two rivers of the Mahanadi system fall into Chilika Lake instead of the sea?",
+"a": "Daya and Bhargavi"
+},
+{
+"id": "odisha-07-051",
+"q": "Where does the Soamoli river start?",
+"a": "Hirapur village (it flows into the Bay of Bengal)"
+},
+{
+"id": "odisha-07-052",
+"q": "What is the other name of the Gobari river, and where does it start?",
+"a": "Gobardhana; it starts from Devidola"
+},
+{
+"id": "odisha-07-053",
+"q": "Where does the Prachi river start?",
+"a": "From the Kuakhai (now from Phulnakhara), draining between Kandal and Kushabhadra"
+},
+{
+"id": "odisha-07-054",
+"q": "Which area does the Kadua river drain?",
+"a": "The land between the Prachi and the Kushabhadra"
+},
+{
+"id": "odisha-07-055",
+"q": "Where does the Dhanua river start?",
+"a": "Balipatna"
+},
+{
+"id": "odisha-07-056",
+"q": "Where does the Ratnachira river start and end?",
+"a": "Near Mukundapur village; it drains into the Bhargavi"
+},
+{
+"id": "odisha-07-057",
+"q": "Where does the Nuna river start and end?",
+"a": "Near Ghoradia hills; it drains into the Daya near Sahupara"
+},
+{
+"id": "odisha-07-058",
+"q": "Where does the Baitarani rise?",
+"a": "Gonasika (Guptaganga) hills in Keonjhar district\n(The book's text says Mayurbhanj; its own MCQ says Keonjhar, which is correct.)"
+},
+{
+"id": "odisha-07-059",
+"q": "What is the length and catchment area of the Baitarani?",
+"a": "365 km; 12,190 sq km"
+},
+{
+"id": "odisha-07-060",
+"q": "Which state boundary does the Baitarani form at first?",
+"a": "Odisha–Jharkhand"
+},
+{
+"id": "odisha-07-061",
+"q": "What unusual turn does the Baitarani make?",
+"a": "It flows north, then turns suddenly by 90° and flows east"
+},
+{
+"id": "odisha-07-062",
+"q": "Through which districts does the Baitarani flow?",
+"a": "Keonjhar, Mayurbhanj, Sundargarh, Bhadrak, Jajpur and Kendrapara"
+},
+{
+"id": "odisha-07-063",
+"q": "Name the main tributaries of the Baitarani.",
+"a": "Salandi and Matai (others: Kangira, Ardei, Khairi Bhandan, Deo, Kanjhari, Sita, Musal, Kusei)"
+},
+{
+"id": "odisha-07-064",
+"q": "Where does the Baitarani meet the sea?",
+"a": "At Dhamra (Bhadrak), after joining the Brahmani"
+},
+{
+"id": "odisha-07-065",
+"q": "Where does the Budhabalanga rise?",
+"a": "The Simlipal massif, south of Simlipal Garh, Mayurbhanj"
+},
+{
+"id": "odisha-07-066",
+"q": "What is the length and catchment area of the Budhabalanga?",
+"a": "175 km; 4,840 sq km"
+},
+{
+"id": "odisha-07-067",
+"q": "Which old sites lie in the Budhabalanga valley?",
+"a": "Palaeolithic and Neolithic sites"
+},
+{
+"id": "odisha-07-068",
+"q": "Through which districts does the Budhabalanga flow?",
+"a": "Mayurbhanj and Balasore"
+},
+{
+"id": "odisha-07-069",
+"q": "Name the tributaries of the Budhabalanga.",
+"a": "Sanjo, Deo, Kalo, Sone, Palpala, Katra, Gangadhar"
+},
+{
+"id": "odisha-07-070",
+"q": "Where does the Budhabalanga meet the sea?",
+"a": "Off the Balasore coast, a little north of Chandipur"
+},
+{
+"id": "odisha-07-071",
+"q": "Where does the Rushikulya rise?",
+"a": "Rushimala hills (Rushimal mountain), Kandhamal district"
+},
+{
+"id": "odisha-07-072",
+"q": "What is the length and catchment area of the Rushikulya?",
+"a": "165 km; about 8,963 sq km"
+},
+{
+"id": "odisha-07-073",
+"q": "Which river is called the \"lifeline of Ganjam district\"?",
+"a": "The Rushikulya"
+},
+{
+"id": "odisha-07-074",
+"q": "Which river of Odisha has no delta at its mouth?",
+"a": "The Rushikulya"
+},
+{
+"id": "odisha-07-075",
+"q": "What shape is the Rushikulya basin, and what is its drainage pattern?",
+"a": "Pear-shaped, with a dendritic (branching) pattern"
+},
+{
+"id": "odisha-07-076",
+"q": "Through which towns does the Rushikulya flow?",
+"a": "Bhanjanagar, Asika, Sorada, Berhampur, Chhatrapur"
+},
+{
+"id": "odisha-07-077",
+"q": "Name the tributaries of the Rushikulya.",
+"a": "Right bank: Padma, Ghodahada\nLeft bank: Baghua, Dhanei"
+},
+{
+"id": "odisha-07-078",
+"q": "Odd one out: Tributaries of the Rushikulya: Baghua, Dhanei, Padma, Karandi Nalla.",
+"a": "Karandi Nalla (a tributary of the Kolab)"
+},
+{
+"id": "odisha-07-079",
+"q": "Where does the Salandi rise?",
+"a": "Meghasani mountain, southern Simlipal massif, Mayurbhanj\n(The book says Keonjhar district. Meghasani is in Mayurbhanj.)"
+},
+{
+"id": "odisha-07-080",
+"q": "What is the length and catchment area of the Salandi?",
+"a": "About 144 km; about 1,790 sq km"
+},
+{
+"id": "odisha-07-081",
+"q": "The Salandi is a tributary of which river, and where does it join?",
+"a": "The Baitarani, a few km upstream of Chandbali"
+},
+{
+"id": "odisha-07-082",
+"q": "Which project is built on the Salandi?",
+"a": "Salandi Project (Salandi Dam at Hadagarh), for irrigation"
+},
+{
+"id": "odisha-07-083",
+"q": "Where does the Bahuda rise?",
+"a": "Singharaj hills of the Eastern Ghats, Gajapati district"
+},
+{
+"id": "odisha-07-084",
+"q": "What is the length of the Bahuda?",
+"a": "96 km"
+},
+{
+"id": "odisha-07-085",
+"q": "Describe the course of the Bahuda.",
+"a": "NE for 55 km and SE for 17 km in Odisha, 18 km in Andhra Pradesh, then NE 6 km in Odisha to the sea near Sunapurapeta"
+},
+{
+"id": "odisha-07-086",
+"q": "Name the tributaries of the Bahuda.",
+"a": "Poichandia, Bogiriadi, Batrada Nalla, Kantajura Nalla"
+},
+{
+"id": "odisha-07-087",
+"q": "Odd one out: Tributaries of the Bahuda: Bogiriadi, Batrada Nalla, Kantajura Nalla, Baghua.",
+"a": "Baghua (a tributary of the Rushikulya)"
+},
+{
+"id": "odisha-07-088",
+"q": "Which river is also called the Langulya?",
+"a": "The Nagavali"
+},
+{
+"id": "odisha-07-089",
+"q": "Where does the Nagavali rise?",
+"a": "Eastern slopes of the Eastern Ghats near Lakhbahal, Kalahandi"
+},
+{
+"id": "odisha-07-090",
+"q": "What is the length of the Nagavali, and how much is in Odisha?",
+"a": "256 km; 161 km in Odisha (the rest in Andhra Pradesh)"
+},
+{
+"id": "odisha-07-091",
+"q": "What is the catchment area of the Nagavali in Odisha?",
+"a": "About 4,500 sq km"
+},
+{
+"id": "odisha-07-092",
+"q": "Where does the Nagavali meet the sea?",
+"a": "Near Mofaz Bandar, after passing Vizianagaram and Srikakulam (Andhra Pradesh)"
+},
+{
+"id": "odisha-07-093",
+"q": "Name the tributaries of the Nagavali.",
+"a": "Pitadar, Satnala, Barha, Srikona, Vegavati, Baldiya, Jhanjavathi, Sitagurha, Gumudugedda, Vonigedda"
+},
+{
+"id": "odisha-07-094",
+"q": "Which waterfall is formed by the Nagavali?",
+"a": "Hatipathar (Rayagada)"
+},
+{
+"id": "odisha-07-095",
+"q": "Where does the Vamsadhara rise?",
+"a": "Kalahandi district (the book says the Niyamgiri hill)"
+},
+{
+"id": "odisha-07-096",
+"q": "What is the length of the Vamsadhara, and how much is in Odisha?",
+"a": "About 230 km (book figure); 150 km in Odisha"
+},
+{
+"id": "odisha-07-097",
+"q": "What is the catchment area of the Vamsadhara in Odisha?",
+"a": "About 8,960 sq km"
+},
+{
+"id": "odisha-07-098",
+"q": "Which is the major east-flowing river between the Mahanadi and the Godavari?",
+"a": "The Vamsadhara"
+},
+{
+"id": "odisha-07-099",
+"q": "Through which towns of Odisha does the Vamsadhara flow?",
+"a": "Bissam Cuttack, Gunupur, Kashinagar, Paralakhemundi"
+},
+{
+"id": "odisha-07-100",
+"q": "Where does the Vamsadhara meet the sea?",
+"a": "At Kalingapatnam, Andhra Pradesh"
+},
+{
+"id": "odisha-07-101",
+"q": "Name the tributaries of the Vamsadhara.",
+"a": "Right bank: Poladi, Bhangi, Pedagoda\nLeft bank: Badanalla, Chauladhua, Pandaka Nalla, Badajhar, Harbhangi, Sananadi, Mahendratanaya"
+},
+{
+"id": "odisha-07-102",
+"q": "Which rivers of Odisha form the Godavari system?",
+"a": "Indravati, Kolab (Sabari), Machkund and Sileru"
+},
+{
+"id": "odisha-07-103",
+"q": "Where does the Indravati rise?",
+"a": "Dandakaranya range of the Eastern Ghats, Kalahandi district (near Thuamul Rampur)"
+},
+{
+"id": "odisha-07-104",
+"q": "What is the length of the Indravati, and how much is in Odisha?",
+"a": "About 530 km; 167 km in Odisha"
+},
+{
+"id": "odisha-07-105",
+"q": "What is the catchment area of the Indravati in Odisha?",
+"a": "7,400 sq km"
+},
+{
+"id": "odisha-07-106",
+"q": "Through which districts does the Indravati flow?",
+"a": "Kalahandi, Nabarangpur and Koraput, then into Bastar (Chhattisgarh)"
+},
+{
+"id": "odisha-07-107",
+"q": "Which river forms part of the Odisha–Chhattisgarh boundary in the south-west?",
+"a": "The Indravati"
+},
+{
+"id": "odisha-07-108",
+"q": "Name the tributaries of the Indravati.",
+"a": "Left bank: Keshadhara, Kandabindha, Chandragiri, Golagar, Poragarh, Kapur Nallas, Muran, Bangiri, Telengi\nRight bank: Narangi Gudar, Nimbra, Kotri, Bhaskel, Bandia"
+},
+{
+"id": "odisha-07-109",
+"q": "Where does the Kolab rise?",
+"a": "Sinkaram hills of the Eastern Ghats, Koraput"
+},
+{
+"id": "odisha-07-110",
+"q": "How long is the Kolab in Odisha, and what is its catchment there?",
+"a": "About 270 km; about 10,300 sq km"
+},
+{
+"id": "odisha-07-111",
+"q": "Which hydro project is on the Kolab?",
+"a": "Upper Kolab Hydro Electric Project (Kolab Dam)"
+},
+{
+"id": "odisha-07-112",
+"q": "Where does the Kolab finally end?",
+"a": "It joins the Godavari in Andhra Pradesh (it is called the Sabari lower down)"
+},
+{
+"id": "odisha-07-113",
+"q": "Name the tributaries of the Kolab.",
+"a": "Karandi, Guradi, Kangar Nallas, Garia, Dharmageda, Jamnadi, Jalengar, Mulervagu, Potteru Vagu"
+},
+{
+"id": "odisha-07-114",
+"q": "What is the other name of the Sileru river?",
+"a": "Machkund (it is called Machkund above the Jalaput reservoir)"
+},
+{
+"id": "odisha-07-115",
+"q": "Where does the Machkund rise?",
+"a": "Eastern Ghats in north-east Andhra Pradesh"
+},
+{
+"id": "odisha-07-116",
+"q": "Which reservoir lies on the Machkund at the Odisha border?",
+"a": "Jalaput reservoir"
+},
+{
+"id": "odisha-07-117",
+"q": "Where does the Sileru meet the Sabari?",
+"a": "At Motu, the extreme south-west point of Odisha"
+},
+{
+"id": "odisha-07-118",
+"q": "Which reservoir was built on the Sileru for hydel power?",
+"a": "Balimela"
+},
+{
+"id": "odisha-07-119",
+"q": "What are tidal rivers?",
+"a": "The lower stretches of coastal rivers where sea tides reach, 5 to 90 km long in Odisha"
+},
+{
+"id": "odisha-07-120",
+"q": "How far upstream are the Mahanadi and the Devi tidal?",
+"a": "Mahanadi about 35 km; Devi (its branch) about 45 km"
+},
+{
+"id": "odisha-07-121",
+"q": "Look at the river map. Which river flows past Sambalpur, Sonepur, Boudh and Cuttack to the sea?",
+"a": "The Mahanadi",
+"img": "img/odisha/river-map.jpg"
+},
+{
+"id": "odisha-07-122",
+"q": "What shape is Ansupa Lake?",
+"a": "Horse-shoe shaped (oxbow), freshwater"
+},
+{
+"id": "odisha-07-123",
+"q": "Where is Ansupa Lake?",
+"a": "At the foot of the Saranda hills, on the left bank of the Mahanadi, opposite Banki, Cuttack district"
+},
+{
+"id": "odisha-07-124",
+"q": "How was Ansupa Lake formed?",
+"a": "By the shifting meander of the Mahanadi"
+},
+{
+"id": "odisha-07-125",
+"q": "What are the size of Ansupa Lake and its link to the Mahanadi?",
+"a": "5 km long, 1.6 km wide; linked by the Kabula Nalla, which works as inlet and outlet"
+},
+{
+"id": "odisha-07-126",
+"q": "Where is Chilika Lake?",
+"a": "On the east coast at the mouth of the Daya river"
+},
+{
+"id": "odisha-07-127",
+"q": "How was Chilika Lake formed?",
+"a": "By the silting action of the Mahanadi (a sand bar closed off a bay)"
+},
+{
+"id": "odisha-07-128",
+"q": "Which districts does Chilika spread over?",
+"a": "Puri, Khurda and Ganjam"
+},
+{
+"id": "odisha-07-129",
+"q": "What is the area of Chilika in monsoon and summer?",
+"a": "About 1,165 sq km in monsoon; about 900 sq km in summer"
+},
+{
+"id": "odisha-07-130",
+"q": "What are the length and breadth of Chilika?",
+"a": "About 64.5 km long and 18 km wide"
+},
+{
+"id": "odisha-07-131",
+"q": "When did Chilika become India's first Ramsar site?",
+"a": "1981"
+},
+{
+"id": "odisha-07-132",
+"q": "When was Chilika declared a bird sanctuary by Odisha?",
+"a": "1987 (Nalaban)"
+},
+{
+"id": "odisha-07-133",
+"q": "What is Chilika's claim as a lagoon?",
+"a": "The largest brackish water lagoon in Asia"
+},
+{
+"id": "odisha-07-134",
+"q": "Which channel joins Chilika to the Bay of Bengal?",
+"a": "Muggermukh (Magarmukh), a 32 km narrow channel near the village Motto"
+},
+{
+"id": "odisha-07-135",
+"q": "Name the islands of Chilika.",
+"a": "Krushnaprasad, Nalaban, Kalijai, Somolo, Honeymoon, Breakfast, Barakuda and Birds islands"
+},
+{
+"id": "odisha-07-136",
+"q": "Where is the deepest part of Chilika?",
+"a": "Near Kalijai"
+},
+{
+"id": "odisha-07-137",
+"q": "From where do migratory birds come to Chilika?",
+"a": "Caspian Sea, Lake Baikal, Aral Sea, Kirghiz steppes of Mongolia, Russia, Central and South-East Asia, Ladakh and the Himalayas"
+},
+{
+"id": "odisha-07-138",
+"q": "Which is one of India's largest wintering grounds for migratory waterfowl (OPSC 2018)?",
+"a": "Chilika Lake"
+},
+{
+"id": "odisha-07-139",
+"q": "True or false: Chilika is the largest inland lake in India.",
+"a": "False. It is a coastal brackish lagoon. (It is an ecosystem with large fishery resources: true.)\n(The book's answer key says neither statement is correct, which is wrong.)"
+},
+{
+"id": "odisha-07-140",
+"q": "Where is Kanjia Lake?",
+"a": "South of Barang, Chandaka area, Khurda district"
+},
+{
+"id": "odisha-07-141",
+"q": "What is the size of Kanjia Lake?",
+"a": "A tiny freshwater lake of about 0.75 sq km, with hillocks on three sides"
+},
+{
+"id": "odisha-07-142",
+"q": "What lies on the hillocks around Kanjia Lake?",
+"a": "Botanical Garden to the north; Nandankanan Zoological Park to the south"
+},
+{
+"id": "odisha-07-143",
+"q": "Where is Pata Lake, according to the book?",
+"a": "Chhatrapur town, Ganjam: a freshwater lake about 4 km long and 500 m wide"
+},
+{
+"id": "odisha-07-144",
+"q": "Where is Sara Lake, and what is its size?",
+"a": "Near Puri: freshwater, 5 km long and 3 km wide"
+},
+{
+"id": "odisha-07-145",
+"q": "Where is Tampara Lake, and what is its size?",
+"a": "Beside Chhatrapur town, Ganjam: freshwater, 4 km long and 0.5 km wide"
+},
+{
+"id": "odisha-07-146",
+"q": "Where is the Hirakud reservoir, and how big is it?",
+"a": "About 16 km north of Sambalpur; about 743 sq km"
+},
+{
+"id": "odisha-07-147",
+"q": "Which birds visit Hirakud reservoir in winter?",
+"a": "Migratory birds such as common pochard, red-crested pochard and great crested grebe"
+},
+{
+"id": "odisha-07-148",
+"q": "In which district is Kolab reservoir?",
+"a": "Koraput"
+},
+{
+"id": "odisha-07-149",
+"q": "Which reservoir near Berhampur is also called Sorada Ghai?",
+"a": "Sorada reservoir (Ganjam), used for irrigation"
+},
+{
+"id": "odisha-07-150",
+"q": "Why does Odisha have many waterfalls?",
+"a": "Its highlands, uplands and plateaus"
+},
+{
+"id": "odisha-07-151",
+"q": "Where is Badaghagara waterfall, and how high is it?",
+"a": "Keonjhar, about 3 km downstream of Sanaghagara; about 60 m, perennial; source of the Machha Kandana river"
+},
+{
+"id": "odisha-07-152",
+"q": "Which is the highest waterfall of Odisha?",
+"a": "Barehipani (about 400 m), Simlipal, Mayurbhanj; the book calls it India's second highest"
+},
+{
+"id": "odisha-07-153",
+"q": "Which river forms Barehipani waterfall?",
+"a": "The Budhabalanga"
+},
+{
+"id": "odisha-07-154",
+"q": "Which waterfall lies near Barehipani in Simlipal's core area?",
+"a": "Joranda (about 150 m)"
+},
+{
+"id": "odisha-07-155",
+"q": "Which waterfall is also called \"Matsya Tirtha\"?",
+"a": "Duduma (about 175 m), on the Machkund river, Odisha–Andhra border"
+},
+{
+"id": "odisha-07-156",
+"q": "Which hydro project does Duduma waterfall support?",
+"a": "Machkund Hydro Electric Project"
+},
+{
+"id": "odisha-07-157",
+"q": "How far is Duduma from Koraput and Visakhapatnam?",
+"a": "About 92 km from Koraput and 177 km from Visakhapatnam"
+},
+{
+"id": "odisha-07-158",
+"q": "Where is Gandahati waterfall?",
+"a": "Gajapati district (it flows all year)"
+},
+{
+"id": "odisha-07-159",
+"q": "Where is Harishankar waterfall?",
+"a": "Southern slope of Gandhamardan hills, Balangir; a pilgrimage place of Lord Hari and Shankar"
+},
+{
+"id": "odisha-07-160",
+"q": "Where is Hatipathar waterfall, and why is it called that?",
+"a": "Rayagada, on the Nagavali; named after its elephant-shaped boulders (Hati = elephant, Pathar = stone)"
+},
+{
+"id": "odisha-07-161",
+"q": "Where is Khandadhar waterfall, and how high is it?",
+"a": "Sundargarh, about 244 m (another Khandadhar in Keonjhar is about 152 m)\n(The book says \"12th largest waterfall in Odisha\". It is usually called India's 12th highest.)"
+},
+{
+"id": "odisha-07-162",
+"q": "Where is Khandula waterfall?",
+"a": "Karlapat Wildlife Sanctuary, Kalahandi; named after the shrine of Goddess Khandual on the hilltop"
+},
+{
+"id": "odisha-07-163",
+"q": "Where is Koilighugar waterfall, and what is inside it?",
+"a": "Jharsuguda, about 61 m high, on the Ahiraj rivulet from Chhuikhanch forest; the Maheswarnath Shivalinga is inside the fall"
+},
+{
+"id": "odisha-07-164",
+"q": "Which waterfall is near the Kalta iron mines?",
+"a": "Miriglotah, Sundargarh, about 111 km from Rourkela, 100 ft high"
+},
+{
+"id": "odisha-07-165",
+"q": "Which waterfalls are at Nrusinghanath (Bargarh)?",
+"a": "Gadadhar, Pitrudhar, Guptadhar, Bhimadhar, Kapiladhar and Chaladhar, at the foot of Gandhamardan hills"
+},
+{
+"id": "odisha-07-166",
+"q": "Which waterfall near Bhawanipatna is famous for its rainbow?",
+"a": "Phurli Jharan (about 16 m), Kalahandi"
+},
+{
+"id": "odisha-07-167",
+"q": "Which waterfall near Phulbani is formed by the Bada Saluki river?",
+"a": "Putudi, about 15 km from Phulbani, Kandhamal"
+},
+{
+"id": "odisha-07-168",
+"q": "Which waterfall in Deogarh is linked with Odisha's first hydroelectric power?",
+"a": "Pradhanpath, about 100 km from Sambalpur"
+},
+{
+"id": "odisha-07-169",
+"q": "Where is Sanghagra waterfall?",
+"a": "About 5 km from Keonjhar town; perennial, about 30 m"
+},
+{
+"id": "odisha-07-170",
+"q": "Match the waterfalls with districts: Hatipathar, Khandadhar, Khandula, Nrusinghanath.",
+"a": "Hatipathar: Rayagada\nKhandadhar: Keonjhar (also Sundargarh)\nKhandula: Kalahandi\nNrusinghanath: Bargarh"
+},
+{
+"id": "odisha-07-171",
+"q": "Why are springs found on the slopes of Odisha's Eastern Ghats?",
+"a": "Heavy rainfall and hard Gondwana gneiss rocks"
+},
+{
+"id": "odisha-07-172",
+"q": "Which hot spring is near the Hatakeswara Mahadev shrine?",
+"a": "Atri, Khurda district (sulphur spring, about 55°C)"
+},
+{
+"id": "odisha-07-173",
+"q": "Where is Deulajhari hot spring?",
+"a": "Angul district; water rises below a Shivalinga, 40–62°C, led into 36 ponds"
+},
+{
+"id": "odisha-07-174",
+"q": "Where is Taptapani hot spring?",
+"a": "Near Mohana, on the eastern slope of the Eastern Ghats, a sulphur spring\n(The book says Gajapati district. Taptapani is usually placed in Ganjam district.)"
+},
+{
+"id": "odisha-07-175",
+"q": "Which hot spring is the largest thermal field in Odisha?",
+"a": "Tarabalo, Nayagarh (about 8 acres; sulphur water used for skin diseases)"
+},
+{
+"id": "odisha-07-176",
+"q": "Which springs are in Dhenkanal district?",
+"a": "Kapilas and Jharbada (near Malayagiri)"
+},
+{
+"id": "odisha-07-177",
+"q": "Match these springs to districts: Chandikhol, Mahavinayak Barunei, Narayani, Nirmal Jhar, Gosing Jhar.",
+"a": "Chandikhol: Cuttack (Jajpur today)\nBarunei: Khurda\nNarayani: Puri\nNirmal Jhar: Ganjam (near Khallikot)\nGosing Jhar: Nayagarh (near Kantilo)"
+},
+{
+"id": "odisha-07-178",
+"q": "Which is the only bay of Odisha?",
+"a": "Hukitola Bay, on Jambu island, Kendrapara, north of the Mahanadi delta"
+},
+{
+"id": "odisha-07-179",
+"q": "Name the islands of Odisha in the book.",
+"a": "Dr Abdul Kalam Island, Subalaya Island and Shortt's Island"
+},
+{
+"id": "odisha-07-180",
+"q": "What was the old name of Dr Abdul Kalam Island?",
+"a": "Wheeler Island (after Lt Wheeler)"
+},
+{
+"id": "odisha-07-181",
+"q": "When was Wheeler Island renamed Dr Abdul Kalam Island?",
+"a": "4 September 2015"
+},
+{
+"id": "odisha-07-182",
+"q": "What is on Dr Abdul Kalam Island?",
+"a": "DRDO's missile test range (Integrated Test Range)\n(The book says ISRO's rocket launch centre. ISRO's is at Sriharikota.)"
+},
+{
+"id": "odisha-07-183",
+"q": "How far is Dr Abdul Kalam Island from Bhubaneswar?",
+"a": "About 150 km north-east"
+},
+{
+"id": "odisha-07-184",
+"q": "Where is Subalaya Island, and how big is it?",
+"a": "Where the Mahanadi meets Surubalijora; 3.32 sq km"
+},
+{
+"id": "odisha-07-185",
+"q": "Where is Shortt's Island?",
+"a": "Bhadrak district (Banasada tehsil per the book), about 72 km from Bhadrak town"
+},
+{
+"id": "odisha-07-186",
+"q": "Match the rivers with their origins: Rushikulya, Budhabalanga, Subarnarekha, Salandi.",
+"a": "Rushikulya: Rushimal mountain\nBudhabalanga: Simlipal massif\nSubarnarekha: Chota Nagpur Plateau\nSalandi: Meghasani mountain"
+},
+{
+"id": "odisha-07-187",
+"q": "True or false: The Baitarani rises on the Chota Nagpur plateau.",
+"a": "False. Of Baitarani, Brahmani, Subarnarekha and Rushikulya, only the Brahmani and Subarnarekha rise there."
+},
+{
+"id": "odisha-07-188",
+"q": "True or false: Kanjia is a tiny lake with a zoological park on its southern hillocks.",
+"a": "True, both parts"
+},
+{
+"id": "odisha-07-189",
+"q": "True or false: Chilika is a brackish lagoon declared a bird sanctuary by Odisha in 1987.",
+"a": "True, both parts"
+},
+{
+"id": "odisha-07-190",
+"q": "True or false: The Mahanadi is Odisha's largest river and the sixth largest in India.",
+"a": "True, by the book. (But it rises near Sihawa, Chhattisgarh, not Amarkantak in Madhya Pradesh.)"
+},
+{
+"id": "odisha-07-191",
+"q": "Odd one out: Distributaries in the Mahanadi delta: Prachi, Nuna, Soamoli, Salandi.",
+"a": "Salandi (a tributary of the Baitarani)"
+},
+{
+"id": "odisha-07-192",
+"q": "Odd one out: Godavari system rivers: Indravati, Kolab, Sileru, Bahuda.",
+"a": "Bahuda (flows straight to the sea)"
+},
+{
+"id": "odisha-07-193",
+"q": "Odd one out: Hot springs: Atri, Taptapani, Tarabalo, Barehipani.",
+"a": "Barehipani (a waterfall)"
+}
+]
+}
