@@ -25,7 +25,7 @@
 },
 {
 "id": "odisha-08-005",
-"q": "Which crop has the largest area under cultivation in Odisha?",
+"q": "Which crop covers the most farmland in Odisha?",
 "a": "Paddy (rice), followed by pulses, oilseeds and fibre crops"
 },
 {
@@ -225,7 +225,7 @@
 },
 {
 "id": "odisha-08-045",
-"q": "Which is the second most important cash crop of Odisha?",
+"q": "After the first, which is Odisha's next most important cash crop?",
 "a": "Sugarcane"
 },
 {
@@ -415,7 +415,7 @@
 },
 {
 "id": "odisha-08-083",
-"q": "Which is not a major flower-growing area: Kalahandi, Khordha, Rourkela, Sambalpur?",
+"q": "Odd one out among flower-growing areas: Kalahandi, Khordha, Rourkela, Sambalpur.",
 "a": "Kalahandi"
 },
 {
@@ -740,7 +740,7 @@
 },
 {
 "id": "odisha-08-148",
-"q": "What is the Odisha Community Tank Management Project (OCTMP)?",
+"q": "What does the Odisha Community Tank Management Project (OCTMP) do?",
 "a": "World Bank-funded repair of about 900 minor irrigation tanks covering 1.20 lakh ha"
 },
 {

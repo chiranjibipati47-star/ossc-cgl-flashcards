@@ -3,7 +3,7 @@ What kind of economy does Odisha mainly have? || An agrarian (farming-based) eco
 What share of Odisha's workforce is engaged in agriculture, as per the book? || About 65%
 What share of Odisha's GDP comes from agriculture, as per the book? || About 20% (the book also says agriculture gives 30% of the Net State Domestic Product)
 What share of Odisha's land is cultivable (exploited for cultivation)? || About 40% of the geographical area
-Which crop has the largest area under cultivation in Odisha? || Paddy (rice), followed by pulses, oilseeds and fibre crops
+Which crop covers the most farmland in Odisha? || Paddy (rice), followed by pulses, oilseeds and fibre crops
 Which is the most important cash crop of Odisha, as per the book? || Jute, followed by sugarcane
 Which are the "new" cash crops of Odisha? || Cashew nut, rubber and tea
 What is shifting cultivation called in Sambalpur? || Dedhi
@@ -43,7 +43,7 @@ Which crop competes with jute for the same land and climate? || Rice
 What conditions does jute need? || Kharif crop; 30–40°C, 70–90% humidity and 150–200 cm rain; grown in Cuttack, Balasore and Puri
 True or false: Jute covers the largest area of any crop in Odisha. || False. Paddy covers the largest area. (The book's jute section says jute has the most area, which contradicts its own earlier line.)
 Where is cotton grown in Odisha? || Koraput, Balangir and Kalahandi
-Which is the second most important cash crop of Odisha? || Sugarcane
+After the first, which is Odisha's next most important cash crop? || Sugarcane
 What is Odisha's rank in sugarcane production, as per the book? || 8th
 Where is sugarcane mainly grown in Odisha? || Cuttack, Sambalpur, Balangir, Kalahandi and Puri
 What conditions does sugarcane need? || 20–28°C, about 150 cm rain, well-irrigated land
@@ -81,7 +81,7 @@ Name some medicinal plants of Odisha's forests. || Amla, Ashwagandha, Bilva, Bra
 Which hill range is famous for medicinal plants? || Gandhamardan (Bargarh–Balangir)
 What and where is Ekamravan? || A medicinal plant garden at Bhubaneswar, opened in 2006
 Where are 30% of Odisha's flowers grown? || Khordha, Berhampur, Rourkela, Jharsuguda, Boudh, Sambalpur and Koraput
-Which is not a major flower-growing area: Kalahandi, Khordha, Rourkela, Sambalpur? || Kalahandi
+Odd one out among flower-growing areas: Kalahandi, Khordha, Rourkela, Sambalpur. || Kalahandi
 What is a polyhouse? || A polythene shade in which flowers are grown
 Which flower is grown in Ganjam district? || Kewra
 Name popular flowers grown in Odisha. || Marigold, lilies, jasmine, roses, orchids and lotus
@@ -146,7 +146,7 @@ What is Biju Krushak Vikash Yojana (BKVY)? || 2001 scheme to revive and build mi
 When was the Odisha Watershed Development Mission launched? || 30 June 2000
 What is the 35% Irrigation Master Plan? || Irrigation for at least 35% of cultivable land in every block
 Which projects are funded by JICA in Odisha? || Upper Indravati Left Canal, Upper Kolab Irrigation Project, Rengali Left Bank Canal
-What is the Odisha Community Tank Management Project (OCTMP)? || World Bank-funded repair of about 900 minor irrigation tanks covering 1.20 lakh ha
+What does the Odisha Community Tank Management Project (OCTMP) do? || World Bank-funded repair of about 900 minor irrigation tanks covering 1.20 lakh ha
 What is OCTDMS? || Odisha Community Tank Development and Management Society, an SPV under the Water Resources Department that runs the OCTMP
 Under which act and rules were Pani Panchayats set up? || Pani Panchayat Act 2002 and Rules 2003, so farmers use water well
 When was the Odisha State Water Policy made? || 2007, based on the National Water Policy 2002

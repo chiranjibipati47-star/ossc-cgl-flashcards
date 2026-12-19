@@ -5,7 +5,7 @@ What share of Odisha's Net Domestic Product comes from livestock? || About 7.25%
 How many veterinary hospitals/dispensaries and Livestock Aid Centres does Odisha have, as per the book? || 541 veterinary hospitals/dispensaries and 3,839 Livestock Aid Centres
 How many Livestock Vaccine Production Institutes does Odisha have? || Two
 What was Odisha's total livestock population in 2012? || About 207.33 lakh
-What is the per-capita milk consumption in Odisha compared with India? || About 120 g a day, lower than the national 355 g
+How does milk consumption per person in Odisha compare with India's? || About 120 g a day, lower than the national 355 g
 What was Odisha's buffalo population in 2012? || About 7.26 lakh
 Name the buffalo breeds of Odisha. || Parlakhemundi, Manda, Jirangi, Kalahandi, Kujang, Chilika, and the Arni breed of Koraput
 Which buffalo breed of south Odisha has the highest fat in its milk? || Manda (Jirangi also has high fat)
@@ -17,7 +17,7 @@ Name the sheep breeds of Odisha. || Kuzi, Ganjam, Koraput, Machkund strain, Dhar
 Kathargad-Dasmantpur is a breed of which animal? || Sheep
 What was Odisha's pig population in 2012? || About 2.80 lakh
 Name the pig breeds of Odisha. || Burudi (Koraput), Pondi or Jhinga (Rayagada), and the wild piglet of Malkangiri tribal villages
-What is the per-capita egg consumption in Odisha compared with India? || 46 eggs a year, lower than the national 55
+How does egg consumption per person in Odisha compare with India's? || 46 eggs a year, lower than the national 55
 When was Odisha's Poultry Development Policy launched? || 2015–16
 How many BPL families got backyard poultry help, and how many hatcheries were set up? || 7,500 beneficiaries in 30 districts; 48 district hatcheries under SGSY funds
 How many state poultry farms does Odisha have, and where? || 8, at Bhubaneswar, Sundargarh, Koraput and Bolangir
@@ -53,7 +53,7 @@ What is the Fish Farmers Development Agency (FFDA)? || A centrally sponsored sch
 When was the Central Institute of Freshwater Aquaculture (CIFA) set up? || 1987 (Bhubaneswar)
 In how many districts are Brackish Water Fisheries Development Agencies? || Seven coastal districts
 What is brackish water? || A mix of salt water and fresh water
-Which is the main source of brackish water fish in Odisha? || Chilika Lake
+Where does most of Odisha's brackish-water fish come from? || Chilika Lake
 How many fish species does Chilika have? || About 225
 Which fish and prawns are reared around Chilika? || Tiger prawns, crabs, herrings, hilsa, mullet and shrimps
 What share of India's coastline and continental shelf does Odisha have? || About 6% of the coastline and 4.7% of the continental shelf
@@ -73,7 +73,7 @@ What is Matsyajibi Basagruha Yojana? || Pucca houses for marine fishers: ₹1.30
 Under whom does the Animal Husbandry Department work? || The Principal Secretary and the Agriculture Production Commissioner
 Name the main activities of the Animal Husbandry Department. || Better breeding of animals and birds; extension and HRD; rural development through livestock rearing
 True or false: Odisha is 10th in egg production, 13th in meat, and has 4.05% of India's livestock. || The first part is false (11th in eggs). The other two are true.
-True or false: CIFA was set up in 1990, and Chilika is the main source of brackish water fish. || First false (1987); second true
+True or false: CIFA started in 1990, and most brackish-water fish comes from Chilika. || First false (1987); second true
 True or false: The Reservoir Fishery Policy allows leasing of 100+ acres and aims at public sector investment. || First true; second false (it aims at private investment)
 True or false: Matsyajibi Basagruha Yojana gives pucca houses to marine fishers, with ₹1.30 lakh in IAP districts. || True, both
 Odd one out: Buffalo breeds: Manda, Jirangi, Kujang, Burudi. || Burudi (a pig breed of Koraput)

@@ -5,7 +5,7 @@
 "cards": [
 {
 "id": "odisha-12-001",
-"q": "What is Odisha's rank in India in total value of mineral output (Economic Survey 2017–18)?",
+"q": "Where does Odisha stand among states in the value of minerals produced (Economic Survey 2017–18)?",
 "a": "First"
 },
 {
@@ -115,7 +115,7 @@
 },
 {
 "id": "odisha-12-023",
-"q": "Which area has about 90% of Odisha's manganese?",
+"q": "Which area holds about 90% of Odisha's manganese ore?",
 "a": "Bonai–Keonjhar (about 500 sq km, Barbil to Bhuban)"
 },
 {
@@ -175,7 +175,7 @@
 },
 {
 "id": "odisha-12-035",
-"q": "Which forms of magnetite are found in Odisha, and in rocks of which age?",
+"q": "What types of magnetite occur in Odisha, and how old are the host rocks?",
 "a": "Vanadiferous and titaniferous magnetite, in Pre-Cambrian rocks"
 },
 {
@@ -345,7 +345,7 @@
 },
 {
 "id": "odisha-12-069",
-"q": "Which district is the main producer of sillimanite?",
+"q": "Which district produces most of the sillimanite?",
 "a": "Ganjam"
 },
 {

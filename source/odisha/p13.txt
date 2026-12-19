@@ -9,7 +9,7 @@ Name the key industries of Odisha. || Cement, aluminium, sugar, steel and variou
 What share of India's iron ore reserves does Odisha have, as per the Industries chapter? || Over 33% (the Minerals chapter says about 35%)
 Odisha is India's largest producer of which kind of steel? || Stainless steel
 How many major private steel plants are in Odisha, as per the book? || Seven
-Where is the National Investment and Manufacturing Zone (NIMZ) being built, and how big is it? || Kalinga Nagar (Jajpur), about 160 sq km
+Where is the National Investment and Manufacturing Zone (NIMZ) coming up, and over what area? || Kalinga Nagar (Jajpur), about 160 sq km
 Name the prominent steel companies in Odisha. || Rourkela Steel Plant, Nilachal Ispat Nigam Ltd, POSCO, Tata Steel, Vedanta Resources, Essar Steel, Jindal Stainless, Jindal Steel and Power
 What is special about the Rourkela Steel Plant (RSP)? || It was India's first integrated steel plant in the public sector
 With which country's help was the Rourkela Steel Plant set up? || Germany (West Germany)
@@ -77,7 +77,7 @@ When was the Chaudwar textile mill set up, and how big was it? || 1949; 50,000 s
 From where does the Chaudwar mill get raw cotton? || The cotton belt of the Western Peninsula
 Where are Odisha's other six cotton spinning mills? || Jharsuguda, Bargarh, Khurda, Tistol, Tora and Govindapur
 Where is Odisha's oldest sugar factory? || Aska (Ganjam)
-Which three sugar factories ran at the end of the Seventh Five Year Plan? || Aska, Bargarh and Rayagada
+Name the three sugar factories working when the Seventh Plan ended. || Aska, Bargarh and Rayagada
 Where were new sugar factories being set up, as per the book? || Nayagarh district and Badamba (Cuttack); also mills at Dharmagarh (Kalahandi) and Haripur (Dhenkanal)
 What raw materials are used to make glass? || Silica, soda and limestone (chromite and cobalt as colouring agents)
 Where are Odisha's ceramic, glass and refractory units? || Barang, Khansbahal, Rajgangpur, Tharmigudi and Latikata
@@ -103,7 +103,7 @@ How many IT/ITES units are registered in Odisha? || Over 100 under STPI and abou
 Which IT firms have large branches in Odisha? || Infosys, Hexaware, ICS and others
 Name the major IT parks of Bhubaneswar. || Infocity, Fortune Tower, Tower 2000, IDCO Tower, Info Park
 Which are the main cottage industries of Odisha? || Handlooms and handicrafts
-Which place is known for handloom silk sarees and Bomkai silk? || Boudh
+Which place is famous for handloom silk sarees and Bomkai silk? || Boudh
 Which places are known for tassar silk? || Mayurbhanj and Gopalpur
 Which district is known for fine cotton? || Jagatsinghpur
 Which districts are known for coarse cotton sarees? || Sambalpur and Sundargarh
@@ -153,9 +153,9 @@ What does ESDM stand for? || Electronic System Design and Manufacturing
 What is Go-SWIFT? || Odisha's single-window system for investor approvals
 What is Go-PLUS? || Odisha's portal mapping industrial land (plots, connectivity, roads, utilities)
 Which body maps industrial land in Odisha? || Go-PLUS
-True or false: RSP is India's first integrated public-sector steel plant, and it can make 1.9 million tonnes of crude steel. || Both true, as per the book
+True or false: RSP was the first integrated steel plant in India's public sector, and the book gives it 1.9 million tonnes of crude steel. || Both true, as per the book
 True or false: RSP was set up with German help, and it takes pollution control measures. || Both true
-True or false: NALCO was set up at Bhubaneswar in 1981 with Aluminium Pechiney of USA. || False: Pechiney is French, and the plants are at Damanjodi and Angul. The other statements (biggest in Asia at Angul; an integrated alumina/aluminium complex) are true.
+True or false: NALCO was founded at Bhubaneswar in 1981 with help from Pechiney of the USA. || False: Pechiney is French, and the plants are at Damanjodi and Angul. The other statements (biggest in Asia at Angul; an integrated alumina/aluminium complex) are true.
 True or false: The 2015 policy aims to make Odisha a vibrant industrialised state and to attract investment systematically. || Both true
 Which of these are SEZs: HINDALCO Sambalpur, Genpact IT/ITES, Infocity IT/ITES Bhubaneswar, IDCO IT/ITES Bhubaneswar? || All four, as per the book
 Match: Refractory unit, Hira Cement Works, Indian Rare Earths Ltd, Rourkela Steel Plant with Barbil, Gopalpur, Bardol, Sambalpur. || As per the book's key:\nRefractory unit: Sambalpur\nHira Cement Works: Bardol\nIndian Rare Earths: Gopalpur\nRourkela Steel Plant: Barbil (its other unit)

@@ -1,7 +1,7 @@
 ## Ancient History of Odisha
 Name the main ancient names of Odisha. || Kalinga, Udra/Odra, Utkala, Kosala, Tosali, Kongoda (also Trikalinga, Mahakantara, Jajnagar)
 The name "Odia" comes from which ancient tribe? || The Odra (Udra) tribe of the central coastal belt (today's Khurda–Nayagarh area)
-What is the pre-historic name of Odisha? || Udra
+By what name was Odisha known in pre-historic times? || Udra
 According to the Puranas and Mahabharata, Kalinga was named after whom? || Prince Kalinga, son of King Bali and Queen Sudesna
 According to the Mahabharata, which part of Kalinga was Utkala, and who conquered it? || The northern part of Kalinga. It was conquered by Karna.
 The name Mahakantara (Gupta period) refers to which region? || Today's Kalahandi and Jeypore (Koraput) region
@@ -13,7 +13,7 @@ Where was the name "Kongoda" found? || On a copper plate in Ganjam district
 What does "Trikalinga" mean, and where was the name found? || "Three Kalingas" (Kalinga, South Kosala, Kongoda). Found on copper plates of Sonepur.
 Tosali, the capital of Kalinga under Ashoka, is placed at which modern site? || Dhauli (near Bhubaneswar)
 Which name for Odisha is used in Tarikh-i-Nasiri and Tarikh-i-Firuz Shahi? || Jajnagar
-Which epic makes the earliest reference to Kalinga and Odra, the river Baitarani and Goddess Viraja? || The Mahabharata
+Which epic first mentions Kalinga, Odra, the Baitarani river and Goddess Viraja? || The Mahabharata
 Which epic mentions Kalinganagara to the west of the river Gomati? || The Ramayana
 Name two Sanskrit texts (besides the Puranas) used as sources of Odisha's history. || Kapila Samhita and Prachi Mahatmya
 Name some Buddhist texts that describe Kalinga. || Digha Nikaya, Majjhima Nikaya, Kurudharma Jataka, Kalinga Bodhi Jataka, Dathavamsa, Mahavastu, Kumbhakara Jataka
@@ -26,7 +26,7 @@ What name did Hiuen Tsang use for Odra? || Wu-cha
 Who explored pre-historic sites at Angul, Talcher and Dhenkanal in 1875? || Valentine Ball
 Who discovered the palaeolithic site at Kuliana (Mayurbhanj)? || Paramananda Acharya
 Where are the two separate Kalinga Edicts of Ashoka found? || Dhauli and Jaugada
-Udayagiri and Khandagiri caves near Bhubaneswar were built for whom? || Jain monks (2nd–1st century BCE)
+For whom were the Udayagiri and Khandagiri caves near Bhubaneswar made? || Jain monks (2nd–1st century BCE)
 Which site's excavation tells about the maritime activities of ancient Odisha? || Manikapatna (near Chilika)
 Who led the major excavation at Ratnagiri? || Debala Mitra
 Which three Buddhist sites form the "Diamond Triangle" of Odisha? || Ratnagiri, Udayagiri and Lalitgiri (Jajpur–Cuttack area)
@@ -52,7 +52,7 @@ Which inscription mentions an irrigation canal dug by a Nanda king? || Hathigump
 In which year was the Kalinga War fought? || 261 BC
 Which edict of Ashoka describes the Kalinga War? || Rock Edict XIII
 Who is said to have guided Ashoka to Buddhism after the Kalinga War? || Upagupta (as per Buddhist tradition)
-What was the capital of Kalinga after Ashoka annexed it? || Tosali
+After Ashoka took Kalinga, which city became its capital? || Tosali
 Under Ashoka, who looked after the moral upliftment of people (Dhamma)? || Dhamma Mahamattas
 Under Ashoka, who were the Antamahamatras? || Officers of the border provinces
 Who founded the Mahameghavahana dynasty, and from which clan? || Mahameghavahana, of the Chedi clan (so it is also called the Chedi dynasty)
@@ -88,8 +88,8 @@ When did the Bhauma-Kara dynasty rise, and where was its capital? || First half 
 Who founded the Bhauma-Kara dynasty? || Kshemankaradeva
 Which dynasty of Odisha is famous for many women rulers? || Bhauma-Kara dynasty
 Who was the first woman ruler of the Bhauma-Kara dynasty? || Tribhuvana Mahadevi I, widow of Shantikaradeva I
-Which Bhauma-Kara queen built the Gauri temple at Bhubaneswar? || Gauri Mahadevi
-Which Bhauma-Kara queen was the last known ruler of the dynasty? || Dharma Mahadevi
+Name the Bhauma-Kara queen who built Bhubaneswar's Gauri temple. || Gauri Mahadevi
+Who was the last known ruler of the Bhauma-Kara line? || Dharma Mahadevi
 With which places did Odisha trade in the Bhauma-Kara period? || Ceylon (Sri Lanka), China and South-East Asia
 What was the main industry in the Bhauma-Kara period? || Cloth making
 Which religion did the Bhauma-Kara kings mainly follow? || Buddhism (they also supported Shaiva, Vaishnava and Shakta faiths)

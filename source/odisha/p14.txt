@@ -2,7 +2,7 @@
 Which body manages and regulates power transmission in Odisha? || Odisha Power Transmission Corporation Ltd (OPTCL)
 Which units make up Odisha's energy sector? || Central-sector, state-sector and private-sector units
 Odisha was India's first state to begin power sector reforms. In which year? || 1996
-What was the installed capacity of all power projects in Odisha in 2016–17 (Economic Survey 2017–18)? || 5,509.37 MW
+What was the total installed power capacity in Odisha in 2016–17 (Economic Survey 2017–18)? || 5,509.37 MW
 Give the shares of Odisha's installed power capacity by source (2016–17). || Hydro 39.31%\nThermal 38.04%\nOthers (renewable, independent, captive) 22.65%
 What share of Odisha's power is used by industry and homes together? || About 73.98% (industry uses the most)
 What fuel do thermal power plants burn? || Coal
@@ -25,7 +25,7 @@ When did work on Hirakud begin, and when did it start working? || Nehru laid the
 Who inaugurated the Hirakud project? || Jawaharlal Nehru (1957)
 Who operates Odisha's big hydro plants? || Odisha Hydro Power Corporation (OHPC)
 Where is the Balimela hydro plant? || About 35 km from Malkangiri town
-Which hydro plant is a joint venture of Odisha and Andhra Pradesh, as per the book? || Balimela
+Which hydro plant does the book call a joint project of Odisha and Andhra Pradesh? || Balimela
 How many units and what capacity does Balimela have? || 8 units, 510 MW
 What type of dam is Balimela, and how big? || Earth-fill gravity dam; 70 m high, 1,823 m long
 When were Balimela's first and last units commissioned? || 1973 and 2009
@@ -70,14 +70,14 @@ What is OPTCL's job? || Build intra-state and inter-state transmission lines to 
 When was OHPC set up? || 1995
 Name OHPC's hydro projects. || Hirakud, Chiplima, Balimela, Rengali, Upper Kolab, Upper Indravati, plus the joint Machkund project
 What is OHPC's total installed capacity, as per the book? || 2,063.50 MW
-Which body gives the cheapest power to the state grid? || OHPC (a Gold-rated PSU)
+Which body supplies the cheapest power to the state grid? || OHPC (a Gold-rated PSU)
 What is special about OPGC? || It is the state's only government-owned thermal power company (Gold category PSU)
 When was OPGC incorporated? || 14 November 1984
 With which company did the book say OPGC was jointly run? || AES, a US company\n(The state bought out AES in 2020.)
 When was OREDA set up, and under which department? || 1984, under the Department of Science and Technology
 What is OREDA's aim? || To spread the use of renewable energy (solar, wind, hydro, biomass, geothermal, tidal)
 Which is the state's apex body for non-conventional energy? || OREDA
-What is the National Biogas and Manure Management Programme (NBMMP) for? || Building biogas plants for household cooking and lighting
+What does the National Biogas and Manure Management Programme (NBMMP) do? || Building biogas plants for household cooking and lighting
 What does the Solar Water Pumping Programme give farmers? || 3 HP and 5 HP solar pumps for year-round irrigation
 What does the Off-Grid Rooftop Solar Programme do? || Gives solar power to homes and offices
 What does Unnat Chulha Abhiyan give? || Cleaner cooking stoves (Unnat Chulhas)

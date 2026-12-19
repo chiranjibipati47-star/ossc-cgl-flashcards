@@ -1,5 +1,5 @@
 ## Mineral Resources of Odisha
-What is Odisha's rank in India in total value of mineral output (Economic Survey 2017–18)? || First
+Where does Odisha stand among states in the value of minerals produced (Economic Survey 2017–18)? || First
 What nicknames does Odisha's mineral region have? || "Mineral Heart of India", "Storehouse of all Minerals", "Mineral Heartland of India"
 How much mineral did Odisha produce in 2016–17? || About 285.26 million tonnes
 Which minerals come from Archean sedimentary rocks in Odisha? || Iron ore, building stone, manganese ore, quartzite, slate and ochre
@@ -21,7 +21,7 @@ Which is the iron ore zone of Jajpur? || Tomka–Daitari
 Where is the Hirapur iron ore deposit? || Nabarangpur district
 What share of India's manganese reserves does Odisha have? || About 45%
 Which districts have manganese ore? || Koraput, Kalahandi, Balangir, Keonjhar and Sundargarh
-Which area has about 90% of Odisha's manganese? || Bonai–Keonjhar (about 500 sq km, Barbil to Bhuban)
+Which area holds about 90% of Odisha's manganese ore? || Bonai–Keonjhar (about 500 sq km, Barbil to Bhuban)
 Which steel plant gets manganese from the Koraput–Kalahandi–Balangir belt? || Visakhapatnam Steel Plant (the ore is low grade because of quartz)
 With which rocks are the Gangapur manganese deposits linked? || Gondite rocks
 Name the Gangapur-type manganese deposits. || Kesinga, Nishikhal (Kalahandi), Champasar (Balangir), Amsdigi and Ghoriajor (Sundargarh)
@@ -33,7 +33,7 @@ What share of India's nickel reserves does Odisha have? || About 92%
 Which are the main nickel areas of Odisha? || Sukinda valley, Kansa sector and Simlipal ultramafics (Jajpur and Mayurbhanj lead)
 Which is not a nickel area: Boudh, Sukinda, Kansa, Simlipal? || Boudh
 Which corrosion-resistant metal is found abundantly in Odisha? || Nickel
-Which forms of magnetite are found in Odisha, and in rocks of which age? || Vanadiferous and titaniferous magnetite, in Pre-Cambrian rocks
+What types of magnetite occur in Odisha, and how old are the host rocks? || Vanadiferous and titaniferous magnetite, in Pre-Cambrian rocks
 Name the five magnetite belts of Odisha. || Bisoi–Rairangpur, Bisoi–Joshipur, Baripada–Podadiha, Rangamatia, Nuasahi–Boula
 What are base metals, and where are they found in Odisha? || Copper and lead ore; Sargipali belt (Sundargarh), Kesarpur (Mayurbhanj), Adash (Sambalpur)
 Where is gold found in Odisha? || Mahanadi valley and the bed of the Subarnarekha
@@ -67,7 +67,7 @@ Which place is famous for dolomite? || Biramitrapur, Sundargarh district\n(The b
 Which district is India's largest dolomite producer, as per the book? || Sundargarh (about 50% of India's production)
 What are kyanite and sillimanite? || Anhydrous aluminium silicate minerals
 Where is kyanite found in Odisha? || Mayurbhanj; quartz-kyanite at Magarmuhan, Torodanali and Kamakhyanagar (Angul–Dhenkanal)
-Which district is the main producer of sillimanite? || Ganjam
+Which district produces most of the sillimanite? || Ganjam
 Name the heavy (beach sand) minerals of Odisha. || Ilmenite, rutile, monazite and zircon
 Where are Odisha's beach sand minerals? || The coast from Rushikulya to Gopalpur
 Which company produces ilmenite near Chhatrapur? || Indian Rare Earths Ltd (since 1988, as per the book)

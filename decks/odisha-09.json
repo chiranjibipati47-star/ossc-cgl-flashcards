@@ -35,7 +35,7 @@
 },
 {
 "id": "odisha-09-007",
-"q": "What is the per-capita milk consumption in Odisha compared with India?",
+"q": "How does milk consumption per person in Odisha compare with India's?",
 "a": "About 120 g a day, lower than the national 355 g"
 },
 {
@@ -95,7 +95,7 @@
 },
 {
 "id": "odisha-09-019",
-"q": "What is the per-capita egg consumption in Odisha compared with India?",
+"q": "How does egg consumption per person in Odisha compare with India's?",
 "a": "46 eggs a year, lower than the national 55"
 },
 {
@@ -275,7 +275,7 @@
 },
 {
 "id": "odisha-09-055",
-"q": "Which is the main source of brackish water fish in Odisha?",
+"q": "Where does most of Odisha's brackish-water fish come from?",
 "a": "Chilika Lake"
 },
 {
@@ -375,7 +375,7 @@
 },
 {
 "id": "odisha-09-075",
-"q": "True or false: CIFA was set up in 1990, and Chilika is the main source of brackish water fish.",
+"q": "True or false: CIFA started in 1990, and most brackish-water fish comes from Chilika.",
 "a": "First false (1987); second true"
 },
 {
