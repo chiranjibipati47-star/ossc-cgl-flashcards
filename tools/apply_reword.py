@@ -5,7 +5,7 @@ import json,glob
 rw={}
 for l in open('source/computer/reword.tsv',encoding='utf-8'):
     p=l.rstrip('\n').split('\t')
-    if len(p)>=2:rw[p[0]]=p[1:]
+    if len(p)>=2:rw[p[0]]=[x.replace('\\n','\n') for x in p[1:]]
 n=0
 for f in sorted(glob.glob('decks/c[cx]-*.json')):
     d=json.load(open(f,encoding='utf-8'));ch=0

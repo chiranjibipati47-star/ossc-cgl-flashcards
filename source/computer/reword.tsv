@@ -694,3 +694,173 @@ comp-15-026	Which bar gives icon shortcuts to menu commands?
 comp-15-027	Which Word 365 tab has Spelling and Grammar?
 comp-15-033	In Word 2016, Insert Footnote is under which menu?
 comp-15-039	Which tool copies a text's font colour and size to other text in Word?
+comp-42-004	Which short form names the volatile memory used as a PC's main working memory?
+comp-42-006	Pick the right set of short form, full form and use.
+comp-42-010	Expand DAC and MAC (access control).
+comp-42-013	In "QR code", what does QR mean?
+comp-42-016	UNIVAC is short for what?
+comp-42-017	Expand RTSP.
+comp-42-018	What does GIGO mean?
+comp-42-019	In MPEG video, what is GOP short for?
+comp-42-020	What is IRC short for?
+comp-42-021	What does PCI mean?
+comp-42-022	USB is short for what?
+comp-42-023	What does DPI mean?
+comp-42-024	FAT is short for what?
+comp-42-025	In a computer, what is POST short for?
+comp-42-026	What is CRT short for?
+comp-42-027	SSD is a secondary storage device. What does SSD mean?
+comp-35-003	What is debugging?
+comp-35-004	Python: true or false?\n(i) The os module's os.path has functions for files and folders.\n(ii) os.walk goes through a folder and all its subfolders.\n(iii) The sys module's exit function can quit a program.
+comp-37-001	In trading and e-commerce, which computer use studies huge, fast-changing market data to find patterns for investing?
+comp-37-002	Match the language terms with their meanings.\n1. Primitives  2. Means of combination  3. Infinite languages  4. Rules of combination  5. Morphemes\nA. Guidelines for how simple units combine\nB. Smallest units of meaning that can't be split\nC. Study of a language's smallest meaning units\nD. Process that forms new words by combining parts\nE. System that allows endless forms and meanings through rules
+comp-37-006	What is true of self-efficacy?
+comp-37-007	Claim (A): Indian healthcare is replacing doctors with AI machines.\nReason (R): AI can study X-rays, MRI scans and health records to improve treatment.\nWhich is right?
+comp-37-008	Claim (A): Social media sites use AI to choose what appears in your feed.\nReason (R): AI studies user behaviour to predict and push relevant content.\nWhich is right?
+comp-37-009	Which statements about AI are true?\nI. AI helps banks detect fraud.\nII. AI and deep learning mean the same thing.\nIII. AI can personalise online shopping.
+comp-37-010	Which Indian app used AI and big data to manage health data and track COVID-19?
+comp-37-012	Which Indian mission uses AI, IoT and big data to improve city life and infrastructure?
+comp-37-013	Match each mobile technology with its use.\na. GPS phones  b. E-book readers  c. Smartphones  d. Mobile payment systems\n1. Pay with your phone\n2. Find places with digital maps\n3. Update the display with new books or images\n4. Combine phone and computer using 3G/4G
+comp-37-014	Which system is built for high scalability and fault tolerance with automatic data copies?
+comp-37-015	Which language is NOT commonly used for AI?
+comp-37-016	Which mathematician proposed the "Imitation Game" test in 1950?
+comp-38-004	Which statement about ASCII is right?
+comp-38-005	How does ASCII stay compatible with Unicode?
+comp-38-008	Pick the correct statement.
+comp-38-010	What is binary 1101.1101 in decimal?
+comp-38-011	What is decimal 26.85 in binary?
+comp-38-012	In what form does a computer store data?
+comp-38-013	What language does a computer use to process data?
+comp-38-014	The hexadecimal system uses how many different symbols?
+comp-38-015	Which of these is NOT used for storage in a computer?
+comp-38-016	Pick the binary number.
+comp-38-018	What is the base of the hexadecimal system?
+comp-38-019	How many bits are needed to code 26 letters, 10 symbols and 10 digits?
+comp-38-021	Find the 1's complement of 0000 1111 0010 1101.
+comp-38-022	Give the decimal values of 1001, 10011, 101 and 110.
+comp-38-023	In a flat file database, each line holds one record. What separators are used between fields?
+comp-38-025	Pick the odd one out.
+comp-38-026	Write decimal 23 in binary.
+comp-38-027	What is 13 in binary?
+comp-38-029	What is decimal 147 in binary?
+comp-38-030	The binary system is also called what?
+comp-38-031	Pick the binary number from the list.
+comp-38-032	How many symbols does the binary system use?
+comp-39-002	Who first used the term "Internet of Things"?
+comp-39-004	What is IIoT short for?
+comp-39-006	Which phone sensor detects rotation, helping games and AR?
+comp-39-007	In IoT, what does RFID mean?
+comp-39-008	Which IoT platform is Amazon's?
+comp-39-009	Which of these is NOT an IoT device?
+comp-39-010	Put the basic machine learning steps in order.
+comp-39-011	Match each type of learning with what it means.\nA. Supervised  B. Unsupervised  C. Reinforcement  D. Semi-supervised\ni. Learns without labelled data\nii. Learns by trial and error\niii. Learns from labelled input-output pairs\niv. Learns from labelled and unlabelled data
+comp-39-012	Claim (A): In reinforcement learning, agents learn the best behaviour by trial and error.\nReason (R): Reinforcement learning depends only on labels given by a teacher.\nWhich is right?
+comp-39-013	How can machine learning improve cybersecurity?
+comp-39-014	In transfer learning, what is adapting a pre-trained model to a new related task called?
+comp-39-015	Which framework is widely used to build machine learning models?
+comp-39-016	Which ML model works best for language tasks like judging the mood of financial reviews?
+comp-39-018	Which type of machine learning learns from labelled data?
+comp-39-022	Expand 6LoWPAN.
+comp-39-023	What are high-capacity, high-speed technologies that carry data, voice and video over long distances on fibre called?
+comp-39-024	IoT's story began with which first connected network?
+comp-01-003	True or false about computers?\n(i) Accuracy means no errors in output even if the input is wrong.\n(ii) "No IQ" means a computer can't do anything without instructions.
+comp-01-004	A computer's accuracy gives correct results only if what is correct?
+comp-01-006	A lab server handles logins from many students at once without mix-ups. Which characteristic does this show?
+comp-01-007	GIGO is most linked to which computer characteristic?
+comp-01-008	Computers are diligent. Which situation shows a weakness that diligence cannot fix?
+comp-01-009	Which characteristic lets a computer work non-stop without getting tired?
+comp-01-010	Which characteristic lets a computer do very complex sums in seconds?
+comp-01-011	Which characteristic lets computers do many kinds of jobs, like maths, graphics and communication?
+comp-01-013	Which characteristic means the same input always gives the same output?
+comp-01-016	Making report cards, keeping student records and setting papers belong to which area of computer use?
+comp-01-018	Which is NOT a characteristic of a computer?
+comp-01-019	What was the world's first programmable general-purpose computer?
+comp-01-026	What can store, process and retrieve data whenever needed?
+comp-01-028	Where was the first university attempt to build a computer?
+comp-01-029	Which device stores information in digital form?
+comp-01-030	What is a computer mainly for?
+comp-01-032	What important computer event happened in 1981?
+comp-01-033	What is a file backup?
+comp-01-034	Match each screen type with its feature.\nA. AMOLED  B. LCD  C. Retina display  D. E-Ink\ni. High pixel density (Apple)\nii. Low power, used in e-readers\niii. Backlit, common in budget devices\niv. Vivid colours, true blacks (self-lit pixels)
+comp-01-035	Which part makes haptic (vibration) feedback work on phones?
+comp-01-038	Which is NOT a type of computer based on how it works?
+comp-01-039	Which is not a characteristic of a computer?
+comp-02-001	Who came up with the stored-program design, where programs and data share the same memory?
+comp-02-002	True or false?\n(i) First-generation computers used bulky, hot vacuum tubes.\n(ii) Transistors made second-generation computers bigger, slower and costlier.
+comp-02-004	The fourth generation began with the invention of which key part?
+comp-02-009	Which is NOT a fourth-generation computer?
+comp-02-010	In which generation was the GUI developed?
+comp-02-012	Match each generation with its technology.\nA. First  B. Second  C. Third  D. Fourth\ni. Integrated circuits\nii. Microprocessor chips\niii. Vacuum tubes\niv. Transistors
+comp-02-014	What is the base of fifth-generation computers?
+comp-02-015	Assembly language was used in which generation?
+comp-02-016	When did transistors replace vacuum tubes?
+comp-02-017	C++, COBOL and Java were used in which generation, as per the exam?
+comp-02-018	How can a first-generation computer be described?
+comp-03-001	Which device puts processor, memory and I/O on one small chip?
+comp-03-002	In Windows, which core part links apps to hardware and handles scheduling, memory and interrupts in protected mode?
+comp-03-004	Which statement about printed circuit boards (PCBs) is WRONG?
+comp-03-005	Which statements about the GPU are true?\ni. GPU means Graphical User Interface.\nii. GPUs speed up and improve graphics and images.\niii. A GPU is a circuit found on a graphics card.\niv. A GPU is a special circuit used in PCs and game consoles.
+comp-03-006	Which of these is NOT hardware?
+comp-03-007	Which is not a hardware component, as per the exam?
+comp-03-008	What are peripheral devices?
+comp-03-009	Comparing HDMI and DisplayPort, which feature belongs to DisplayPort?
+comp-03-013	What is the set of wires that moves data between the CPU, memory and other parts called?
+comp-03-014	What are the two main parts of a computer system?
+comp-03-015	Match each hardware part with its job.\nA. GPU  B. RAM  C. SSD  D. CPU\ni. Temporary storage for running processes\nii. Runs instructions and data\niii. Handles graphics\niv. Permanent, non-volatile storage
+comp-03-016	What is a bus in a computer?
+comp-03-018	Which bus carries the memory location the CPU wants to read from or write to in RAM?
+comp-03-019	Which is correct?\nA. Hardware is the physical equipment.\nB. Software is the set of programs that make hardware work.
+comp-03-020	Network and sound cards connect to the motherboard through what?
+comp-04-001	A CPU runs at 3.5 GHz. About how many clock cycles happen each second?
+comp-04-002	Sums appear instantly, but loading from main memory is slow. Which CPU feature cuts this delay by keeping often-used data close?
+comp-04-003	A CPU is built on one or more chips called what?
+comp-04-004	Which measure gives the average instructions a CPU runs per clock cycle?
+comp-04-005	Which is NOT part of the CPU?
+comp-04-006	Which technique lets modern CPUs work on many instructions at once?
+comp-04-007	Pick the part that is NOT inside the CPU.
+comp-04-008	Which CPU feature decides how many instructions it handles each second?
+comp-04-009	On older motherboards, which chip links straight to the CPU for fast communication?
+comp-04-012	How is the ALU's job different from the control unit's?
+comp-04-013	Why is pipelining important in a CPU?
+comp-04-015	Which device processes data in a computer?
+comp-04-018	What are the CPU's two main parts and their jobs?
+comp-04-019	Which is a 16-bit register in the 8085 microprocessor?
+comp-04-020	How many 16-bit timer/counter registers does the Intel 8051 have?
+comp-04-021	What does CPU clock speed measure?
+comp-04-022	What kind of microcontroller is the Intel 8051?
+comp-04-023	How much internal RAM does the Intel 8051 have?
+comp-04-024	The 8085 has how many address lines, and how much memory can it reach?
+comp-04-025	How many interrupt sources do the Intel 8051 and 8052 have?
+comp-04-026	Which is NOT in the Intel 8051 family?
+comp-04-027	In the 8085, what kind of buffer is the address/data buffer?
+comp-04-028	What duty cycle does the 8085 clock use?
+comp-04-030	Which is correct about the CPU?\n1. It is called the brain of the computer.\n2. Its three main units are the CU, ALU and cache memory.
+comp-04-031	True or false about the CPU?\n(i) Clock speed sets the timing and speed of instructions.\n(ii) Cache memory gives fast access to often-used data.
+comp-04-033	What is the fast memory between the CPU and main memory called?
+comp-04-035	What is the main circuit board that holds a computer's key parts?
+comp-04-036	Pick the odd one out among CPU parts.
+comp-04-037	CPU and RAM are connected directly to what?
+comp-04-038	What fast storage inside the CPU holds data briefly during processing?
+comp-04-040	Where is an instruction that won't run right away kept?
+comp-04-044	What is a computer's basic language?
+comp-04-046	What does it mean when a process is "Ready"?
+comp-04-047	What is "Core 2 Duo"?
+comp-04-051	Which part of a processor has the hardware for all its operations?
+comp-04-054	The ALU keeps operands and results in an accumulator. What is an accumulator?
+comp-04-055	Which part keeps order and directs the system but does no processing itself?
+comp-04-056	How fast an instruction runs depends on the computer's built-in what?
+comp-04-057	MIPS measures how fast instructions run. Expand it.
+comp-04-058	For microcontrollers, what does PIC mean?
+comp-04-059	Which part inside the CPU stores data and addresses while a program runs?
+comp-04-060	True or false about the CPU?\n(i) It has registers, a control unit and an ALU.\n(ii) In modern computers it sits on a chip called the motherboard.
+comp-04-061	From where does the CPU fetch instructions while running?
+comp-04-064	Cache is a small, very fast static ______ placed near the ______.
+comp-04-065	Which CPU part manages the flow of information through the processor?
+comp-04-066	Which memory sits between the CPU and main memory to boost speed?
+comp-04-067	Which is not a CPU maker, as per the exam?
+comp-04-068	Which is NOT part of a CPU?
+comp-04-069	The brain is compared to what?
+comp-04-070	Which unit does all arithmetic and logic work?
+comp-04-071	Computer speed is given in microseconds. One microsecond equals what?
+comp-04-072	What is MFLOPS?
+comp-06-002	Which is right about RAM and ROM?\n(i) ROM is faster than RAM because it holds permanent instructions.\n(ii) The CPU can read and write RAM, but RAM is wiped when power goes off.

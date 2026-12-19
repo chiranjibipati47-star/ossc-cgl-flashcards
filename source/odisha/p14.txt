@@ -1,0 +1,105 @@
+## Energy Sector of Odisha
+Which body manages and regulates power transmission in Odisha? || Odisha Power Transmission Corporation Ltd (OPTCL)
+Which units make up Odisha's energy sector? || Central-sector, state-sector and private-sector units
+Odisha was India's first state to begin power sector reforms. In which year? || 1996
+What was the installed capacity of all power projects in Odisha in 2016–17 (Economic Survey 2017–18)? || 5,509.37 MW
+Give the shares of Odisha's installed power capacity by source (2016–17). || Hydro 39.31%\nThermal 38.04%\nOthers (renewable, independent, captive) 22.65%
+What share of Odisha's power is used by industry and homes together? || About 73.98% (industry uses the most)
+What fuel do thermal power plants burn? || Coal
+How many thermal power plants does the book list for Odisha? || Three: Talcher, Ib and Hirakud\n(Odisha has more today. NTPC's Talcher Super Thermal at Kaniha, 3,000 MW, is the biggest. Not in the book)
+Where is the Talcher Thermal Power Plant? || Talcher sub-division, Angul district
+When was the Talcher thermal plant commissioned? || February 1968
+Which mines supply coal to Talcher Thermal? || Jagannath Mines of Mahanadi Coalfields Ltd
+Who runs Talcher Thermal, and what is its capacity? || NTPC; 460 MW\n(NTPC shut its old units in 2021.)
+Who set up the Ib Thermal Power Station, and when? || Odisha Power Generation Corporation (OPGC), 1994
+In which district is the Ib Thermal Power Station? || Jharsuguda (at Banharpali)
+Where does the Ib plant get coal and water? || Coal from the Ib valley coalfield; water from Hirakud dam
+What capacity does the book give the Ib plant? || 420 MW (two 210 MW units)\n(Two 660 MW units were added in 2019.)
+What kind of plant is Hirakud Thermal, and where is it? || A coal-based captive plant near Hirakud, Sambalpur district
+Who runs Hirakud Thermal, and whom does it supply? || Hindalco Industries; its Hirakud smelter
+Where does Hirakud Thermal get coal, and what is its capacity? || Talabira captive coal mines; 467.5 MW
+How far is the Hirakud hydro plant from Sambalpur? || About 15 km
+How many units and what capacity does the Hirakud hydro plant have? || 7 units, 275.5 MW
+How high is Hirakud dam? || About 61 m (60.96 m)\n(The book says 80.96 m.)
+When did work on Hirakud begin, and when did it start working? || Nehru laid the first concrete in 1948; it started in 1957 (Nehru opened it)
+Who inaugurated the Hirakud project? || Jawaharlal Nehru (1957)
+Who operates Odisha's big hydro plants? || Odisha Hydro Power Corporation (OHPC)
+Where is the Balimela hydro plant? || About 35 km from Malkangiri town
+Which hydro plant is a joint venture of Odisha and Andhra Pradesh, as per the book? || Balimela
+How many units and what capacity does Balimela have? || 8 units, 510 MW
+What type of dam is Balimela, and how big? || Earth-fill gravity dam; 70 m high, 1,823 m long
+When were Balimela's first and last units commissioned? || 1973 and 2009
+On which river is the Rengali dam? || Brahmani
+Where is Rengali dam? || About 65 km upstream of Talcher, Angul district
+What is Rengali's capacity, units and dam type? || 250 MW, 5 units; gravity masonry dam
+When were Rengali's first and last units commissioned? || 1985 and 1992
+Where is Upper Kolab, and what is its capacity? || Koraput; 320 MW (4 units)
+When were Upper Kolab's first and last units commissioned? || 1988 and 1993
+Where is the Upper Indravati plant? || On the Indravati dam near Mukhiguda, Kalahandi (Bhawanipatna area)
+What is Upper Indravati's capacity, and what kind of dam is it? || 600 MW; masonry gravity dam
+When were Upper Indravati's first and last units commissioned? || 1999 and 2001
+Which is the largest hydro plant of Odisha by capacity? || Upper Indravati (600 MW)
+Name Odisha's minor hydro projects. || Machkund (Machkund river, Koraput), Chiplima (Mahanadi, Sambalpur), Potteru (Koraput)
+On which river is the Chiplima project? || Mahanadi (Sambalpur)
+Name some non-conventional (renewable) energy sources. || Biogas, biofuel, solar, wind, biomass
+Where was a 1,000 MW solar park planned? || Sambalpur and Boudh districts
+What is GEDCOL? || Green Energy Development Corporation of Odisha Ltd, which develops solar plants and parks
+Where did GEDCOL plan solar grid sub-stations? || Duburi, Balangir, Baripada, Koraput and Rairangpur
+In which districts has GEDCOL set up small hydro projects? || Mayurbhanj, Keonjhar and Kandhamal
+Since when has GEDCOL's Rengali solar plant run? || 2014
+What is the main aim of the Odisha Solar Policy 2013? || Promote solar energy for development and energy security
+Name the other aims of the Odisha Solar Policy 2013. || Long-term energy and ecological security\nSustainable energy supply\nSolar hubs on sunny wastelands\nIncentives for solar manufacturing\nSkilled and semi-skilled manpower
+Name oil-seed trees of Odisha that can give bio-diesel. || Karanj, Mahua, Polanga, Kusum, Neem, Simarouba, Baigaba
+How would large-scale bio-diesel help India? || It would save foreign exchange by cutting fossil fuel imports
+What is Odisha's wind power potential, as per the book? || 1,700 MW (installed only 2 MW then)
+Which kind of wind mills does the book say suit Odisha's coast? || Floating wind mills
+What is biogas mainly made of? || Methane
+How is biogas made? || By anaerobic digestion of cattle dung, human waste and other organic waste
+What is Odisha's estimated biomass power potential? || 300 MW
+How many biomass projects did the State Technical Committee clear, and for how much? || Eleven, 138 MW in all (nine, 118 MW, signed PPAs with GRIDCO)
+Where is Odisha's first 20 MW biomass plant, and since when? || Dhenkanal, December 2011
+Where are traces of uranium found in Odisha? || Sundargarh, Sambalpur, Bargarh, Jharsuguda, Mayurbhanj
+Where was a nuclear power plant planned in Odisha? || Pati Sonapur, Chikiti block, Ganjam
+Which two state-owned bodies are the centre of Odisha's power sector? || GRIDCO and OPTCL
+When was OERC set up, and what does it do? || 1996; it regulates the power sector\n(The book calls it the main distributor. It is the regulator.)
+When was GRIDCO incorporated? || 20 April 1995, under the Companies Act 1956
+What did GRIDCO do? || Transmission and bulk supply of electricity
+Where is GRIDCO's registered office? || Janpath, Bhubaneswar
+When was OPTCL created? || 2005
+What is OPTCL's job? || Build intra-state and inter-state transmission lines to carry power from plants to load centres
+When was OHPC set up? || 1995
+Name OHPC's hydro projects. || Hirakud, Chiplima, Balimela, Rengali, Upper Kolab, Upper Indravati, plus the joint Machkund project
+What is OHPC's total installed capacity, as per the book? || 2,063.50 MW
+Which body gives the cheapest power to the state grid? || OHPC (a Gold-rated PSU)
+What is special about OPGC? || It is the state's only government-owned thermal power company (Gold category PSU)
+When was OPGC incorporated? || 14 November 1984
+With which company did the book say OPGC was jointly run? || AES, a US company\n(The state bought out AES in 2020.)
+When was OREDA set up, and under which department? || 1984, under the Department of Science and Technology
+What is OREDA's aim? || To spread the use of renewable energy (solar, wind, hydro, biomass, geothermal, tidal)
+Which is the state's apex body for non-conventional energy? || OREDA
+What is the National Biogas and Manure Management Programme (NBMMP) for? || Building biogas plants for household cooking and lighting
+What does the Solar Water Pumping Programme give farmers? || 3 HP and 5 HP solar pumps for year-round irrigation
+What does the Off-Grid Rooftop Solar Programme do? || Gives solar power to homes and offices
+What does Unnat Chulha Abhiyan give? || Cleaner cooking stoves (Unnat Chulhas)
+Which city of Odisha is under the Solar City Programme? || Bhubaneswar (draft master plan by BMC, for MNRE approval)
+Where is the Biju Patnaik Energy Park, and how big is it? || Bhubaneswar, 2.4 acres
+What is the Biju Patnaik Energy Park for? || Renewable energy awareness and education
+Since when has RGGVY run, and for what goal? || April 2005, to meet the National Common Minimum Programme
+What does RGGVY do, and who runs it? || Brings electricity to rural and BPL households; run by the Rural Electrification Corporation (REC)\n(It was merged into DDUGJY in 2014.)
+When did Biju Gram Jyoti Yojana start, and whom does it cover? || 2007–08; villages with under 100 people and those left out of RGGVY
+Which state scheme aims at "Electricity to all"? || Biju Gram Jyoti Yojana (BGJY)
+When did Biju Saharanchal Vidyutikaran Yojana (BSVY) start, and for whom? || 2010–11; unelectrified areas of urban local bodies
+How many urban bodies does BSVY cover? || 3 municipal corporations, 37 municipalities and 63 NACs
+When did the CAPEX programme start, and what is it for? || 2011–12; better distribution, quality power and lower T&D losses
+Which programme improves Odisha's power distribution network? || CAPEX (Capital Expenditure Programme)
+Which of these is not a hydro project: Balimela, Rengali, Indravati, Talcher? || Talcher (thermal)
+Hirakud dam water is used by which thermal station? || Ib
+True or false: The Solar Policy 2013 aims at long-term energy security and at creating skilled manpower. || Both true
+True or false: Hirakud Thermal is run by Hindalco, and it is in Sambalpur district. || Both true
+True or false: OREDA was set up in 1984 under Science and Technology, and it promotes renewable energy. || Both true
+Match: Talcher Thermal, Ib Thermal, Hirakud Power Plant, Balimela Hydro with Jharsuguda, Angul, Malkangiri, Sambalpur. || Talcher: Angul\nIb: Jharsuguda\nHirakud: Sambalpur\nBalimela: Malkangiri
+Odd one out: OHPC hydro plants: Rengali, Upper Kolab, Balimela, Ib. || Ib (thermal)
+Odd one out: Renewable sources: Biogas, Wind, Biomass, Coal. || Coal
+Odd one out: Schemes for electrification: RGGVY, BGJY, BSVY, NBMMP. || NBMMP (biogas and manure)
+Odd one out: Set up in 1995: GRIDCO, OHPC, OPTCL. || OPTCL (2005)
+Arrange by year: OPGC, OHPC, OPTCL, OREDA. || OREDA (1984), OPGC (1984, November), OHPC (1995), OPTCL (2005)
