@@ -1,0 +1,737 @@
+{
+"id": "odisha-16",
+"name": "Communication and Cinema in Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-16-001",
+"q": "What does Odisha's communication system rely on?",
+"a": "TV channels, radio stations, post offices, telephone services, newspapers and magazines"
+},
+{
+"id": "odisha-16-002",
+"q": "What was the first newspaper in Odia, and when did it appear?",
+"a": "Utkal Deepika, 4 August 1866"
+},
+{
+"id": "odisha-16-003",
+"q": "Which day is marked as Odia Journalism Day, and why?",
+"a": "4 August, the day Utkal Deepika first came out (1866)"
+},
+{
+"id": "odisha-16-004",
+"q": "From where was Utkal Deepika published, and who edited it?",
+"a": "Cuttack; Gaurishankar Ray"
+},
+{
+"id": "odisha-16-005",
+"q": "Name other early Odia papers and their years.",
+"a": "Sambad Vahika (1868), Utkal Subhakari (1869), Utkal Hitaisini (1869), Sambalpur Hitaisini (1889)"
+},
+{
+"id": "odisha-16-006",
+"q": "Name two early English journals of Odisha.",
+"a": "Cuttack Standard and Orissa Patriot (1868)"
+},
+{
+"id": "odisha-16-007",
+"q": "When and where did the weekly \"Asha\" start, and who edited it?",
+"a": "13 April 1913, Ganjam (Berhampur); Shashi Bhushan Rath"
+},
+{
+"id": "odisha-16-008",
+"q": "When did \"Asha\" become a daily, and what was it called?",
+"a": "1928, as \"Dainik Asha\", from Berhampur"
+},
+{
+"id": "odisha-16-009",
+"q": "Which English weekly did Shashi Bhushan Rath bring out?",
+"a": "The East Coast"
+},
+{
+"id": "odisha-16-010",
+"q": "When was \"The Samaja\" started, and by whom?",
+"a": "1919, by Utkalmani Gopabandhu Das"
+},
+{
+"id": "odisha-16-011",
+"q": "Where did \"The Samaja\" first come out, and where is it published now?",
+"a": "First from Puri district (Satyabadi); now from Cuttack"
+},
+{
+"id": "odisha-16-012",
+"q": "To whom was \"The Samaja\" handed over in 1928?",
+"a": "Lok Sevak Mandal (Servants of the People Society), set up by Lala Lajpat Rai"
+},
+{
+"id": "odisha-16-013",
+"q": "What was Odisha's first English daily, and when did it start?",
+"a": "New Orissa, 5 May 1933, from Berhampur"
+},
+{
+"id": "odisha-16-014",
+"q": "Who edited \"New Orissa\"?",
+"a": "Shashi Bhushan Rath"
+},
+{
+"id": "odisha-16-015",
+"q": "Name the main Odia papers started soon after Independence.",
+"a": "Prajatantra (1947), Matrubhumi (1947), Ganatantra (1956), Kalinga (1960), Janashakti (1966), Swarajya"
+},
+{
+"id": "odisha-16-016",
+"q": "When did \"Dharitri\" start, from where, and by whom?",
+"a": "24 November 1974, Bhubaneswar; founded by the Samajbadi Society"
+},
+{
+"id": "odisha-16-017",
+"q": "When did \"Orissa Times\" begin, and when did it become a daily?",
+"a": "1965 as a weekly; daily from 1985"
+},
+{
+"id": "odisha-16-018",
+"q": "When did \"Dinalipi\" start, and from where?",
+"a": "1981, Bhubaneswar"
+},
+{
+"id": "odisha-16-019",
+"q": "When did \"Sakala\" start?",
+"a": "1983 (Bhubaneswar)"
+},
+{
+"id": "odisha-16-020",
+"q": "When did \"Sambad\" start?",
+"a": "1984"
+},
+{
+"id": "odisha-16-021",
+"q": "When did \"Pragativadi\" start?",
+"a": "1985 (Bhubaneswar)"
+},
+{
+"id": "odisha-16-022",
+"q": "Which Hindi daily started in 1989 from Bhubaneswar and Rourkela?",
+"a": "Kalinga Bharati"
+},
+{
+"id": "odisha-16-023",
+"q": "When did \"Matrubhasa\" start?",
+"a": "1989 (Bhubaneswar, Cuttack)"
+},
+{
+"id": "odisha-16-024",
+"q": "Which Odia papers started in 1996?",
+"a": "The Samaya (Bhubaneswar) and Anupam Bharat (Berhampur, Bhubaneswar, Rayagada)"
+},
+{
+"id": "odisha-16-025",
+"q": "When did \"Paryabekhyak\" start?",
+"a": "1997 (Bhubaneswar)"
+},
+{
+"id": "odisha-16-026",
+"q": "Which papers started in 2008?",
+"a": "Pratigyan (Odia) and Media Age (English), both Bhubaneswar"
+},
+{
+"id": "odisha-16-027",
+"q": "When did \"Hiranchal\" start?",
+"a": "2010 (Bhubaneswar, Sambalpur)"
+},
+{
+"id": "odisha-16-028",
+"q": "What language is \"Orissa Post\" in, and when did it start?",
+"a": "English, 2011\n(The book's table lists it as Odia. Orissa POST is an English daily.)"
+},
+{
+"id": "odisha-16-029",
+"q": "Which paper comes out in both Odia and Hindi?",
+"a": "The Utkal Mail (2011)"
+},
+{
+"id": "odisha-16-030",
+"q": "Name two English papers of Odisha listed without a year.",
+"a": "NF Times and The Kalinga Chronicle"
+},
+{
+"id": "odisha-16-031",
+"q": "What was the first Odia magazine, and when and where did it appear?",
+"a": "Bodha Dayini, 1861, Balasore"
+},
+{
+"id": "odisha-16-032",
+"q": "When and where did \"Utkal Prabha\" start?",
+"a": "April 1891, Baripada, with help from the Maharaja of Mayurbhanj"
+},
+{
+"id": "odisha-16-033",
+"q": "Which monthly magazine did Gopabandhu Das start?",
+"a": "Satyabadi\n(The book says from Berhampur. It took its name from Satyabadi near Puri, where it was published.)"
+},
+{
+"id": "odisha-16-034",
+"q": "Which satirical monthly started in 1938 from Berhampur?",
+"a": "Niakhunta"
+},
+{
+"id": "odisha-16-035",
+"q": "Name other early Odia magazines.",
+"a": "Jana-Sakha, Ajikali, Durmukha, Achalapatra"
+},
+{
+"id": "odisha-16-036",
+"q": "Which pre-Independence Odia magazines appear in the practice questions?",
+"a": "Utkal Prabha and Niakhunta"
+},
+{
+"id": "odisha-16-037",
+"q": "What was Odisha's first English magazine, as per the book?",
+"a": "Rock Pebbles, 1987, from Jajpur"
+},
+{
+"id": "odisha-16-038",
+"q": "Which popular Odia children's magazine started in 1988?",
+"a": "Nandan Kanan"
+},
+{
+"id": "odisha-16-039",
+"q": "Which children's magazine started in 1990, and who founded it?",
+"a": "Suna Bhauni; the late Bijaya Mohapatra"
+},
+{
+"id": "odisha-16-040",
+"q": "Why is \"Suna Bhauni\" in the Limca Book of Records, as per the book?",
+"a": "It is said to be translated into 100 languages"
+},
+{
+"id": "odisha-16-041",
+"q": "When did \"Kadambini\" start, and what is special about it?",
+"a": "2000; the best-selling Odia family magazine"
+},
+{
+"id": "odisha-16-042",
+"q": "What is the children's magazine of the Kadambini group?",
+"a": "Kunikatha"
+},
+{
+"id": "odisha-16-043",
+"q": "What was the first online Odia magazine, and when did it start?",
+"a": "Ameodia, 2009"
+},
+{
+"id": "odisha-16-044",
+"q": "Which of these is not a children's magazine: Nandan Kanan, Ameodia, Kunikatha, Suna Bhauni?",
+"a": "Ameodia (online magazine)"
+},
+{
+"id": "odisha-16-045",
+"q": "Name some monthly magazines published from Cuttack.",
+"a": "Aaina, Alaukik Shakti, Bhagyalipi, Bigyan Barta, Bigyan Jyoti, Bigyan Prabha, Daibi Shakti, Janasudha, Jhankar, Kamana, Neeyati"
+},
+{
+"id": "odisha-16-046",
+"q": "Name some monthly magazines published from Bhubaneswar.",
+"a": "Amrutayan, Bigyan Taranga, Chitra, Istahar, Kabyaloka, Kadambini, Manorama, Nabalipi, Nakshatra, Pourusha, Shobhana, Sucharita"
+},
+{
+"id": "odisha-16-047",
+"q": "Which monthly magazines come from Balasore?",
+"a": "Chitralipi and Ruparanga"
+},
+{
+"id": "odisha-16-048",
+"q": "Where are Go Karnika, Sachitra Bijaya, Shri Mandir and Achyuta Bani published?",
+"a": "Go Karnika: Jaraka (Jajpur)\nSachitra Bijaya: Berhampur\nShri Mandir: Puri\nAchyuta Bani: Nemaala"
+},
+{
+"id": "odisha-16-049",
+"q": "In which languages do Odisha's radio stations broadcast?",
+"a": "Odia, English and local tribal dialects"
+},
+{
+"id": "odisha-16-050",
+"q": "How many main radio stations does Odisha have, as per the book?",
+"a": "28"
+},
+{
+"id": "odisha-16-051",
+"q": "Which place has the most radio networks (7), including AIR and FM?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-16-052",
+"q": "Which radio stations have no All India Radio, as per the book?",
+"a": "Daspalla, Jagatsinghpur, Jajpur, Khordha, Konark, Phulbani and Koraput"
+},
+{
+"id": "odisha-16-053",
+"q": "What is DD Odia, and from where is it telecast?",
+"a": "The state-owned TV channel, from Doordarshan Kendra, Cuttack (programmes from Bhubaneswar, Sambalpur and Bhawanipatna Kendras)"
+},
+{
+"id": "odisha-16-054",
+"q": "When was DD Odia launched?",
+"a": "1994"
+},
+{
+"id": "odisha-16-055",
+"q": "Name some private Odia TV channels.",
+"a": "Colors Odia, Tarang TV, Zee Sarthak, OTV, Kalinga TV, Prarthana TV, Kanak News, News18 Odia, MBC TV"
+},
+{
+"id": "odisha-16-056",
+"q": "When and where was Odisha's post and telegraph office set up?",
+"a": "12 September 1949, Cuttack"
+},
+{
+"id": "odisha-16-057",
+"q": "When did the postal HQ move to Bhubaneswar?",
+"a": "1970"
+},
+{
+"id": "odisha-16-058",
+"q": "How many post offices did Odisha have (Economic Survey 2017–18), and how many were rural?",
+"a": "8,175; 7,578 (92.7%) rural"
+},
+{
+"id": "odisha-16-059",
+"q": "Which district has the most post offices, and which the fewest?",
+"a": "Most: Ganjam (679)\nFewest: Deogarh (59)"
+},
+{
+"id": "odisha-16-060",
+"q": "Which post office was rated best in India?",
+"a": "Gopalpur, Berhampur postal division, Ganjam"
+},
+{
+"id": "odisha-16-061",
+"q": "How does Odisha's postal density compare with India's?",
+"a": "Higher than the national average"
+},
+{
+"id": "odisha-16-062",
+"q": "Name Odisha's three postal regions.",
+"a": "Bhubaneswar, Berhampur and Sambalpur"
+},
+{
+"id": "odisha-16-063",
+"q": "Which divisions fall in the Bhubaneswar postal region?",
+"a": "Balasore, Bhadrak, Cuttack, Mayurbhanj, Puri"
+},
+{
+"id": "odisha-16-064",
+"q": "Which divisions fall in the Berhampur postal region?",
+"a": "Kalahandi, Aska, Koraput, Phulbani"
+},
+{
+"id": "odisha-16-065",
+"q": "Which divisions fall in the Sambalpur postal region?",
+"a": "Balangir, Dhenkanal, Keonjhar, Sundargarh"
+},
+{
+"id": "odisha-16-066",
+"q": "What share of India's telephone users are in Odisha, and how many are wireless?",
+"a": "About 2.90%; 99.15% wireless, 0.85% wireline"
+},
+{
+"id": "odisha-16-067",
+"q": "What was Odisha's teledensity in March 2017, compared with India?",
+"a": "80.05, against 91.08 for India"
+},
+{
+"id": "odisha-16-068",
+"q": "Give Odisha's urban and rural teledensity.",
+"a": "Urban 180.92; rural 58.02 (urban is much higher)"
+},
+{
+"id": "odisha-16-069",
+"q": "What was the first Odia film, who made it, and when?",
+"a": "Sita Bibaha, by Mohan Sundar Deb Goswami, 1936"
+},
+{
+"id": "odisha-16-070",
+"q": "What is the story of \"Sita Bibaha\"?",
+"a": "The marriage of Sita and Rama, from the Ramayana"
+},
+{
+"id": "odisha-16-071",
+"q": "What was the first Odia film with an English name?",
+"a": "Roles to Eight (1951), the fourth Odia film, produced by Ratikanta Padhi"
+},
+{
+"id": "odisha-16-072",
+"q": "Which Odia film won the National Award in 1960, and who directed it?",
+"a": "Sri Lokenath, the eleventh Odia film, directed by Prafulla Sengupta"
+},
+{
+"id": "odisha-16-073",
+"q": "What is the Odia film industry called?",
+"a": "Ollywood"
+},
+{
+"id": "odisha-16-074",
+"q": "When did the state recognise Odia films as an industry?",
+"a": "1974"
+},
+{
+"id": "odisha-16-075",
+"q": "When was the Odisha Film Development Corporation set up?",
+"a": "1976 (Cuttack, as per the book)"
+},
+{
+"id": "odisha-16-076",
+"q": "What was the first Odia film after Independence?",
+"a": "Lalita (1949), by Kalyan Gupta"
+},
+{
+"id": "odisha-16-077",
+"q": "Which Odia film won the National Award (regional) in 1962?",
+"a": "Nua Bou, by Prabhat Mukherjee"
+},
+{
+"id": "odisha-16-078",
+"q": "What was the first Odia colour film?",
+"a": "Gapa Hele Bi Sata (1976), by Nagen Roy"
+},
+{
+"id": "odisha-16-079",
+"q": "What was the first CinemaScope Odia film?",
+"a": "Hisab Nikas (1982), by Prashanta Nanda"
+},
+{
+"id": "odisha-16-080",
+"q": "What was the first 70 mm Odia film?",
+"a": "Swapna Sagar (1983), by Prashanta Nanda"
+},
+{
+"id": "odisha-16-081",
+"q": "What was the first Sambalpuri (Kosli) film?",
+"a": "Bhukha (1989), by Sabyasachi Mohapatra"
+},
+{
+"id": "odisha-16-082",
+"q": "Which film by Himanshu Khatua won the National Award in 1997 and five state awards?",
+"a": "Shunya Swaroopa (1996)"
+},
+{
+"id": "odisha-16-083",
+"q": "Which film by Bijoy Ketan Mishra won eight state awards for 1997?",
+"a": "Ahalya (1997)"
+},
+{
+"id": "odisha-16-084",
+"q": "Which A. K. Bir film won the National Award for best Odia film?",
+"a": "Shesha Drushti (1997)"
+},
+{
+"id": "odisha-16-085",
+"q": "Which Susant Misra film went to the Shanghai and Cairo film festivals in 1999?",
+"a": "Biswaprakash"
+},
+{
+"id": "odisha-16-086",
+"q": "Which Prafulla Mohanty film won the 2002 National Award for best Odia film?",
+"a": "Magunira Sagada (2001)"
+},
+{
+"id": "odisha-16-087",
+"q": "Who directed \"Saptasajya\" (1950)?",
+"a": "Kalyan Gupta"
+},
+{
+"id": "odisha-16-088",
+"q": "Who was born on 14 September 1942 in Cuttack and directed \"Phula Chandana\"?",
+"a": "Mohammad Mohsin (died 3 January 2003)"
+},
+{
+"id": "odisha-16-089",
+"q": "For which film did Mohammad Mohsin win the state award for best director?",
+"a": "Phula Chandana (1982)"
+},
+{
+"id": "odisha-16-090",
+"q": "Name some films Mohammad Mohsin acted in.",
+"a": "Naga Phasa, Maa O Mamata, Danda Balunga, Sahari Bagha, Mamata Ra Dori, Laxmi Pratima"
+},
+{
+"id": "odisha-16-091",
+"q": "Which Odisha-born pioneer founded Bombay Talkies, and with whom?",
+"a": "Himanshu Rai, with Devika Rani, in 1934"
+},
+{
+"id": "odisha-16-092",
+"q": "When and where was Himanshu Rai born?",
+"a": "1892, Cuttack (died 16 May 1940)"
+},
+{
+"id": "odisha-16-093",
+"q": "Name some films linked with Himanshu Rai.",
+"a": "Goddess, The Light of Asia, Shiraz, A Throw of Dice, Karma"
+},
+{
+"id": "odisha-16-094",
+"q": "When was Prashanta Nanda born, and what was his debut film?",
+"a": "2 May 1947; Nua Bou (1962)"
+},
+{
+"id": "odisha-16-095",
+"q": "Which Hindi film did Prashanta Nanda act in and direct?",
+"a": "Naiyya (1979)"
+},
+{
+"id": "odisha-16-096",
+"q": "Which Odia actor won National Awards three times?",
+"a": "Prashanta Nanda, for Nua Bou, Matira Manisha and Adina Megha"
+},
+{
+"id": "odisha-16-097",
+"q": "When and where was Bijay Mohanty born?",
+"a": "8 April 1950, Mayurbhanj"
+},
+{
+"id": "odisha-16-098",
+"q": "How many times did Bijay Mohanty win the state award for best actor, as per the book?",
+"a": "Six (Arati, Mamata Mage Mula, Ei Ama Sansara, Ama Ghara Ama Sansara, Bhisma Pratigya, Bhai Hela Bhagari)\n(He died in 2020. Not in the book)"
+},
+{
+"id": "odisha-16-099",
+"q": "Where was Sriram Panda born?",
+"a": "Nabarangpur district (1954)"
+},
+{
+"id": "odisha-16-100",
+"q": "In which film did Sriram Panda start his career?",
+"a": "Dharitri (1972), produced by Dhira Biswal, directed by Nitai Palit"
+},
+{
+"id": "odisha-16-101",
+"q": "Which film did Sriram Panda write, direct and produce?",
+"a": "Kurukshetra (1988)"
+},
+{
+"id": "odisha-16-102",
+"q": "Which actor's first film was the art film \"School Master\"?",
+"a": "Mihir Das (born 1966, Mayurbhanj)"
+},
+{
+"id": "odisha-16-103",
+"q": "For which films did Mihir Das win best actor?",
+"a": "Laxmi Pratima (1998) and Pheria Mo Suna Bhauni (2005)"
+},
+{
+"id": "odisha-16-104",
+"q": "Who is called \"Bhaijaan\" and \"Megastar of Ollywood\"?",
+"a": "Anubhav Mohanty"
+},
+{
+"id": "odisha-16-105",
+"q": "What was Anubhav Mohanty's debut film, and his Bengali debut?",
+"a": "I Love You (2004); Saathi Amaar"
+},
+{
+"id": "odisha-16-106",
+"q": "What production house did Anubhav Mohanty set up?",
+"a": "Vishnupriyaa Arts & Graphics (2012)"
+},
+{
+"id": "odisha-16-107",
+"q": "Which actor owns Ratna Films and debuted in \"Prema Rutu Asilare\"?",
+"a": "Arindam Roy (born 1984, Cuttack)"
+},
+{
+"id": "odisha-16-108",
+"q": "For which film did Babushan Mohanty win the state best actor award?",
+"a": "Prema Adhei Akhyara (2011)"
+},
+{
+"id": "odisha-16-109",
+"q": "Which actor from Burla debuted with \"Pagala Premi\"?",
+"a": "Sabyasachi Mishra (also in Telugu films)"
+},
+{
+"id": "odisha-16-110",
+"q": "Which actor's second state award came for \"Emiti Bi Prema Hue\"?",
+"a": "Sabyasachi Mishra"
+},
+{
+"id": "odisha-16-111",
+"q": "Which villain actor from Jagatsinghpur got the Jayadev Puraskar?",
+"a": "Dukhiram Swain (died 1995)"
+},
+{
+"id": "odisha-16-112",
+"q": "Which Nayagarh-born actor is known for \"I Am Kalam\" and \"Shor in the City\"?",
+"a": "Pitobash Tripathy (National Bal Shree winner at 12)"
+},
+{
+"id": "odisha-16-113",
+"q": "Which Sundargarh-born actor made \"Gangpur Warrior\"?",
+"a": "Subham Ku Naik"
+},
+{
+"id": "odisha-16-114",
+"q": "Which veteran actress, famous for mother roles, debuted in \"Jajabara\"?",
+"a": "Anita Das (1951–2018; three state awards)"
+},
+{
+"id": "odisha-16-115",
+"q": "Which actress-director won the National Award for best director for \"Tara\"?",
+"a": "Bijaya (Dolly) Jena, as per the book"
+},
+{
+"id": "odisha-16-116",
+"q": "Which actress served on the FTII governing council (1992–95)?",
+"a": "Bijaya Jena"
+},
+{
+"id": "odisha-16-117",
+"q": "Which Puri-born actress worked in Odia and Bengali films, starting with \"Sesha Shrabana\"?",
+"a": "Mahasweta Ray (born 1962)"
+},
+{
+"id": "odisha-16-118",
+"q": "Which Bhubaneswar-born actress won the ETV Priya Odia 2009 award?",
+"a": "Aparajita Mohanty"
+},
+{
+"id": "odisha-16-119",
+"q": "Which actress began in the serial \"Ambar Dhara\" and acted in \"Murder 2\"?",
+"a": "Sulagna Panigrahi (born 1989, Berhampur)"
+},
+{
+"id": "odisha-16-120",
+"q": "Which actress won the first season of \"Kie Heba Mo Heroine\"?",
+"a": "Elina Samantaray"
+},
+{
+"id": "odisha-16-121",
+"q": "Which Kendrapara-born actress debuted in Hindi with the film \"W\"?",
+"a": "Leslie Tripathy"
+},
+{
+"id": "odisha-16-122",
+"q": "Who is called the father of Odia cinema, and when was he born?",
+"a": "Mohan Sundar Deb Goswami, born 8 August 1892, Puri"
+},
+{
+"id": "odisha-16-123",
+"q": "Which award is given in Mohan Sundar Deb Goswami's memory?",
+"a": "The Mohan Sundar Deb Goswami Award"
+},
+{
+"id": "odisha-16-124",
+"q": "When did Mohan Sundar Deb Goswami die, as per the book?",
+"a": "11 January 1948\n(The book also lists him making films from 1988 to 2009, which cannot be right.)"
+},
+{
+"id": "odisha-16-125",
+"q": "Which director's first film \"Bhukha\" won the jury award at the Gijon festival?",
+"a": "Sabyasachi Mohapatra (born 1950, Subarnapur; Mohapatra Movie Magic)"
+},
+{
+"id": "odisha-16-126",
+"q": "Which director's first film was \"Ahalya\", from a story by Laxmipriya Acharya?",
+"a": "Bijoy Ketan Mishra"
+},
+{
+"id": "odisha-16-127",
+"q": "Which Ganjam-born director made \"Bheegi Palkein\" and \"Billoo Baadshaah\"?",
+"a": "Sisir Mishra"
+},
+{
+"id": "odisha-16-128",
+"q": "Which director of Odia hits like \"Sindura Bindu\", \"Suna Sansara\" and \"Sabata Maa\" got the Padma Shri in 2018, as per the book?",
+"a": "Sisir Mishra"
+},
+{
+"id": "odisha-16-129",
+"q": "When were the Odisha State Film Awards started, and by whom?",
+"a": "1968, by the state Department of Culture"
+},
+{
+"id": "odisha-16-130",
+"q": "Who won the first Odisha State Film Awards, given in 1973?",
+"a": "Best film: Adina Megha\nBest director: Nitai Palit (Bandhan)\nBest actor: Samuel Sahu\nBest actress: Jharana Das"
+},
+{
+"id": "odisha-16-131",
+"q": "Which films won the state award for best film, 2013–2016?",
+"a": "Sala Budha (2013), Krantidhara (2014), Kehi Nuhen Kahara (2015), Chini (2016)"
+},
+{
+"id": "odisha-16-132",
+"q": "Who won the state best actor award, 2012–2016?",
+"a": "Sabyasachi Mishra (2012), Atal Bihari Panda (2013, 2014), Soumya Ranjan Das (2015), Samaresh Routray (2016)"
+},
+{
+"id": "odisha-16-133",
+"q": "Who won the state best actress award, 2012–2016?",
+"a": "Barsha Priyadarshini (2012), Archita Sahu (2013), Gargi Mohanty (2014), Barsha Nayak (2015), Sangita Mohapatra (2016)"
+},
+{
+"id": "odisha-16-134",
+"q": "What is the Jayadev Award?",
+"a": "A state award for outstanding lifetime contribution to Odia cinema"
+},
+{
+"id": "odisha-16-135",
+"q": "Who got the first Jayadev Award, and when?",
+"a": "Dhira Biswal, actor and producer, 1980"
+},
+{
+"id": "odisha-16-136",
+"q": "Who won the Jayadev Award, 2012–2016?",
+"a": "Raju Mishra (2012), Sarada Prasanna Nayak (2013), Bijay Mohanty (2014), Ashok Swain (2015), Pranab Patnaik (2016)"
+},
+{
+"id": "odisha-16-137",
+"q": "Which film got the first National Award for best Odia feature film, and when?",
+"a": "Sri Lokenath, 1961 (President's Silver Medal)"
+},
+{
+"id": "odisha-16-138",
+"q": "Which films won the National Award for best Odia film in 2014, 2015 and 2017?",
+"a": "Aadim Vichar (2014), Pahada Ra Luha (2015), Hello Arsi (2017)"
+},
+{
+"id": "odisha-16-139",
+"q": "Match each paper with its start year: Samaja, Sakala, Pragativadi, Kalinga Bharati.",
+"a": "Samaja: 1919\nSakala: 1983\nPragativadi: 1985\nKalinga Bharati: 1989"
+},
+{
+"id": "odisha-16-140",
+"q": "Match each paper with its language: Kalinga Bharati, The Utkal Mail, Hiranchal, The Kalinga Chronicle.",
+"a": "Kalinga Bharati: Hindi\nThe Utkal Mail: Odia and Hindi\nHiranchal: Odia\nThe Kalinga Chronicle: English"
+},
+{
+"id": "odisha-16-141",
+"q": "Match each magazine with its place: Bigyan Jyoti, Go Karnika, Manorama, Chitralipi.",
+"a": "Bigyan Jyoti: Cuttack\nGo Karnika: Jaraka\nManorama: Bhubaneswar\nChitralipi: Balasore"
+},
+{
+"id": "odisha-16-142",
+"q": "Match each \"first\" Odia film: first film, first colour film, first CinemaScope, first 70 mm.",
+"a": "First film: Sita Bibaha (1936)\nFirst colour: Gapa Hele Bi Sata (1976)\nFirst CinemaScope: Hisab Nikas (1982)\nFirst 70 mm: Swapna Sagar (1983)"
+},
+{
+"id": "odisha-16-143",
+"q": "Odd one out: Postal divisions of the Sambalpur region: Balangir, Dhenkanal, Keonjhar, Koraput.",
+"a": "Koraput (Berhampur region)"
+},
+{
+"id": "odisha-16-144",
+"q": "Odd one out: Papers started before 1947: Utkal Deepika, Asha, Samaja, Dharitri.",
+"a": "Dharitri (1974)"
+},
+{
+"id": "odisha-16-145",
+"q": "Odd one out: Children's magazines: Nandan Kanan, Suna Bhauni, Kunikatha, Rock Pebbles.",
+"a": "Rock Pebbles (English literary magazine)"
+},
+{
+"id": "odisha-16-146",
+"q": "True or false: Utkal Deepika came out on 4 August 1866, and New Orissa was the first English daily.",
+"a": "Both true"
+}
+]
+}
