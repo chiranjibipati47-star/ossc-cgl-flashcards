@@ -55,6 +55,7 @@ const ic=(n,cls='i')=>`<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true
 let subjects=[],decks=[],deckMap={},cardMap={};
 let P={prog:{},meta:{settings:{newPerDay:10,newTotal:40,goal:50,exam:'',st:0},log:{},nw:{},bm:{},qz:[]},ver:0,syncedVer:0};
 try{const j=JSON.parse(localStorage.getItem(LKEY)||'null');if(j&&j.prog){P.prog=j.prog;P.meta=Object.assign(P.meta,j.meta||{});P.meta.settings=Object.assign({newPerDay:10,newTotal:40,goal:50,exam:'',st:0},P.meta.settings||{});P.meta.bm=P.meta.bm||{};P.meta.qz=P.meta.qz||[];P.ver=j.ver||0;P.syncedVer=j.syncedVer||0}}catch(e){}
+P.meta.day=P.meta.day||{};P.meta.hr=Array.isArray(P.meta.hr)&&P.meta.hr.length===24?P.meta.hr:Array(24).fill(0);
 const saveLocal=()=>{try{localStorage.setItem(LKEY,JSON.stringify(P))}catch(e){}};
 
 /* ---------- dates (day rolls over at 4 AM, like Anki) ---------- */
@@ -256,15 +257,92 @@ function renderSearch(){
 }
 
 /* ---------- progress ---------- */
+/* ---------- detailed stats ---------- */
+let statR=30,calM=0;
+const RANGES=[[7,'Week'],[30,'Month'],[90,'3 months'],[365,'Year']];
+const fmtMs=ms=>{const m=Math.round(ms/60000);return m<60?m+' min':Math.floor(m/60)+' h '+(m%60)+' min'};
+function cols(vals,labels,o={}){ // vals: array of numbers or arrays (stacked)
+ const tot=vals.map(v=>Array.isArray(v)?v.reduce((a,b)=>a+b,0):v),mx=Math.max(1,...tot),n=vals.length,every=Math.ceil(n/7);
+ const C=o.colors||['var(--lime2)'];
+ return `<div class="cols ${n>40?'thin':''}">${vals.map((v,i)=>{const arr=Array.isArray(v)?v:[v];return `<div class="c" title="${esc(labels[i])}: ${tot[i]}${o.unit||''}"><div class="t">${arr.map((x,j)=>x?`<i style="height:${x/mx*100}%;background:${C[j%C.length]}"></i>`:'').join('')}</div><span>${i%every===0||i===n-1?esc(o.short?o.short[i]:labels[i]):''}</span></div>`}).join('')}</div>`;
+}
+const legend=(items)=>`<div class="legend">${items.map(([c,n])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>`;
+function statsDetail(){
+ const R=statR,t=dayStart(),days=[];for(let i=R-1;i>=0;i--){const d=addDays(t,-i);days.push([d,dayKey(d)])}
+ const lab=d=>new Date(d).toLocaleDateString(undefined,{day:'numeric',month:'short'});
+ const sh=d=>R<=7?new Date(d).toLocaleDateString(undefined,{weekday:'short'}):String(new Date(d).getDate());
+ let n=0,ms=0,g=[0,0,0,0],rv=0,rf=0,act=0,nw=0,lr=0;const per=[],tim=[];
+ for(const [d,k] of days){const D=P.meta.day[k],l=P.meta.log[k]||0;
+  if(D){n+=D.n;ms+=D.ms;D.g.forEach((x,i)=>g[i]+=x);rv+=D.rv;rf+=D.rf;nw+=D.nw;lr+=D.lr;per.push([D.nw,D.lr,D.rv,Math.max(0,l-D.n)]);tim.push(Math.round(D.ms/60000))}
+  else{n+=l;per.push([0,0,0,l]);tim.push(0)}
+  if(l)act++}
+ const gt=g.reduce((a,b)=>a+b,0),ret=rv?Math.round((rv-rf)/rv*100):null;
+ // card types, intervals, ease, forecast, hardest
+ let cN=0,cL=0,cY=0,cM=0,cR=0;const ivB=[0,0,0,0,0,0,0],ivL=['1 day','2–3 d','4–7 d','1–2 wk','2–4 wk','1–3 mo','3 mo+'],eB=[0,0,0,0,0,0],eL=['130%','131–170','171–210','211–250','251–290','290%+'];
+ const F=30,fc=Array(F).fill(0);let overdue=0;const hard=[];let sumIv=0,nIv=0,sumE=0;
+ const end0=addDays(t,1);
+ for(const d of decks)for(const c of d.cards){const st=(P.prog[d.id]||{})[c.id];
+  if(!st||!st.s){if(!d.extra)cN++;continue}
+  if(st.s===1)cL++;else if(st.s===3)cR++;else if(st.i>=21)cM++;else cY++;
+  if(st.s===2){const i=st.i;ivB[i<=1?0:i<=3?1:i<=7?2:i<=14?3:i<=28?4:i<=90?5:6]++;sumIv+=i;nIv++;
+   const e=Math.round(st.e*100);eB[e<=130?0:e<=170?1:e<=210?2:e<=250?3:e<=290?4:5]++;sumE+=st.e;
+   if(st.d<end0)overdue++;else{const k=Math.floor((st.d-end0)/DAY);if(k<F)fc[k]++}}
+  if(st.l)hard.push([st.l,c,d])}
+ hard.sort((a,b)=>b[0]-a[0]);
+ const totC=cN+cL+cY+cM+cR||1,pc=x=>x/totC*100;
+ const p1=pc(cN),p2=p1+pc(cL+cR),p3=p2+pc(cY);
+ const best=(()=>{let b=0,c=0;const ks=Object.keys(P.meta.log).filter(k=>P.meta.log[k]).sort();let prev=null;for(const k of ks){const d=new Date(k+'T12:00:00');c=prev&&(d-prev)/DAY<1.5?c+1:1;b=Math.max(b,c);prev=d}return b})();
+ const allDays=Object.values(P.meta.log).filter(Boolean).length,allN=Object.values(P.meta.log).reduce((a,b)=>a+(+b||0),0);
+ const hr=P.meta.hr,hmx=Math.max(1,...hr),bh=hr.indexOf(Math.max(...hr));
+ // projection for core new cards
+ const avgNew=(()=>{let s=0;for(let i=0;i<14;i++){const D=P.meta.day[dayKey(addDays(t,-i))];if(D)s+=D.nw}return s/14})();
+ const de=daysToExam();
+ const fd=addDays(end0,0);
+ return `<div class="sec"><h3>Detailed stats</h3></div>
+ <div class="seg" role="group" aria-label="Time range">${RANGES.map(([r,nm])=>`<button type="button" data-range="${r}" aria-pressed="${r===R}">${nm}</button>`).join('')}</div>
+ <div class="grid2" style="margin-top:12px">
+  <div class="mini"><div class="h">Cards studied<span style="color:var(--green)">${ic('cards')}</span></div><b>${n}</b><small class="note">${act} of ${R} days · ${act?Math.round(n/act):0} a day</small></div>
+  <div class="mini"><div class="h">Time studied<span style="color:var(--orange)">${ic('clock')}</span></div><b style="font-size:24px">${fmtMs(ms)}</b><small class="note">${gt?((ms/gt)/1000).toFixed(1)+' s a card':'Counting from today'}</small></div>
+  <div class="mini"><div class="h">Retention<span style="color:var(--lav)">${ic('target')}</span></div><b>${ret==null?'–':ret+'%'}</b><small class="note">Reviews you remembered</small></div>
+  <div class="mini"><div class="h">Correct answers<span style="color:var(--green)">${ic('check')}</span></div><b>${gt?Math.round((gt-g[0])/gt*100)+'%':'–'}</b><small class="note">Hard, Good or Easy</small></div>
+ </div>
+ <div class="card" style="margin-top:14px"><h3 class="ch">Reviews per day</h3><p class="note sub">New, learning and review cards you answered</p>
+  ${cols(per,days.map(x=>lab(x[0])),{short:days.map(x=>sh(x[0])),colors:['var(--blue)','var(--orange)','var(--lime2)','var(--line)']})}
+  ${legend([['var(--blue)','New '+nw],['var(--orange)','Learning '+lr],['var(--lime2)','Review '+rv]])}</div>
+ <div class="card"><h3 class="ch">Time per day</h3><p class="note sub">Minutes spent on cards. Total ${fmtMs(ms)}, about ${act?Math.round(ms/60000/act):0} min on days you studied</p>
+  ${cols(tim,days.map(x=>lab(x[0])),{short:days.map(x=>sh(x[0])),colors:['var(--orange)'],unit:' min'})}</div>
+ <div class="card"><h3 class="ch">Answer buttons</h3><p class="note sub">${gt} answers in this period</p>
+  <div class="stack">${g.map((x,i)=>x?`<i style="width:${x/gt*100}%;background:${['var(--red)','var(--orange)','var(--lime2)','var(--lav)'][i]}"></i>`:'').join('')||'<i style="width:100%;background:var(--soft)"></i>'}</div>
+  <div class="kv4">${['Again','Hard','Good','Easy'].map((nm,i)=>`<div><b style="color:${['var(--red)','var(--orange)','var(--green)','var(--lav)'][i]}">${gt?Math.round(g[i]/gt*100):0}%</b><span>${nm} · ${g[i]}</span></div>`).join('')}</div></div>
+ <div class="card"><h3 class="ch">Coming up</h3><p class="note sub">Reviews due in the next 30 days. ${overdue} due today${fc[0]?', '+fc[0]+' tomorrow':''}</p>
+  ${cols(fc,fc.map((_,i)=>lab(addDays(fd,i))),{short:fc.map((_,i)=>String(new Date(addDays(fd,i)).getDate())),colors:['var(--orange)']})}
+  <p class="note" style="margin:6px 0 0">Next 7 days: <b>${fc.slice(0,7).reduce((a,b)=>a+b,0)}</b> · Next 30 days: <b>${fc.reduce((a,b)=>a+b,0)}</b></p></div>
+ <div class="card"><h3 class="ch">Card types</h3><div class="row" style="gap:18px;flex-wrap:nowrap;margin-top:8px">
+  <div class="donut" style="background:conic-gradient(var(--blue) 0 ${p1}%,var(--orange) 0 ${p2}%,var(--lime) 0 ${p3}%,var(--olive) 0 100%)"><div><b>${totC-cN}</b><small>started</small></div></div>
+  <div class="kv" style="flex:1;font-size:14px"><span><i class="dot" style="background:var(--blue)"></i>New (main decks)</span><b>${cN}</b><span><i class="dot" style="background:var(--orange)"></i>Learning</span><b>${cL+cR}</b><span><i class="dot" style="background:var(--lime)"></i>Young (&lt;21 d)</span><b>${cY}</b><span><i class="dot" style="background:var(--olive)"></i>Mature (21 d+)</span><b>${cM}</b></div></div></div>
+ <div class="card"><h3 class="ch">Review intervals</h3><p class="note sub">How long until cards come back. Average ${nIv?Math.round(sumIv/nIv)+' days':'–'}</p>${cols(ivB,ivL,{colors:['var(--lime2)']})}</div>
+ <div class="card"><h3 class="ch">Card ease</h3><p class="note sub">Higher ease means a card comes back less often. Average ${nIv?Math.round(sumE/nIv*100)+'%':'–'}</p>${cols(eB,eL,{colors:['var(--lav)']})}</div>
+ <div class="card"><h3 class="ch">Best time of day</h3><p class="note sub">${hr.some(x=>x)?'You study most around '+new Date(2000,0,1,bh).toLocaleTimeString(undefined,{hour:'numeric'}):'Counting from today'}</p>
+  ${cols(hr,hr.map((_,h)=>new Date(2000,0,1,h).toLocaleTimeString(undefined,{hour:'numeric'})),{short:hr.map((_,h)=>String(h)),colors:['var(--orange)']})}</div>
+ <div class="grid2"><div class="mini"><div class="h">Current streak<span style="color:var(--orange)">${ic('flame')}</span></div><b>${streak()}<small>days</small></b></div>
+  <div class="mini"><div class="h">Longest streak<span style="color:var(--green)">${ic('trophy')}</span></div><b>${best}<small>days</small></b></div>
+  <div class="mini"><div class="h">Days studied<span style="color:var(--lav)">${ic('calendar')}</span></div><b>${allDays}</b><small class="note">All time</small></div>
+  <div class="mini"><div class="h">Total answers<span style="color:var(--green)">${ic('check2')}</span></div><b>${allN}</b><small class="note">All time</small></div></div>
+ <div class="card" style="margin-top:14px"><h3 class="ch">Exam outlook</h3><div class="kv" style="margin-top:8px;font-size:14px">
+  <span>New cards left (main decks)</span><b>${cN}</b><span>New cards a day (last 2 weeks)</span><b>${avgNew.toFixed(1)}</b>
+  <span>Days to start them all</span><b>${avgNew>0?Math.ceil(cN/avgNew):'–'}</b>${de!=null?`<span>Days to your exam</span><b>${de}</b>`:''}</div>
+  ${de!=null&&avgNew>0?`<p class="note" style="margin:8px 0 0">${Math.ceil(cN/avgNew)<=de?'At this pace you will see every main card before the exam.':'At this pace you will not finish before the exam. Try about '+Math.ceil(cN/Math.max(1,de))+' new cards a day.'}</p>`:''}</div>
+ <div class="card"><h3 class="ch">Hardest cards</h3><p class="note sub">Cards you forgot most often</p>${hard.length?`<div class="list">${hard.slice(0,8).map(([l,c,d])=>`<div class="it"><div class="q">${fmt(c.q.split('\n')[0])}</div><div class="a">${c.a?fmt(c.a):'Picture answer'}</div><small>${esc(d.name)} · forgot ${l}×</small></div>`).join('')}</div>`:'<p class="note">None yet. Cards you press Again on will show here.</p>'}</div>`;
+}
 function vProgress(){
  setTitle('Progress',false,'Your revision insights');
  const S=stats(),goal=P.meta.settings.goal||50,t=dayStart(),rec=recDecks();
  const bars=Object.entries(S.fs).filter(([,v])=>v[2]);
  const due7=[];for(let i=1;i<=7;i++){const a=addDays(t,i),b=addDays(t,i+1);let n=0;for(const d of decks)for(const c of d.cards){const st=(P.prog[d.id]||{})[c.id];if(st&&st.s===2&&st.d>=a&&st.d<b)n++}due7.push([a,n])}
  const mx7=Math.max(1,...due7.map(x=>x[1]));
- const now=new Date(t),first=new Date(now.getFullYear(),now.getMonth(),1),dim=new Date(now.getFullYear(),now.getMonth()+1,0).getDate(),pad=(first.getDay()+6)%7;
+ const today=new Date(t),now=new Date(today.getFullYear(),today.getMonth()+calM,1),first=new Date(now.getFullYear(),now.getMonth(),1),dim=new Date(now.getFullYear(),now.getMonth()+1,0).getDate(),pad=(first.getDay()+6)%7;let mdays=0,mn=0;
  let cal='';for(let i=0;i<pad;i++)cal+='<i class="x"></i>';
- for(let d=1;d<=dim;d++){const k=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),n=P.meta.log[k]||0;cal+=`<i class="${n?(n>=goal?'l3':n>=goal/2?'l2':'l1'):''} ${d===now.getDate()?'td':''}" title="${n} cards">${d}</i>`}
+ for(let d=1;d<=dim;d++){const k=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),n=P.meta.log[k]||0;if(n){mdays++;mn+=n}cal+=`<i class="${n?(n>=goal?'l3':n>=goal/2?'l2':'l1'):''} ${calM===0&&d===today.getDate()?'td':''}" title="${n} cards">${d}</i>`}
  const wsum=S.week.reduce((a,w)=>a+w[1],0);
  return `<div class="card"><h3 style="font-size:17px;font-weight:700">Cards revised this week</h3>
  <div class="big" style="margin-top:6px"><b>${wsum}</b><span>cards</span><em>Target: <b>${goal*7}</b></em></div>
@@ -272,11 +350,11 @@ function vProgress(){
  ${metricTiles(S)}
  <div class="grid2" style="margin-top:14px"><div class="mini"><div class="h">Weak areas<span style="color:var(--red)">${ic('target')}</span></div><ul class="weak note" style="padding-left:18px;margin:0">${S.lapsed.length?S.lapsed.slice(0,4).map(([d,l])=>`<li>${esc(d.name)} (forgot ${l}×)</li>`).join(''):'<li>None yet. Cards you forget will show here.</li>'}</ul></div>
  <div class="mini"><div class="h">Your cards<span style="color:var(--green)">${ic('cards')}</span></div><div class="kv" style="font-size:14px"><span>Started</span><b>${S.seen}/${S.total}</b><span>Learning</span><b>${S.young}</b><span>Mature</span><b>${S.mature}</b><span>Streak</span><b>${streak()}d</b></div></div></div>
- <div class="card" style="margin-top:14px"><div class="calh"><h3>Revision calendar</h3><span class="chip">${esc(now.toLocaleDateString(undefined,{month:'short',year:'numeric'}))}</span></div>
+ <div class="card" style="margin-top:14px"><div class="calh"><h3>Revision calendar</h3><div class="row" style="gap:6px"><button class="rb o sm" data-cal="-1" type="button" aria-label="Previous month">${ic('back')}</button><span class="chip">${esc(now.toLocaleDateString(undefined,{month:'short',year:'numeric'}))}</span><button class="rb o sm" data-cal="1" type="button" aria-label="Next month" ${calM>=0?'disabled':''}>${ic('chev')}</button></div></div><p class="note" style="margin:4px 0 0">${mdays} days studied · ${mn} cards this month</p>
  <div class="month">${['M','T','W','T','F','S','S'].map(x=>`<span>${x}</span>`).join('')}${cal}</div>
  <div class="legend"><span><i style="background:#e4f5c4"></i>Some</span><span><i style="background:var(--lime)"></i>Half goal</span><span><i style="background:var(--lime2)"></i>Goal met</span></div></div>
  <div class="card"><h3 style="font-size:17px;font-weight:700;margin-bottom:4px">Progress by subject <span class="note">(cards started)</span></h3>${bars.map(([s,[m,sn,n]])=>`<div class="hbar"><span>${esc(subjOf(s).name)}</span><div class="tr"><i style="width:${sn/n*100}%"></i></div><b>${Math.round(sn/n*100)}%</b></div>`).join('')}</div>
- <div class="card"><h3 style="font-size:17px;font-weight:700;margin-bottom:4px">Coming up <span class="note">(reviews due, next 7 days)</span></h3>${due7.map(([d,n])=>`<div class="hbar"><span>${new Date(d).toLocaleDateString(undefined,{weekday:'short',day:'numeric'})}</span><div class="tr"><i style="width:${n/mx7*100}%;background:var(--orange)"></i></div><b>${n}</b></div>`).join('')}</div>
+ ${statsDetail()}
  ${rec.length?`<div class="sec"><h3>Recommended decks</h3></div><div class="group">${rec.map(([d,c])=>`<button class="li" data-study="${esc(d.id)}" type="button"><span class="ic">${ic('book')}</span><span class="tx"><b>${esc(d.name)}</b></span><span class="chip y">${c.l+c.d} due</span>${ic('chev','i chev')}</button>`).join('')}</div>`:''}
  <button class="wtile" data-go="settings" type="button">${ic('gear')}<div><b>Settings, sync and backup</b><small>Daily goal, exam date, GitHub sync, backup file</small></div>${ic('chev')}</button>
  <button class="wtile o" data-read="__search" type="button">${ic('list')}<div><b>Search all cards</b><small>Find any fact in your decks</small></div>${ic('chev')}</button>`;
@@ -296,7 +374,7 @@ function vSettings(){
  <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Backup file</h3><p class="note" style="margin-top:0">An extra copy of your progress, saved to Files or iCloud Drive.</p>
   <div class="row"><button class="btn" id="exp" type="button">Save backup</button><button class="btn" id="copy" type="button">Copy backup</button><label class="btn" style="display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;margin:0;cursor:pointer">Restore from file<input id="imp" type="file" accept=".json,application/json,text/plain" class="hidden"></label></div>
   <details style="margin-top:12px"><summary>Paste a backup instead</summary><textarea id="paste" rows="4" style="margin-top:8px"></textarea><button class="btn" id="pasteGo" type="button" style="margin-top:8px">Restore pasted backup</button></details></div>
- <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 4.</p></div>`;
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 5.</p></div>`;
 }
 
 /* ---------- study screen ---------- */
@@ -309,7 +387,7 @@ function startStudy(ids,title,only){
 function endStudy(){Q=null;$('#study').classList.add('hidden');render();if(changed())syncSoon(0)}
 function sprog(){const n=Q.count,t=Math.max(Q.total,n);$('#sprog').innerHTML=`<div class="bar"><b style="width:${t?n/t*100:0}%"></b></div><span>${n} / ${t}</span><span class="cnt" style="font-size:13px"><span class="n">${Q.N.length}</span><span class="l">${Q.L.filter(c=>stOf(c).d<=Date.now()+20*MIN).length}</span><span class="d">${Q.R.length}</span></span>`}
 function next(){
- Q.cur=pick();Q.shown=false;sprog();$('#undo').disabled=!Q.undo;
+ Q.cur=pick();Q.shown=false;Q.at=Date.now();sprog();$('#undo').disabled=!Q.undo;
  if(!Q.cur){
   const now=Date.now(),later=Q.L.map(stOf).filter(Boolean).sort((a,b)=>a.d-b.d)[0];
   $('#face').innerHTML=`<div class="done"><span class="chip">${ic('check2')}Session complete</span><h2>Done for now</h2><p>${esc(String(P.meta.log[dayKey()]||0))} cards reviewed today.</p>${later?`<p class="note">${Q.L.length} learning ${Q.L.length===1?'card comes':'cards come'} back in about ${Math.max(1,Math.round((later.d-now)/MIN))} min.</p>`:''}</div>`;
@@ -338,9 +416,12 @@ function answer(g){
  const cid=Q.cur,{deck}=cardMap[cid],now=Date.now(),prev=stOf(cid);
  const wasNew=!prev||prev.s===0;
  const ns=schedule(prev,g,now,false);
- Q.undo={cid,prev,wasNew,L:[...Q.L],R:[...Q.R],N:[...Q.N],count:Q.count};
+ Q.undo={rec:null,cid,prev,wasNew,L:[...Q.L],R:[...Q.R],N:[...Q.N],count:Q.count};
  (P.prog[deck]||(P.prog[deck]={}))[cid]=ns;
  const k=dayKey(now);P.meta.log[k]=(P.meta.log[k]||0)+1;
+ const type=wasNew?'nw':prev.s===2?'rv':'lr',ms=Math.min(60000,Math.max(0,now-(Q.at||now))),hr=new Date(now).getHours();
+ const D=P.meta.day[k]||(P.meta.day[k]={n:0,g:[0,0,0,0],nw:0,lr:0,rv:0,rf:0,ms:0});
+ D.n++;D.g[g-1]++;D[type]++;if(type==='rv'&&g===1)D.rf++;D.ms+=ms;P.meta.hr[hr]++;Q.undo.rec={k,g,type,ms,hr};
  if(wasNew&&!Q.cram){const m=P.meta.nw[k]||(P.meta.nw[k]={});m[deck]=(m[deck]||0)+1}
  Q.R=Q.R.filter(c=>c!==cid);Q.N=Q.N.filter(c=>c!==cid);Q.L=Q.L.filter(c=>c!==cid);
  if(ns.s!==2&&ns.d<addDays(dayStart(now),1))Q.L.push(cid);
@@ -350,9 +431,10 @@ function undo(){
  if(!Q||!Q.undo)return;const u=Q.undo,{deck}=cardMap[u.cid],now=Date.now(),k=dayKey(now);
  P.prog[deck][u.cid]=u.prev?{...u.prev,t:now}:{s:0,e:2.5,i:0,r:0,l:0,k:0,t:now};
  P.meta.log[k]=Math.max(0,(P.meta.log[k]||1)-1);
+ const r=u.rec,D=r&&P.meta.day[r.k];if(D){D.n=Math.max(0,D.n-1);D.g[r.g-1]=Math.max(0,D.g[r.g-1]-1);D[r.type]=Math.max(0,D[r.type]-1);if(r.type==='rv'&&r.g===1)D.rf=Math.max(0,D.rf-1);D.ms=Math.max(0,D.ms-r.ms);P.meta.hr[r.hr]=Math.max(0,P.meta.hr[r.hr]-1)}
  if(u.wasNew&&!Q.cram&&P.meta.nw[k])P.meta.nw[k][deck]=Math.max(0,(P.meta.nw[k][deck]||1)-1);
  Object.assign(Q,{L:u.L,R:u.R,N:u.N,count:u.count,undo:null});
- Q.cur=u.cid;Q.shown=false;sprog();$('#undo').disabled=true;renderCard();flushSoon();
+ Q.cur=u.cid;Q.shown=false;Q.at=Date.now();sprog();$('#undo').disabled=true;renderCard();flushSoon();
 }
 function toggleBm(cid){const on=!isBm(cid);P.meta.bm[cid]=[on?1:0,Date.now()];flushSoon(1500);return on}
 function say(cid){try{const {card}=cardMap[cid];speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(card.q+'. '+(card.a||''));u.lang='en-IN';u.rate=.95;speechSynthesis.speak(u)}catch(e){toast('Listening is not available on this device.')}}
@@ -379,6 +461,11 @@ function mergeIn(r){
  for(const[deck,cards]of Object.entries(P.prog))for(const cid of Object.keys(cards))if(!(r.prog&&r.prog[deck]&&r.prog[deck][cid]))newer=true;
  const m=r.meta||{};
  if(m.settings&&(m.settings.st||0)>(P.meta.settings.st||0))P.meta.settings=Object.assign({},P.meta.settings,m.settings);else if((P.meta.settings.st||0)>((m.settings||{}).st||0))newer=true;
+ for(const[k,v]of Object.entries(m.day||{})){if(!v||typeof v!=='object')continue;const l=P.meta.day[k];
+  if(!l){P.meta.day[k]=JSON.parse(JSON.stringify(v));continue}
+  if((v.n||0)>(l.n||0))P.meta.day[k]=JSON.parse(JSON.stringify(v));else if((l.n||0)>(v.n||0))newer=true}
+ for(const k of Object.keys(P.meta.day))if(!(m.day&&k in m.day))newer=true;
+ if(Array.isArray(m.hr)&&m.hr.length===24){const s1=m.hr.reduce((a,b)=>a+b,0),s2=P.meta.hr.reduce((a,b)=>a+b,0);if(s1>s2)P.meta.hr=[...m.hr];else if(s2>s1)newer=true}else if(P.meta.hr.some(x=>x))newer=true;
  for(const[k,v]of Object.entries(m.log||{}))if(typeof v==='number'){if(v>(P.meta.log[k]||0))P.meta.log[k]=v;else if(v<(P.meta.log[k]||0))newer=true}
  for(const k of Object.keys(P.meta.log))if(!(m.log&&k in m.log))newer=true;
  for(const[k,o]of Object.entries(m.nw||{})){const mine=P.meta.nw[k]||(P.meta.nw[k]={});for(const[d,v]of Object.entries(o||{}))if(typeof v==='number'&&v>(mine[d]||0))mine[d]=v}
@@ -460,6 +547,8 @@ $('#main').addEventListener('click',e=>{
  else if(ds.read){go('read',ds.read,true);if(ds.read==='__search')renderSearch()}
  else if(ds.go){go(ds.go,null,true)}
  else if(ds.tabGo){stack=[];go(ds.tabGo)}
+ else if(ds.range){statR=+ds.range;const y=scrollY;render();scrollTo(0,y)}
+ else if(ds.cal){calM=Math.min(0,calM+(+ds.cal));const y=scrollY;render();scrollTo(0,y)}
  else if(ds.act==='studyall'){startStudy(mainIds(),'All decks')}
  else if(ds.act==='studybm'){const ids=Object.keys(P.meta.bm).filter(k=>isBm(k)&&cardMap[k]);startStudy([...new Set(ids.map(c=>cardMap[c].deck))],'Bookmarked cards',ids)}
  else if(ds.act==='computer'){stack=[];go('topics');setTimeout(()=>$('#g-Computer')?.scrollIntoView({behavior:'smooth'}),50)}

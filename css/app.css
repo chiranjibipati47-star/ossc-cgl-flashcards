@@ -219,3 +219,26 @@ table.qr td:first-child{font-weight:600;width:45%}
 #toast{pointer-events:none;position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 70px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:99px;font-size:14px;font-weight:600;z-index:9;max-width:90vw;box-shadow:var(--sh)}
 @media(max-width:380px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.fcard .q{font-size:21px}.metrics{gap:8px}.mt{padding:12px 10px}.top h1{font-size:24px}}
 @media(prefers-reduced-motion:no-preference){.fcard{animation:f .18s ease-out}@keyframes f{from{opacity:.5;transform:translateY(6px)}}}
+
+/* detailed stats */
+.seg{display:flex;background:var(--card);border-radius:99px;padding:4px;gap:4px;box-shadow:var(--sh)}
+.seg button{flex:1;min-height:38px;font-size:13px;border-radius:99px;padding:0 6px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.card h3.ch{font-size:17px;font-weight:700}.card .sub{margin:2px 0 0}
+.cols{display:flex;align-items:stretch;gap:4px;height:150px;margin-top:12px}
+.cols.thin{gap:1px}
+.cols .c{flex:1;display:flex;flex-direction:column;min-width:0}
+.cols .t{flex:1;display:flex;flex-direction:column-reverse;background:var(--soft);border-radius:8px;overflow:hidden}
+.cols.thin .t{border-radius:2px}
+.cols .t i{display:block;width:100%}
+.cols span{font-size:10.5px;color:var(--mute);text-align:center;height:16px;line-height:16px;white-space:nowrap;overflow:visible}
+.stack{display:flex;height:18px;border-radius:99px;overflow:hidden;margin-top:12px;gap:2px}
+.stack i{display:block;height:100%}
+.kv4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px;text-align:center}
+.kv4 b{display:block;font-size:20px;font-weight:800}.kv4 span{font-size:12px;color:var(--mute)}
+.donut{width:116px;height:116px;border-radius:50%;display:grid;place-items:center;flex:none}
+.donut div{width:78px;height:78px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center;line-height:1.1}
+.donut b{font-size:22px;font-weight:800}.donut small{font-size:11px;color:var(--mute)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.rb.sm{width:34px;height:34px}.rb.sm svg.i{width:16px;height:16px}
+.mini small.note{font-size:12px;margin-top:-4px}
