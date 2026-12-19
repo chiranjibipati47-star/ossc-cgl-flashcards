@@ -1,0 +1,797 @@
+{
+"id": "odisha-08",
+"name": "Agriculture and Irrigation in Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-08-001",
+"q": "What kind of economy does Odisha mainly have?",
+"a": "An agrarian (farming-based) economy"
+},
+{
+"id": "odisha-08-002",
+"q": "What share of Odisha's workforce is engaged in agriculture, as per the book?",
+"a": "About 65%"
+},
+{
+"id": "odisha-08-003",
+"q": "What share of Odisha's GDP comes from agriculture, as per the book?",
+"a": "About 20% (the book also says agriculture gives 30% of the Net State Domestic Product)"
+},
+{
+"id": "odisha-08-004",
+"q": "What share of Odisha's land is cultivable (exploited for cultivation)?",
+"a": "About 40% of the geographical area"
+},
+{
+"id": "odisha-08-005",
+"q": "Which crop has the largest area under cultivation in Odisha?",
+"a": "Paddy (rice), followed by pulses, oilseeds and fibre crops"
+},
+{
+"id": "odisha-08-006",
+"q": "Which is the most important cash crop of Odisha, as per the book?",
+"a": "Jute, followed by sugarcane"
+},
+{
+"id": "odisha-08-007",
+"q": "Which are the \"new\" cash crops of Odisha?",
+"a": "Cashew nut, rubber and tea"
+},
+{
+"id": "odisha-08-008",
+"q": "What is shifting cultivation called in Sambalpur?",
+"a": "Dedhi"
+},
+{
+"id": "odisha-08-009",
+"q": "What is shifting cultivation called in Keonjhar?",
+"a": "Toila Chasa"
+},
+{
+"id": "odisha-08-010",
+"q": "What is shifting cultivation called in Ganjam?",
+"a": "Baru"
+},
+{
+"id": "odisha-08-011",
+"q": "What is shifting cultivation called in Rayagada, as per the book?",
+"a": "Haru"
+},
+{
+"id": "odisha-08-012",
+"q": "What are the three cropping seasons of Odisha?",
+"a": "Kharif, Rabi and Zaid"
+},
+{
+"id": "odisha-08-013",
+"q": "When is the Kharif season, and when are its crops harvested?",
+"a": "Sown with the monsoon (June–July); harvested in September–October"
+},
+{
+"id": "odisha-08-014",
+"q": "Name the major Kharif crops of Odisha.",
+"a": "Paddy, jowar, millets, maize, groundnut, jute, cotton, pulses"
+},
+{
+"id": "odisha-08-015",
+"q": "When is the Rabi season?",
+"a": "November to about April"
+},
+{
+"id": "odisha-08-016",
+"q": "What do Rabi crops depend on?",
+"a": "Sub-soil moisture and irrigation (there is little rain then)"
+},
+{
+"id": "odisha-08-017",
+"q": "Name the major Rabi crops of Odisha.",
+"a": "Wheat, gram and oilseeds"
+},
+{
+"id": "odisha-08-018",
+"q": "Which crop season plays the major role in Odisha's economy, as per the book?",
+"a": "Rabi (the book's answer)\n(In reality Kharif paddy covers far more area. Learn \"Rabi\" for questions from this book.)"
+},
+{
+"id": "odisha-08-019",
+"q": "Which is not a Kharif crop in Odisha: wheat, maize, groundnut, cotton?",
+"a": "Wheat (a Rabi crop)"
+},
+{
+"id": "odisha-08-020",
+"q": "What is the Zaid season?",
+"a": "A short summer season between Rabi and Kharif, for crops like moong, urad and watermelon"
+},
+{
+"id": "odisha-08-021",
+"q": "Name the important crops of Odisha.",
+"a": "Rice, pulses, oilseeds, jute, sugarcane, coconut and turmeric"
+},
+{
+"id": "odisha-08-022",
+"q": "Which districts rank second in jute production?",
+"a": "Cuttack and Balasore"
+},
+{
+"id": "odisha-08-023",
+"q": "Which district ranks high in gram production?",
+"a": "Puri"
+},
+{
+"id": "odisha-08-024",
+"q": "Which district ranks high in maize production?",
+"a": "Mayurbhanj"
+},
+{
+"id": "odisha-08-025",
+"q": "In which soil is rice mostly grown in Odisha?",
+"a": "Alluvial soil (coastal plains, river valleys, Hirakud command area)"
+},
+{
+"id": "odisha-08-026",
+"q": "Where is rice mainly grown in Odisha?",
+"a": "Cuttack, Sambalpur, Puri, Ganjam, Balasore, Koraput, Keonjhar and Kalahandi"
+},
+{
+"id": "odisha-08-027",
+"q": "What temperature does rice need?",
+"a": "Hot and humid, about 25°C and above"
+},
+{
+"id": "odisha-08-028",
+"q": "What share of India's rice does Odisha produce?",
+"a": "About 7% (the book says one-tenth)"
+},
+{
+"id": "odisha-08-029",
+"q": "Which institute released nine rice varieties in 2016–17?",
+"a": "Central Rice Research Institute (Cuttack)"
+},
+{
+"id": "odisha-08-030",
+"q": "Name some rice varieties grown in Odisha.",
+"a": "Srimati, Priya, Pradhan Dhan, Prasant, Mukul"
+},
+{
+"id": "odisha-08-031",
+"q": "Which food grains are grown in Odisha besides rice?",
+"a": "Ragi, maize, wheat, small millets and bajra"
+},
+{
+"id": "odisha-08-032",
+"q": "Which cereals of Odisha are coarse cereals?",
+"a": "All except rice and wheat: ragi, maize, small millets, bajra (hardy crops of the hills and uplands)"
+},
+{
+"id": "odisha-08-033",
+"q": "Which are the most important pulses of Odisha?",
+"a": "Gram and tur (arhar)"
+},
+{
+"id": "odisha-08-034",
+"q": "Which areas of Odisha are best for pulses?",
+"a": "Mahanadi delta, Rushikulya plains, Hirakud and Badimula regions"
+},
+{
+"id": "odisha-08-035",
+"q": "In which districts are pulses mainly grown?",
+"a": "Cuttack, Puri, Kalahandi, Dhenkanal, Balangir and Sambalpur"
+},
+{
+"id": "odisha-08-036",
+"q": "Name the main oilseeds of Odisha.",
+"a": "Sesame, groundnut, mustard, castor and linseed"
+},
+{
+"id": "odisha-08-037",
+"q": "Which oilseeds are hardy crops grown on poor land?",
+"a": "Groundnut and castor"
+},
+{
+"id": "odisha-08-038",
+"q": "Which district leads in mustard, and which in groundnut?",
+"a": "Balasore leads in mustard; Cuttack in groundnut"
+},
+{
+"id": "odisha-08-039",
+"q": "In which districts is oil palm grown?",
+"a": "Gajapati, Rayagada, Dhenkanal and Sundargarh"
+},
+{
+"id": "odisha-08-040",
+"q": "What is Odisha's rank in jute production?",
+"a": "4th, after West Bengal, Bihar and Assam (as per the book)"
+},
+{
+"id": "odisha-08-041",
+"q": "Which crop competes with jute for the same land and climate?",
+"a": "Rice"
+},
+{
+"id": "odisha-08-042",
+"q": "What conditions does jute need?",
+"a": "Kharif crop; 30–40°C, 70–90% humidity and 150–200 cm rain; grown in Cuttack, Balasore and Puri"
+},
+{
+"id": "odisha-08-043",
+"q": "True or false: Jute covers the largest area of any crop in Odisha.",
+"a": "False. Paddy covers the largest area. (The book's jute section says jute has the most area, which contradicts its own earlier line.)"
+},
+{
+"id": "odisha-08-044",
+"q": "Where is cotton grown in Odisha?",
+"a": "Koraput, Balangir and Kalahandi"
+},
+{
+"id": "odisha-08-045",
+"q": "Which is the second most important cash crop of Odisha?",
+"a": "Sugarcane"
+},
+{
+"id": "odisha-08-046",
+"q": "What is Odisha's rank in sugarcane production, as per the book?",
+"a": "8th"
+},
+{
+"id": "odisha-08-047",
+"q": "Where is sugarcane mainly grown in Odisha?",
+"a": "Cuttack, Sambalpur, Balangir, Kalahandi and Puri"
+},
+{
+"id": "odisha-08-048",
+"q": "What conditions does sugarcane need?",
+"a": "20–28°C, about 150 cm rain, well-irrigated land"
+},
+{
+"id": "odisha-08-049",
+"q": "Where is cashew grown in Odisha?",
+"a": "Low lateritic plateaus at the foot of the Eastern Ghats: Jeypore (Koraput), Berhampur area, Kandhamal"
+},
+{
+"id": "odisha-08-050",
+"q": "What is Odisha's rank in cashew production?",
+"a": "3rd"
+},
+{
+"id": "odisha-08-051",
+"q": "Which board looks after cashew development in Odisha?",
+"a": "Cashew Plantation Board (and the Odisha State Cashew Development Corporation, 1979)"
+},
+{
+"id": "odisha-08-052",
+"q": "Where is tea grown in Odisha, and what does it need?",
+"a": "Eastern Ghats, Phulbani and Koraput hills; loamy well-drained soil, 25–32°C, 150–350 cm rain"
+},
+{
+"id": "odisha-08-053",
+"q": "Where is coffee grown in Odisha?",
+"a": "Forest lands of the Eastern Ghats: Koraput, Kalahandi, Malkangiri, Rayagada, and Udayagiri–Balliguda (Kandhamal)"
+},
+{
+"id": "odisha-08-054",
+"q": "Why has the Rubber Board planted rubber in Odisha?",
+"a": "To protect the degraded hill slopes of the Eastern Ghats (Odisha is a non-traditional rubber area)"
+},
+{
+"id": "odisha-08-055",
+"q": "Which districts are suitable for rubber?",
+"a": "Inland hills of Cuttack, Puri, Ganjam and Dhenkanal; also Mayurbhanj, Keonjhar and Balasore"
+},
+{
+"id": "odisha-08-056",
+"q": "Which are the two main spice crops of Odisha?",
+"a": "Turmeric and ginger"
+},
+{
+"id": "odisha-08-057",
+"q": "Which tribe grows turmeric in Kandhamal, and which in Gajapati?",
+"a": "Kondha (Kandhamal) and Langi Kondha (Gajapati)"
+},
+{
+"id": "odisha-08-058",
+"q": "Where was Odisha's first Agri-Export Zone set up, and for what?",
+"a": "Kandhamal, for export-quality turmeric and ginger"
+},
+{
+"id": "odisha-08-059",
+"q": "Which Kandhamal spice got a GI tag in 2019? (Not in the book)",
+"a": "Kandhamal Haladi (turmeric)"
+},
+{
+"id": "odisha-08-060",
+"q": "Name other spices grown in Odisha.",
+"a": "Black pepper, cinnamon and chillies"
+},
+{
+"id": "odisha-08-061",
+"q": "Where is coconut mainly grown in Odisha?",
+"a": "Coastal districts: Cuttack, Puri, Jagatsinghpur, Jajpur, Kendrapara, Khurda, Nayagarh, Ganjam"
+},
+{
+"id": "odisha-08-062",
+"q": "How many coconut varieties are identified in Odisha's coastal belt?",
+"a": "17 tall and dwarf varieties"
+},
+{
+"id": "odisha-08-063",
+"q": "Which districts have many coir and nut-fibre units?",
+"a": "Puri and Ganjam"
+},
+{
+"id": "odisha-08-064",
+"q": "Where is Odisha's Coconut Development Board office?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-08-065",
+"q": "What is the climate of Odisha's agriculture like?",
+"a": "Tropical: high temperature and humidity, medium to high rain, mild winters"
+},
+{
+"id": "odisha-08-066",
+"q": "On what basis were Odisha's 10 agro-climatic zones made?",
+"a": "Climate, soil, rainfall and topography"
+},
+{
+"id": "odisha-08-067",
+"q": "Which climate does the North Central Plateau zone have?",
+"a": "Hot and moist sub-humid"
+},
+{
+"id": "odisha-08-068",
+"q": "In which agro-climatic zone is lateritic soil not found?",
+"a": "Eastern Ghat High Land (Koraput, Nabarangpur)"
+},
+{
+"id": "odisha-08-069",
+"q": "Balasore, Bhadrak and parts of Jajpur form which agro-climatic zone?",
+"a": "North Eastern Coastal Plain"
+},
+{
+"id": "odisha-08-070",
+"q": "The Western Undulating Zone is in which district?",
+"a": "Kalahandi (and Nuapada)"
+},
+{
+"id": "odisha-08-071",
+"q": "Which districts are known for horticulture?",
+"a": "Gajapati, Kandhamal and Keonjhar"
+},
+{
+"id": "odisha-08-072",
+"q": "Which long-duration fruits grow well in Odisha?",
+"a": "Mango, coconut, litchi and jackfruit"
+},
+{
+"id": "odisha-08-073",
+"q": "Which short-duration fruits are grown in Odisha?",
+"a": "Banana, papaya and pineapple"
+},
+{
+"id": "odisha-08-074",
+"q": "Which district is known for banana?",
+"a": "Puri"
+},
+{
+"id": "odisha-08-075",
+"q": "What is the area under fruit cultivation in Odisha, as per the book?",
+"a": "325.85 thousand hectares"
+},
+{
+"id": "odisha-08-076",
+"q": "What is Odisha's rank in vegetable production, as per the book?",
+"a": "4th"
+},
+{
+"id": "odisha-08-077",
+"q": "Name the main vegetables of Odisha, and where they are grown.",
+"a": "Brinjal, cabbage and tomato; Koraput, Keonjhar, Gajapati and Kandhamal"
+},
+{
+"id": "odisha-08-078",
+"q": "When was the State Potato Mission started, and why?",
+"a": "2015–16, to make Odisha self-sufficient in potato (seed potato, cold storage)"
+},
+{
+"id": "odisha-08-079",
+"q": "Name some medicinal plants of Odisha's forests.",
+"a": "Amla, Ashwagandha, Bilva, Brahmi, Chiraita, Gudmar, Guggul, Kalmegh, Makoi, Sarpagandha, Bhringraj"
+},
+{
+"id": "odisha-08-080",
+"q": "Which hill range is famous for medicinal plants?",
+"a": "Gandhamardan (Bargarh–Balangir)"
+},
+{
+"id": "odisha-08-081",
+"q": "What and where is Ekamravan?",
+"a": "A medicinal plant garden at Bhubaneswar, opened in 2006"
+},
+{
+"id": "odisha-08-082",
+"q": "Where are 30% of Odisha's flowers grown?",
+"a": "Khordha, Berhampur, Rourkela, Jharsuguda, Boudh, Sambalpur and Koraput"
+},
+{
+"id": "odisha-08-083",
+"q": "Which is not a major flower-growing area: Kalahandi, Khordha, Rourkela, Sambalpur?",
+"a": "Kalahandi"
+},
+{
+"id": "odisha-08-084",
+"q": "What is a polyhouse?",
+"a": "A polythene shade in which flowers are grown"
+},
+{
+"id": "odisha-08-085",
+"q": "Which flower is grown in Ganjam district?",
+"a": "Kewra"
+},
+{
+"id": "odisha-08-086",
+"q": "Name popular flowers grown in Odisha.",
+"a": "Marigold, lilies, jasmine, roses, orchids and lotus"
+},
+{
+"id": "odisha-08-087",
+"q": "Which agricultural policy did Odisha bring in 2013?",
+"a": "State Agricultural Policy, 2013"
+},
+{
+"id": "odisha-08-088",
+"q": "Name the aims of the State Agricultural Policy, 2013.",
+"a": "Shift from subsistence to commercial farming\nCrop substitution in uplands and medium lands\nHorticulture including dry-land horticulture\nModern farming systems\nOrganic and sustainable farming\nLong-term investment (private, public, PPP)\nContract and compact farming\nMore credit for small farmers\nAgri technology parks, horticulture farms, medicinal gardens"
+},
+{
+"id": "odisha-08-089",
+"q": "True or false: Modern farming, organic farming and dry-land horticulture are all aims of the 2013 Agricultural Policy.",
+"a": "True, all three"
+},
+{
+"id": "odisha-08-090",
+"q": "Where is the Rice Technology Park?",
+"a": "Bhadrak"
+},
+{
+"id": "odisha-08-091",
+"q": "Where is the MITS Food Park?",
+"a": "Rayagada"
+},
+{
+"id": "odisha-08-092",
+"q": "Where is the Sea Food Park?",
+"a": "Deras (Khurda)"
+},
+{
+"id": "odisha-08-093",
+"q": "Which places are listed as proposed Agri-Export Zones?",
+"a": "Angul, Dhenkanal, Ganjam, Koraput and Balangir"
+},
+{
+"id": "odisha-08-094",
+"q": "Where is the Centre of Excellence (paddy, groundnut, sugarcane), as per the book's table?",
+"a": "Ganjam"
+},
+{
+"id": "odisha-08-095",
+"q": "When did NMAET start in Odisha, and what are its sub-missions?",
+"a": "2014–15; SMAM (mechanisation), SMAE (extension), SMSP (seed and planting material), SMPP (plant protection and quarantine)"
+},
+{
+"id": "odisha-08-096",
+"q": "What is Mini Mission-1 related to?",
+"a": "Oilseeds (part of NMOOP, from 2014–15): groundnut, soyabean, rapeseed, mustard, sunflower"
+},
+{
+"id": "odisha-08-097",
+"q": "When did NMSA start in Odisha, and what are its components?",
+"a": "2014–15; Soil Health Management, On-Farm Water Management, Rainfed Area Development, Climate Change monitoring (CCSAMMN)"
+},
+{
+"id": "odisha-08-098",
+"q": "True or false: NMSA was first implemented in Odisha in 2013.",
+"a": "False. It started in 2014–15. (It does include Soil Health Management: true.)"
+},
+{
+"id": "odisha-08-099",
+"q": "What is Biju Krushaka Kalyan Yojana (BKKY)?",
+"a": "Health and accident insurance for all farm families, launched November 2013"
+},
+{
+"id": "odisha-08-100",
+"q": "Since when has RKVY run in Odisha?",
+"a": "2007–08 (about 620 projects by 24 agencies)"
+},
+{
+"id": "odisha-08-101",
+"q": "Since when has the National Horticulture Mission run in Odisha?",
+"a": "2005–06, in all 30 districts"
+},
+{
+"id": "odisha-08-102",
+"q": "Under NHM, how many districts and crops were chosen?",
+"a": "24 districts in 4 clusters, for 9 crops: mango, citrus, litchi, banana, cashew, ginger, turmeric, rose, marigold, gladiolus"
+},
+{
+"id": "odisha-08-103",
+"q": "When was Rajya Beej Evam Krishi Vikas Nigam Ltd incorporated?",
+"a": "2004 (seed production and distribution)"
+},
+{
+"id": "odisha-08-104",
+"q": "How much help does the Fruit Orchard Development scheme give?",
+"a": "40–50% of the cost of cultivation (part of NHM)"
+},
+{
+"id": "odisha-08-105",
+"q": "Name the three wings of Odisha's Agriculture Department.",
+"a": "Directorate of Agriculture, Directorate of Horticulture, Directorate of Soil Conservation and Watershed Mission"
+},
+{
+"id": "odisha-08-106",
+"q": "When did the Directorate of Agriculture start?",
+"a": "1945, as the Directorate of Development (the others split off in 1977 and 1978)"
+},
+{
+"id": "odisha-08-107",
+"q": "When was the Odisha State Cashew Development Corporation set up?",
+"a": "1979"
+},
+{
+"id": "odisha-08-108",
+"q": "When was APICOL set up?",
+"a": "1996"
+},
+{
+"id": "odisha-08-109",
+"q": "Which body acts as the virtual office of APEDA in Odisha?",
+"a": "APICOL"
+},
+{
+"id": "odisha-08-110",
+"q": "What does APICOL do?",
+"a": "Promotes agri-enterprises and food processing; funds tube wells, bore wells and lift irrigation; releases subsidies"
+},
+{
+"id": "odisha-08-111",
+"q": "Name Odisha's agricultural research institutes from the book.",
+"a": "Central Rice Research Institute (Cuttack), Biju Patnaik Medicinal Plants Garden and Research Centre (Jeypore), OUAT (Bhubaneswar)"
+},
+{
+"id": "odisha-08-112",
+"q": "What does Odisha Agro Industries Corporation (OAIC) supply?",
+"a": "Farm machinery, fertilisers, pesticides, cattle and poultry feed"
+},
+{
+"id": "odisha-08-113",
+"q": "Which body runs the Seed Village Programme (Mo Bihana Yojana)?",
+"a": "Odisha State Seeds Corporation (OSSC)"
+},
+{
+"id": "odisha-08-114",
+"q": "What does OSSOPCA do?",
+"a": "Certifies seeds and organic products; online since 2014"
+},
+{
+"id": "odisha-08-115",
+"q": "What was the irrigation potential created in Kharif and Rabi, as per the book?",
+"a": "37.84 lakh ha in Kharif; 18.07 lakh ha in Rabi"
+},
+{
+"id": "odisha-08-116",
+"q": "Which block of Puri has no irrigation, as per the book?",
+"a": "Krushna Prasad block"
+},
+{
+"id": "odisha-08-117",
+"q": "Which is the most irrigated district, and which the least?",
+"a": "Most: Ganjam; least: Jharsuguda"
+},
+{
+"id": "odisha-08-118",
+"q": "What share of Odisha's irrigated area is watered by wells, hand pumps and borewells?",
+"a": "About two-thirds (about 65.76%), most popular in western districts"
+},
+{
+"id": "odisha-08-119",
+"q": "What share of the net irrigated area do canals and ponds water?",
+"a": "About 19.98% (and falling)"
+},
+{
+"id": "odisha-08-120",
+"q": "How much land can be irrigated by major and medium projects, and how much was created by March 2017?",
+"a": "31.30 lakh ha possible; 14.04 lakh ha created (excluding mega lift)"
+},
+{
+"id": "odisha-08-121",
+"q": "How much land can minor flow projects irrigate, and how much was created by March 2017?",
+"a": "9.70 lakh ha possible; 6.63 lakh ha created"
+},
+{
+"id": "odisha-08-122",
+"q": "How many major and medium projects were in progress, as per the book?",
+"a": "18, to irrigate 4.09 lakh ha"
+},
+{
+"id": "odisha-08-123",
+"q": "Where is Hirakud Dam?",
+"a": "On the Mahanadi, about 15 km upstream of Sambalpur"
+},
+{
+"id": "odisha-08-124",
+"q": "Which hills does Hirakud Dam span?",
+"a": "Lamdungri (left) and Chandili Dungri (right)"
+},
+{
+"id": "odisha-08-125",
+"q": "When was Hirakud Dam inaugurated?",
+"a": "13 January 1957 (by Jawaharlal Nehru)"
+},
+{
+"id": "odisha-08-126",
+"q": "What is special about Hirakud in India's history?",
+"a": "India's first major multipurpose river valley project after Independence"
+},
+{
+"id": "odisha-08-127",
+"q": "Which districts get water from Hirakud?",
+"a": "Sambalpur, Bargarh, Balangir and Subarnapur (Sonepur)"
+},
+{
+"id": "odisha-08-128",
+"q": "Which district does not get Hirakud water: Bargarh, Balasore, Balangir, Sambalpur?",
+"a": "Balasore"
+},
+{
+"id": "odisha-08-129",
+"q": "How much irrigation does Hirakud give?",
+"a": "About 1,59,106 ha in Kharif and 1,08,385 ha in Rabi"
+},
+{
+"id": "odisha-08-130",
+"q": "Where is the Upper Indravati project, and which rivers form it?",
+"a": "Kalahandi; Indravati, Kapur, Podagada and Muran (4 dams and 8 dykes)"
+},
+{
+"id": "odisha-08-131",
+"q": "Which dams belong to the Subarnarekha Multipurpose Project?",
+"a": "Chandil Dam, Galudih Barrage and Icha Dam (Subarnarekha and Kharkai rivers)"
+},
+{
+"id": "odisha-08-132",
+"q": "On which river is the Rengali Dam?",
+"a": "The Brahmani"
+},
+{
+"id": "odisha-08-133",
+"q": "Which districts does Rengali benefit?",
+"a": "Angul, Dhenkanal, Jajpur, Keonjhar and Cuttack"
+},
+{
+"id": "odisha-08-134",
+"q": "Which irrigation projects are in the Brahmani–Baitarani basin?",
+"a": "Anandpur Barrage, Baitarani, Salandi and Rengali"
+},
+{
+"id": "odisha-08-135",
+"q": "The Rushikulya irrigation system is in which basin group?",
+"a": "East-flowing rivers between the Mahanadi and the Pennar (the book's answer key says Mahanadi)"
+},
+{
+"id": "odisha-08-136",
+"q": "Which irrigation projects are in the Godavari basin?",
+"a": "Potteru, Upper Kolab and Upper Indravati"
+},
+{
+"id": "odisha-08-137",
+"q": "Which project is not in the Godavari basin: Kanupur, Kolab, Potteru, Upper Indravati?",
+"a": "Kanupur (Baitarani basin)"
+},
+{
+"id": "odisha-08-138",
+"q": "Which irrigation projects are in the Mahanadi basin?",
+"a": "Mahanadi Birupa Barrage, Naraj Barrage, Salki and Upper Indravati (partly)"
+},
+{
+"id": "odisha-08-139",
+"q": "Which major irrigation project is in the Subarnarekha basin?",
+"a": "Sunei"
+},
+{
+"id": "odisha-08-140",
+"q": "When was PMKSY launched, and what are its parts?",
+"a": "2015–16; Accelerated Irrigation Benefit Programme, Har Khet Ko Pani, Per Drop More Crop, Watershed Development"
+},
+{
+"id": "odisha-08-141",
+"q": "Which body is the state nodal agency for PMKSY?",
+"a": "Odisha Watershed Development Mission (OWDM)"
+},
+{
+"id": "odisha-08-142",
+"q": "What plan is compulsory under PMKSY?",
+"a": "District Irrigation Plan (DIP)"
+},
+{
+"id": "odisha-08-143",
+"q": "When was IWMP launched, and which districts are left out?",
+"a": "2009; all districts except Puri, Kendrapara, Bhadrak and Jagatsinghpur (clusters of 5,000–6,000 ha)"
+},
+{
+"id": "odisha-08-144",
+"q": "What is Biju Krushak Vikash Yojana (BKVY)?",
+"a": "2001 scheme to revive and build minor irrigation projects with people's share (10% in scheduled areas, 20% elsewhere)"
+},
+{
+"id": "odisha-08-145",
+"q": "When was the Odisha Watershed Development Mission launched?",
+"a": "30 June 2000"
+},
+{
+"id": "odisha-08-146",
+"q": "What is the 35% Irrigation Master Plan?",
+"a": "Irrigation for at least 35% of cultivable land in every block"
+},
+{
+"id": "odisha-08-147",
+"q": "Which projects are funded by JICA in Odisha?",
+"a": "Upper Indravati Left Canal, Upper Kolab Irrigation Project, Rengali Left Bank Canal"
+},
+{
+"id": "odisha-08-148",
+"q": "What is the Odisha Community Tank Management Project (OCTMP)?",
+"a": "World Bank-funded repair of about 900 minor irrigation tanks covering 1.20 lakh ha"
+},
+{
+"id": "odisha-08-149",
+"q": "What is OCTDMS?",
+"a": "Odisha Community Tank Development and Management Society, an SPV under the Water Resources Department that runs the OCTMP"
+},
+{
+"id": "odisha-08-150",
+"q": "Under which act and rules were Pani Panchayats set up?",
+"a": "Pani Panchayat Act 2002 and Rules 2003, so farmers use water well"
+},
+{
+"id": "odisha-08-151",
+"q": "When was the Odisha State Water Policy made?",
+"a": "2007, based on the National Water Policy 2002"
+},
+{
+"id": "odisha-08-152",
+"q": "When was the first Odisha Irrigation Act passed, and when were its rules made?",
+"a": "Act 1959; Rules 1961 (amended 2002)"
+},
+{
+"id": "odisha-08-153",
+"q": "True or false: Gram and tur are the main pulses, and the Mahanadi delta and Rushikulya plains suit pulses.",
+"a": "True, both"
+},
+{
+"id": "odisha-08-154",
+"q": "Odd one out: Kharif crops: paddy, jute, groundnut, wheat.",
+"a": "Wheat (Rabi)"
+},
+{
+"id": "odisha-08-155",
+"q": "Odd one out: Godavari-basin projects: Potteru, Upper Kolab, Upper Indravati, Rengali.",
+"a": "Rengali (Brahmani)"
+},
+{
+"id": "odisha-08-156",
+"q": "Odd one out: Schemes of 2014–15: NMAET, NMSA, Mini Mission-1, BKVY.",
+"a": "BKVY (2001)"
+},
+{
+"id": "odisha-08-157",
+"q": "Match the bodies with their years: OSCDC, APICOL, Rajya Beej Nigam, OWDM.",
+"a": "OSCDC: 1979\nAPICOL: 1996\nOWDM: 2000\nRajya Beej Nigam: 2004"
+},
+{
+"id": "odisha-08-158",
+"q": "Match the districts with the shifting cultivation names: Sambalpur, Keonjhar, Ganjam.",
+"a": "Sambalpur: Dedhi\nKeonjhar: Toila Chasa\nGanjam: Baru"
+}
+]
+}
