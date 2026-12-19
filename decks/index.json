@@ -68,7 +68,7 @@
    "name": "Internet & Networking",
    "group": "Computer",
    "icon": "wifi",
-   "desc": "Internet, email, networks, security"
+   "desc": "Internet, networks, email, e-banking"
   },
   {
    "id": "shortcuts",
@@ -76,6 +76,13 @@
    "group": "Computer",
    "icon": "keyboard",
    "desc": "Keyboard shortcuts and abbreviations"
+  },
+  {
+   "id": "it-concepts",
+   "name": "Programming & IT",
+   "group": "Computer",
+   "icon": "zap",
+   "desc": "Programming, DBMS, cloud, security, AI"
   }
  ],
  "decks": [
@@ -96,6 +103,49 @@
   "polity-15.json",
   "odisha-gk.json",
   "history.json",
-  "science.json"
+  "science.json",
+  "comp-01.json",
+  "comp-02.json",
+  "comp-03.json",
+  "comp-04.json",
+  "comp-05.json",
+  "comp-06.json",
+  "comp-07.json",
+  "comp-08.json",
+  "comp-09.json",
+  "comp-10.json",
+  "comp-11.json",
+  "comp-12.json",
+  "comp-13.json",
+  "comp-14.json",
+  "comp-15.json",
+  "comp-16.json",
+  "comp-17.json",
+  "comp-18.json",
+  "comp-19.json",
+  "comp-20.json",
+  "comp-21.json",
+  "comp-22.json",
+  "comp-23.json",
+  "comp-24.json",
+  "comp-25.json",
+  "comp-26.json",
+  "comp-27.json",
+  "comp-28.json",
+  "comp-29.json",
+  "comp-30.json",
+  "comp-31.json",
+  "comp-32.json",
+  "comp-33.json",
+  "comp-34.json",
+  "comp-35.json",
+  "comp-36.json",
+  "comp-37.json",
+  "comp-38.json",
+  "comp-39.json",
+  "comp-40.json",
+  "comp-41.json",
+  "comp-42.json",
+  "comp-abbr.json"
  ]
 }

@@ -318,7 +318,8 @@ function next(){
 function renderCard(){
  const {card,deck}=cardMap[Q.cur],dk=deckMap[deck],st=stOf(Q.cur),s=subjOf(dk.subject);
  const img=safeImg(card.img),aimg=safeImg(card.aimg),mp=mapOf(dk);
- let h=`<div class="fcard" id="fcard"><div class="row" style="justify-content:space-between"><span class="chip">${ic(s.icon)}${esc(s.name)}</span>${!st||st.s===0?'<span class="chip y">New</span>':Q.shown?'<span class="chip y">Answer</span>':''}</div><div class="note" style="margin-top:6px">${esc(dk.name)}</div><div class="q">${fmt(card.q)}</div>${img?`<img src="${esc(img)}" alt="">`:''}`;
+ const oi=card.q.search(/\n\(a\) /),qText=oi>0?card.q.slice(0,oi):card.q,qOpts=oi>0?card.q.slice(oi+1).split('\n'):[];
+ let h=`<div class="fcard" id="fcard"><div class="row" style="justify-content:space-between"><span class="chip">${ic(s.icon)}${esc(s.name)}</span>${!st||st.s===0?'<span class="chip y">New</span>':Q.shown?'<span class="chip y">Answer</span>':''}</div><div class="note" style="margin-top:6px">${esc(dk.name)}</div><div class="q">${fmt(qText)}</div>${qOpts.length?`<ul class="opts">${qOpts.map(o=>`<li class="${Q.shown&&o.replace(/^\([a-d]\)\s*/,'').trim()===String(card.a).trim()?'ok':''}">${fmt(o)}</li>`).join('')}</ul>`:''}${img?`<img src="${esc(img)}" alt="">`:''}`;
  if(Q.shown){h+=`<hr>${card.a?`<div class="a">${fmt(card.a)}</div>`:''}${aimg?`<img src="${esc(aimg)}" alt="">`:''}`;
   if(card.exp)h+=`<div class="xbox e"><b>${ic('check')}Explanation</b>${fmt(card.exp)}</div>`;
   if(card.mnemonic)h+=`<div class="xbox m"><b>${ic('zap')}Mnemonic</b>${fmt(card.mnemonic)}</div>`;
