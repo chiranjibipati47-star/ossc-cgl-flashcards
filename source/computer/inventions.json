@@ -1,0 +1,476 @@
+[
+{
+"id": "inv-001",
+"q": "Who is called the Father of Computer?",
+"a": "Charles Babbage",
+"core": true,
+"exp": "He designed the Difference Engine and the Analytical Engine."
+},
+{
+"id": "inv-002",
+"q": "Who is called the Father of the Modern Computer (and of Computer Science and AI)?",
+"a": "Alan Turing",
+"core": true,
+"exp": "Known for the Turing Machine and the Turing Test."
+},
+{
+"id": "inv-003",
+"q": "Who is the Father of Artificial Intelligence (coined the term 'AI')?",
+"a": "John McCarthy",
+"core": true,
+"exp": "Coined the term in 1956. He also created the LISP language."
+},
+{
+"id": "inv-004",
+"q": "Who designed the Difference Engine (1821/1822)?",
+"a": "Charles Babbage",
+"core": true
+},
+{
+"id": "inv-005",
+"q": "The Analytical Engine (1834), the first general-purpose computer design, was made by?",
+"a": "Charles Babbage",
+"core": true
+},
+{
+"id": "inv-006",
+"q": "Who is known as the world's first computer programmer?",
+"a": "Ada Lovelace",
+"core": true,
+"exp": "She wrote an algorithm for Babbage's Analytical Engine to compute Bernoulli numbers (1842–43)."
+},
+{
+"id": "inv-007",
+"q": "The first electronic digital computer, the Atanasoff–Berry Computer (ABC, 1942), was built by?",
+"a": "John Vincent Atanasoff & Clifford Berry",
+"core": true
+},
+{
+"id": "inv-008",
+"q": "Colossus (1943), the first programmable electronic computer, was built by?",
+"a": "Tommy Flowers",
+"core": false
+},
+{
+"id": "inv-009",
+"q": "ENIAC (Electronic Numerical Integrator And Computer) was built by?",
+"a": "John Mauchly and J. Presper Eckert",
+"core": true,
+"exp": "They also built UNIVAC, the first commercial computer in the USA."
+},
+{
+"id": "inv-010",
+"q": "UNIVAC was developed by?",
+"a": "John Mauchly and J. Presper Eckert",
+"core": false
+},
+{
+"id": "inv-011",
+"q": "The Z1 computer was built by?",
+"a": "Konrad Zuse",
+"core": true
+},
+{
+"id": "inv-012",
+"q": "Who invented the computer mouse?",
+"a": "Douglas Engelbart",
+"core": true
+},
+{
+"id": "inv-013",
+"q": "Who invented the QWERTY keyboard (typewriter layout)?",
+"a": "Christopher Latham Sholes",
+"core": true
+},
+{
+"id": "inv-014",
+"q": "Who invented the integrated circuit (computer chip)?",
+"a": "Jack Kilby & Robert Noyce",
+"core": true
+},
+{
+"id": "inv-015",
+"q": "Who invented the transistor (1947)?",
+"a": "John Bardeen, Walter Brattain & William Shockley",
+"core": true,
+"exp": "Transistors were used in the second generation of computers."
+},
+{
+"id": "inv-016",
+"q": "The first microprocessor, Intel 4004 (1971), was designed by?",
+"a": "Federico Faggin, Ted Hoff & Stanley Mazor",
+"core": true
+},
+{
+"id": "inv-017",
+"q": "Who invented USB (Universal Serial Bus)?",
+"a": "Ajay V. Bhatt",
+"core": true,
+"exp": "An Indian-American engineer at Intel."
+},
+{
+"id": "inv-018",
+"q": "Who invented the World Wide Web (WWW) and HTML?",
+"a": "Tim Berners-Lee",
+"core": true,
+"exp": "In 1989, at CERN."
+},
+{
+"id": "inv-019",
+"q": "Who is called the Father of the Internet?",
+"a": "Vint Cerf (with Bob Kahn)",
+"core": true,
+"exp": "They co-designed TCP/IP."
+},
+{
+"id": "inv-020",
+"q": "Who sent the first network e-mail and introduced the @ sign in addresses?",
+"a": "Ray Tomlinson (1971)",
+"core": true,
+"exp": "Your book says Shiva Ayyadurai, who claims to have invented e-mail. Exams usually expect Ray Tomlinson."
+},
+{
+"id": "inv-021",
+"q": "Who invented Bluetooth?",
+"a": "Dr. Jaap Haartsen (Ericsson)",
+"core": true
+},
+{
+"id": "inv-022",
+"q": "Who made the first handheld mobile phone call (1973)?",
+"a": "Martin Cooper (Motorola)",
+"core": true
+},
+{
+"id": "inv-023",
+"q": "Who designed the first portable laptop computer (Osborne 1)?",
+"a": "Adam Osborne",
+"core": false
+},
+{
+"id": "inv-024",
+"q": "Who invented the hard disk drive (IBM)?",
+"a": "Reynold Johnson",
+"core": false
+},
+{
+"id": "inv-025",
+"q": "Who invented the floppy disk?",
+"a": "Alan Shugart (IBM)",
+"core": false
+},
+{
+"id": "inv-026",
+"q": "Who invented the CD-ROM (optical digital recording)?",
+"a": "James Russell",
+"core": false,
+"exp": "Your book spells it 'James Rushell'."
+},
+{
+"id": "inv-027",
+"q": "Who invented punch cards for data processing (census tabulator)?",
+"a": "Herman Hollerith",
+"core": true,
+"exp": "His company later became part of IBM. Your book spells it 'Hollireth'."
+},
+{
+"id": "inv-028",
+"q": "Who invented the laser printer?",
+"a": "Gary Starkweather (Xerox)",
+"core": false
+},
+{
+"id": "inv-029",
+"q": "Who invented the barcode?",
+"a": "Norman Joseph Woodland and Bernard Silver",
+"core": false
+},
+{
+"id": "inv-030",
+"q": "Who invented the computer scanner and the Optical Character Reader (OCR)?",
+"a": "Ray Kurzweil",
+"core": false
+},
+{
+"id": "inv-031",
+"q": "Who invented the Optical Mark Reader (OMR)?",
+"a": "Everett Franklin Lindquist",
+"core": false
+},
+{
+"id": "inv-032",
+"q": "Who invented the light pen?",
+"a": "Ben Gurley",
+"core": false
+},
+{
+"id": "inv-033",
+"q": "Who invented the joystick (as an electrical device)?",
+"a": "C. B. Mirick",
+"core": false
+},
+{
+"id": "inv-034",
+"q": "Who invented the trackball?",
+"a": "Ralph Benjamin",
+"core": false
+},
+{
+"id": "inv-035",
+"q": "Who invented the touch screen?",
+"a": "E. A. Johnson",
+"core": false
+},
+{
+"id": "inv-036",
+"q": "Who invented the CRT (Cathode Ray Tube)?",
+"a": "Karl Ferdinand Braun",
+"core": false
+},
+{
+"id": "inv-037",
+"q": "Magnetic core RAM was developed by?",
+"a": "An Wang and Jay Forrester",
+"core": false
+},
+{
+"id": "inv-038",
+"q": "Who invented the UPS (Uninterrupted Power Supply)?",
+"a": "John J. Hanley",
+"core": false
+},
+{
+"id": "inv-039",
+"q": "Who invented Ethernet?",
+"a": "Robert Metcalfe and David Boggs (Xerox PARC)",
+"core": false,
+"exp": "Your book lists David Boggs and Chuck Tucker. Robert Metcalfe is usually credited as the main inventor."
+},
+{
+"id": "inv-040",
+"q": "Who coined the term 'computer graphics'?",
+"a": "William Fetter",
+"core": false
+},
+{
+"id": "inv-041",
+"q": "Who is called the Father of Computer Animation?",
+"a": "John Whitney",
+"core": false
+},
+{
+"id": "inv-042",
+"q": "Who invented the camera phone?",
+"a": "Philippe Kahn",
+"core": false,
+"exp": "Your book spells it 'Phillippe Khan'."
+},
+{
+"id": "inv-043",
+"q": "Who invented the digital projector?",
+"a": "Gene Dolgoff",
+"core": false
+},
+{
+"id": "inv-044",
+"q": "Who invented the compiler and found the first computer 'bug'?",
+"a": "Grace Murray Hopper",
+"core": true,
+"exp": "She also helped create COBOL."
+},
+{
+"id": "inv-045",
+"q": "COBOL language is mainly credited to?",
+"a": "Grace Murray Hopper",
+"core": true
+},
+{
+"id": "inv-046",
+"q": "Who developed the C language?",
+"a": "Dennis Ritchie",
+"core": true,
+"exp": "At Bell Labs, 1972. He also co-created UNIX with Ken Thompson."
+},
+{
+"id": "inv-047",
+"q": "UNIX operating system was developed by?",
+"a": "Dennis Ritchie and Ken Thompson",
+"core": true
+},
+{
+"id": "inv-048",
+"q": "Who developed C++?",
+"a": "Bjarne Stroustrup",
+"core": true
+},
+{
+"id": "inv-049",
+"q": "Who developed Java?",
+"a": "James Gosling (Sun Microsystems)",
+"core": true
+},
+{
+"id": "inv-050",
+"q": "Who developed Python?",
+"a": "Guido van Rossum",
+"core": true
+},
+{
+"id": "inv-051",
+"q": "Who developed JavaScript?",
+"a": "Brendan Eich",
+"core": true
+},
+{
+"id": "inv-052",
+"q": "Who developed PHP?",
+"a": "Rasmus Lerdorf",
+"core": false
+},
+{
+"id": "inv-053",
+"q": "Who developed BASIC?",
+"a": "John G. Kemeny & Thomas E. Kurtz",
+"core": true
+},
+{
+"id": "inv-054",
+"q": "Who developed PASCAL?",
+"a": "Niklaus Wirth",
+"core": false
+},
+{
+"id": "inv-055",
+"q": "Who developed PERL?",
+"a": "Larry Wall",
+"core": false
+},
+{
+"id": "inv-056",
+"q": "Who developed jQuery?",
+"a": "John Resig",
+"core": false
+},
+{
+"id": "inv-057",
+"q": "Who gave the relational database (RDBMS) model?",
+"a": "Dr. Edgar Frank Codd",
+"core": true
+},
+{
+"id": "inv-058",
+"q": "Who created the Linux kernel?",
+"a": "Linus Torvalds",
+"core": true
+},
+{
+"id": "inv-059",
+"q": "Who founded Microsoft?",
+"a": "Bill Gates and Paul Allen",
+"core": true,
+"exp": "Microsoft made MS-DOS and Windows."
+},
+{
+"id": "inv-060",
+"q": "Who co-founded Apple?",
+"a": "Steve Jobs (with Steve Wozniak)",
+"core": true
+},
+{
+"id": "inv-061",
+"q": "Who founded Google?",
+"a": "Larry Page and Sergey Brin",
+"core": true
+},
+{
+"id": "inv-062",
+"q": "Who founded Yahoo?",
+"a": "Jerry Yang and David Filo",
+"core": false
+},
+{
+"id": "inv-063",
+"q": "Who founded Facebook?",
+"a": "Mark Zuckerberg",
+"core": true
+},
+{
+"id": "inv-064",
+"q": "Who created Gmail?",
+"a": "Paul Buchheit",
+"core": false
+},
+{
+"id": "inv-065",
+"q": "Who founded Twitter?",
+"a": "Jack Dorsey",
+"core": false
+},
+{
+"id": "inv-066",
+"q": "Who founded WhatsApp?",
+"a": "Jan Koum & Brian Acton",
+"core": false
+},
+{
+"id": "inv-067",
+"q": "Who founded YouTube?",
+"a": "Jawed Karim, Steve Chen and Chad Hurley",
+"core": false
+},
+{
+"id": "inv-068",
+"q": "Who founded Oracle?",
+"a": "Larry Ellison, Bob Miner & Ed Oates",
+"core": false
+},
+{
+"id": "inv-069",
+"q": "Who co-founded Sun Microsystems (creator of Java)?",
+"a": "Bill Joy (with others)",
+"core": false
+},
+{
+"id": "inv-070",
+"q": "Who founded IBM?",
+"a": "Charles Ranlett Flint (with Thomas J. Watson)",
+"core": false
+},
+{
+"id": "inv-071",
+"q": "Who wrote the first computer BIOS (in CP/M)?",
+"a": "Gary Kildall",
+"core": false
+},
+{
+"id": "inv-072",
+"q": "ARPANET, the first network that led to the Internet, was developed by?",
+"a": "DARPA (US Department of Defense)",
+"core": true,
+"exp": "Leonard Kleinrock's lab sent the first ARPANET message (1969)."
+},
+{
+"id": "inv-073",
+"q": "Who made the first PC modem (Hayes 80-103A)?",
+"a": "Dennis Hayes and Dale Heatherington",
+"core": false
+},
+{
+"id": "inv-074",
+"q": "Who is called the Father of the Indian Supercomputer (PARAM 8000, 1991)?",
+"a": "Dr. Vijay P. Bhatkar (C-DAC)",
+"core": true
+},
+{
+"id": "inv-075",
+"q": "Who invented the microphone (carbon microphone)?",
+"a": "Emile Berliner",
+"core": false
+},
+{
+"id": "inv-076",
+"q": "Which was the first movie to use digital image processing?",
+"a": "Westworld (1973)",
+"core": false
+}
+]

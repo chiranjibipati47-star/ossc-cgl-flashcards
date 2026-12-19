@@ -20,12 +20,9 @@ for ch in range(1,43):
     for c in cd[str(ch)]:
         c={k:(v if k=='id' else tidy(v)) for k,v in c.items()}
         if c['a'] and len(c['q'])>=8:cards.append(c)
-    json.dump({'id':f'comp-{ch:02d}','name':NAMES[ch-1],'subject':subj(ch),'cards':cards},open(f'decks/comp-{ch:02d}.json','w'),ensure_ascii=False)
-    if f'comp-{ch:02d}.json' not in idx['decks']:idx['decks'].append(f'comp-{ch:02d}.json')
+    json.dump({'id':f'comp-{ch:02d}','name':NAMES[ch-1],'subject':subj(ch),'cards':cards},open(f'source/computer/built/comp-{ch:02d}.json','w'),ensure_ascii=False)
     tot+=len(cards)
 ab=json.load(open('source/computer/abbreviations.json'))
 cards=[{'id':f'comp-abbr-{i:03d}','q':f'Full form of **{tidy(a)}**?','a':tidy(' / '.join(bs))} for i,(a,bs) in enumerate(ab,1)]
-json.dump({'id':'comp-abbr','name':'Computer Full Forms (A–Z)','subject':'shortcuts','cards':cards},open('decks/comp-abbr.json','w'),ensure_ascii=False)
-if 'comp-abbr.json' not in idx['decks']:idx['decks'].append('comp-abbr.json')
-json.dump(idx,open('decks/index.json','w'),ensure_ascii=False,indent=1)
+json.dump({'id':'comp-abbr','name':'Computer Full Forms (A–Z)','subject':'shortcuts','cards':cards},open('source/computer/built/comp-abbr.json','w'),ensure_ascii=False)
 print(tot,'question cards,',len(cards),'full forms')
