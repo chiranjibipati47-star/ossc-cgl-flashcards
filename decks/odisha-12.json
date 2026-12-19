@@ -1,0 +1,537 @@
+{
+"id": "odisha-12",
+"name": "Mineral Resources of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-12-001",
+"q": "What is Odisha's rank in India in total value of mineral output (Economic Survey 2017–18)?",
+"a": "First"
+},
+{
+"id": "odisha-12-002",
+"q": "What nicknames does Odisha's mineral region have?",
+"a": "\"Mineral Heart of India\", \"Storehouse of all Minerals\", \"Mineral Heartland of India\""
+},
+{
+"id": "odisha-12-003",
+"q": "How much mineral did Odisha produce in 2016–17?",
+"a": "About 285.26 million tonnes"
+},
+{
+"id": "odisha-12-004",
+"q": "Which minerals come from Archean sedimentary rocks in Odisha?",
+"a": "Iron ore, building stone, manganese ore, quartzite, slate and ochre"
+},
+{
+"id": "odisha-12-005",
+"q": "Which minerals come from granite gneiss?",
+"a": "China clay, building stone and road metal"
+},
+{
+"id": "odisha-12-006",
+"q": "Which minerals are found in pegmatite (igneous) rocks?",
+"a": "Mica, feldspar and quartz"
+},
+{
+"id": "odisha-12-007",
+"q": "Which minerals occur in other veins in the Archeans?",
+"a": "Graphite, lead and quartz"
+},
+{
+"id": "odisha-12-008",
+"q": "Which minerals come from the Cuddapah system?",
+"a": "Limestone, clay, shale and sandstone"
+},
+{
+"id": "odisha-12-009",
+"q": "Which minerals come from laterite?",
+"a": "Building stone, bauxite, iron ore, manganese ore and ochre"
+},
+{
+"id": "odisha-12-010",
+"q": "Which minerals come from alluvium?",
+"a": "Kankar, brick and pottery clay, sand, gold, iron ore and manganese ore"
+},
+{
+"id": "odisha-12-011",
+"q": "Name the ferrous minerals of Odisha.",
+"a": "Iron, manganese, chromite, nickel and magnetite"
+},
+{
+"id": "odisha-12-012",
+"q": "Name the non-ferrous metals mined in Odisha.",
+"a": "Gold, platinum and tin"
+},
+{
+"id": "odisha-12-013",
+"q": "Name the non-metallic minerals of Odisha.",
+"a": "Bauxite, coal, china clay, fire clay, graphite, limestone, dolomite, kyanite, sillimanite, pyrophyllite, mineral sands"
+},
+{
+"id": "odisha-12-014",
+"q": "Who first discovered iron ore in Odisha, and when?",
+"a": "P. N. Bose, in 1904, in Mayurbhanj"
+},
+{
+"id": "odisha-12-015",
+"q": "What share of India's iron ore reserves does Odisha have?",
+"a": "About 35% (25.3% of India's hematite ore)"
+},
+{
+"id": "odisha-12-016",
+"q": "What is Odisha's rank in iron ore production?",
+"a": "Today it is India's largest producer\n(The book says second. Odisha has led since the mid-2010s.)"
+},
+{
+"id": "odisha-12-017",
+"q": "Where does the Odisha–Jharkhand iron ore belt run?",
+"a": "Along Odisha's northern border, from Gorumahisani (Mayurbhanj) to Keonjhar, Sundargarh and Singhbhum (Jharkhand)"
+},
+{
+"id": "odisha-12-018",
+"q": "Name the five iron ore zones of Odisha.",
+"a": "1. Bonai (Sundargarh)–Keonjhar belt\n2. Gandhamardan (Bargarh)\n3. Tomka–Daitari (Jajpur)\n4. Gorumahisani–Badampahar (Mayurbhanj)\n5. Hirapur (Nabarangpur)"
+},
+{
+"id": "odisha-12-019",
+"q": "Which is the iron ore zone of Jajpur?",
+"a": "Tomka–Daitari"
+},
+{
+"id": "odisha-12-020",
+"q": "Where is the Hirapur iron ore deposit?",
+"a": "Nabarangpur district"
+},
+{
+"id": "odisha-12-021",
+"q": "What share of India's manganese reserves does Odisha have?",
+"a": "About 45%"
+},
+{
+"id": "odisha-12-022",
+"q": "Which districts have manganese ore?",
+"a": "Koraput, Kalahandi, Balangir, Keonjhar and Sundargarh"
+},
+{
+"id": "odisha-12-023",
+"q": "Which area has about 90% of Odisha's manganese?",
+"a": "Bonai–Keonjhar (about 500 sq km, Barbil to Bhuban)"
+},
+{
+"id": "odisha-12-024",
+"q": "Which steel plant gets manganese from the Koraput–Kalahandi–Balangir belt?",
+"a": "Visakhapatnam Steel Plant (the ore is low grade because of quartz)"
+},
+{
+"id": "odisha-12-025",
+"q": "With which rocks are the Gangapur manganese deposits linked?",
+"a": "Gondite rocks"
+},
+{
+"id": "odisha-12-026",
+"q": "Name the Gangapur-type manganese deposits.",
+"a": "Kesinga, Nishikhal (Kalahandi), Champasar (Balangir), Amsdigi and Ghoriajor (Sundargarh)"
+},
+{
+"id": "odisha-12-027",
+"q": "What share of India's chromite reserves does Odisha have?",
+"a": "About 96%"
+},
+{
+"id": "odisha-12-028",
+"q": "Name the three chromite areas of Odisha.",
+"a": "Sukinda (Jajpur), Boula–Nuasahi (Keonjhar), Katpal (Dhenkanal)"
+},
+{
+"id": "odisha-12-029",
+"q": "Which area holds most of India's chromite?",
+"a": "Sukinda valley, Jajpur\n(The book says the Boula–Nuasahi belt of Keonjhar holds 98%. Sukinda is the main chromite field.)"
+},
+{
+"id": "odisha-12-030",
+"q": "To which countries is Odisha's chromite mainly exported?",
+"a": "USA and Japan"
+},
+{
+"id": "odisha-12-031",
+"q": "What share of India's nickel reserves does Odisha have?",
+"a": "About 92%"
+},
+{
+"id": "odisha-12-032",
+"q": "Which are the main nickel areas of Odisha?",
+"a": "Sukinda valley, Kansa sector and Simlipal ultramafics (Jajpur and Mayurbhanj lead)"
+},
+{
+"id": "odisha-12-033",
+"q": "Which is not a nickel area: Boudh, Sukinda, Kansa, Simlipal?",
+"a": "Boudh"
+},
+{
+"id": "odisha-12-034",
+"q": "Which corrosion-resistant metal is found abundantly in Odisha?",
+"a": "Nickel"
+},
+{
+"id": "odisha-12-035",
+"q": "Which forms of magnetite are found in Odisha, and in rocks of which age?",
+"a": "Vanadiferous and titaniferous magnetite, in Pre-Cambrian rocks"
+},
+{
+"id": "odisha-12-036",
+"q": "Name the five magnetite belts of Odisha.",
+"a": "Bisoi–Rairangpur, Bisoi–Joshipur, Baripada–Podadiha, Rangamatia, Nuasahi–Boula"
+},
+{
+"id": "odisha-12-037",
+"q": "What are base metals, and where are they found in Odisha?",
+"a": "Copper and lead ore; Sargipali belt (Sundargarh), Kesarpur (Mayurbhanj), Adash (Sambalpur)"
+},
+{
+"id": "odisha-12-038",
+"q": "Where is gold found in Odisha?",
+"a": "Mahanadi valley and the bed of the Subarnarekha"
+},
+{
+"id": "odisha-12-039",
+"q": "Where is platinum found in Odisha?",
+"a": "Baula–Nuasahi / Bhubana–Barapada area of Keonjhar and Dhenkanal (also Damphidi, Madanpur, Khad, Kabahli, Patrapada)"
+},
+{
+"id": "odisha-12-040",
+"q": "What is the platinum content of Odisha's ore, as per the book?",
+"a": "220–520 grams per tonne, said to be the world's highest natural value"
+},
+{
+"id": "odisha-12-041",
+"q": "Which is the only commercial ore of tin?",
+"a": "Cassiterite"
+},
+{
+"id": "odisha-12-042",
+"q": "Where is tin ore found in Odisha?",
+"a": "Mainly Malkangiri (small amounts in Boudh)"
+},
+{
+"id": "odisha-12-043",
+"q": "What is bauxite?",
+"a": "The main ore of aluminium"
+},
+{
+"id": "odisha-12-044",
+"q": "Since when has bauxite been mined at Panchpatmali, as per the book?",
+"a": "1987 (NALCO's mine, Koraput)"
+},
+{
+"id": "odisha-12-045",
+"q": "What share of India's bauxite reserves does Odisha have?",
+"a": "About 52.5%"
+},
+{
+"id": "odisha-12-046",
+"q": "With which rocks are Odisha's bauxite deposits linked?",
+"a": "The Eastern Ghats Super Group (the East Coast Bauxite deposits)"
+},
+{
+"id": "odisha-12-047",
+"q": "Name the bauxite districts of Odisha.",
+"a": "Balangir, Kalahandi, Kandhamal, Keonjhar, Koraput, Malkangiri, Rayagada, Sundargarh"
+},
+{
+"id": "odisha-12-048",
+"q": "Name the three bauxite groups of Odisha.",
+"a": "East Coast group (Panchpatmali, Maliparbat, Potangi, Baphlimali, Lanjigarh, Gandhamardan)\nSimlipal group (Mayurbhanj)\nNoamundi–Purana group (Kusumdih, Dholkatapahar)"
+},
+{
+"id": "odisha-12-049",
+"q": "In which valleys is coal found in Odisha?",
+"a": "Brahmani valley (Talcher) and Mahanadi valley (Ib valley)"
+},
+{
+"id": "odisha-12-050",
+"q": "What kind of coal does Odisha have?",
+"a": "Only Gondwana coal"
+},
+{
+"id": "odisha-12-051",
+"q": "What share of India's coal reserves does Odisha have?",
+"a": "About 24.57%"
+},
+{
+"id": "odisha-12-052",
+"q": "What is Odisha's rank in coal reserves?",
+"a": "Second, after Jharkhand\n(The book says \"after Raniganj\", which is a coalfield in West Bengal, not a state.)"
+},
+{
+"id": "odisha-12-053",
+"q": "Where is the Talcher coalfield, and how big is it?",
+"a": "Brahmani valley; parts of Angul, Sambalpur and Dhenkanal; over 1,813 sq km"
+},
+{
+"id": "odisha-12-054",
+"q": "Which districts have the Ib valley coalfield?",
+"a": "Jharsuguda and Sundargarh (Rampur–Hingir is an important field)"
+},
+{
+"id": "odisha-12-055",
+"q": "What is china clay mostly made of?",
+"a": "Kaolinite"
+},
+{
+"id": "odisha-12-056",
+"q": "Where is china clay found in Odisha?",
+"a": "A belt from south Singhbhum to the Mayurbhanj granite; also Keonjhar, Sambalpur, Koraput, Sundargarh, Dhenkanal"
+},
+{
+"id": "odisha-12-057",
+"q": "Which are the most important china clay areas?",
+"a": "Badampahar–Joshipur and Karanjia–Ramchandrapur (Mayurbhanj)"
+},
+{
+"id": "odisha-12-058",
+"q": "Where are India's richest fire clay deposits?",
+"a": "Belpahar area, Sambalpur (now Jharsuguda)"
+},
+{
+"id": "odisha-12-059",
+"q": "With which rocks is fire clay linked?",
+"a": "Gondwana rocks"
+},
+{
+"id": "odisha-12-060",
+"q": "Name the graphite belts of Odisha.",
+"a": "Sargipali (Bargarh, Balangir, Kalahandi), Titlagarh (Balangir, Kalahandi), Tumudibandha (Phulbani), Dandatopa (Dhenkanal, Angul)"
+},
+{
+"id": "odisha-12-061",
+"q": "With which rocks is graphite found?",
+"a": "Eastern Ghat (khondalite and granite gneiss) rocks of Pre-Cambrian age"
+},
+{
+"id": "odisha-12-062",
+"q": "In which three settings is limestone found in Odisha?",
+"a": "Gangapur group, Vindhyan and Eastern Ghats"
+},
+{
+"id": "odisha-12-063",
+"q": "To which groups is dolomite mostly confined?",
+"a": "Gangapur and Vindhyan groups"
+},
+{
+"id": "odisha-12-064",
+"q": "Where is limestone and dolomite mainly found?",
+"a": "Sundargarh, Bargarh, Koraput and Malkangiri"
+},
+{
+"id": "odisha-12-065",
+"q": "Which place is famous for dolomite?",
+"a": "Biramitrapur, Sundargarh district\n(The book says Sambalpur district.)"
+},
+{
+"id": "odisha-12-066",
+"q": "Which district is India's largest dolomite producer, as per the book?",
+"a": "Sundargarh (about 50% of India's production)"
+},
+{
+"id": "odisha-12-067",
+"q": "What are kyanite and sillimanite?",
+"a": "Anhydrous aluminium silicate minerals"
+},
+{
+"id": "odisha-12-068",
+"q": "Where is kyanite found in Odisha?",
+"a": "Mayurbhanj; quartz-kyanite at Magarmuhan, Torodanali and Kamakhyanagar (Angul–Dhenkanal)"
+},
+{
+"id": "odisha-12-069",
+"q": "Which district is the main producer of sillimanite?",
+"a": "Ganjam"
+},
+{
+"id": "odisha-12-070",
+"q": "Name the heavy (beach sand) minerals of Odisha.",
+"a": "Ilmenite, rutile, monazite and zircon"
+},
+{
+"id": "odisha-12-071",
+"q": "Where are Odisha's beach sand minerals?",
+"a": "The coast from Rushikulya to Gopalpur"
+},
+{
+"id": "odisha-12-072",
+"q": "Which company produces ilmenite near Chhatrapur?",
+"a": "Indian Rare Earths Ltd (since 1988, as per the book)"
+},
+{
+"id": "odisha-12-073",
+"q": "Where are diamonds found in Odisha, as per the book?",
+"a": "Hirakud river island area, Sambalpur"
+},
+{
+"id": "odisha-12-074",
+"q": "Where are gemstones found in Odisha?",
+"a": "Granulite belts of the Eastern Ghats"
+},
+{
+"id": "odisha-12-075",
+"q": "Which district is known for precious minerals and gemstones?",
+"a": "Deogarh (Debagarh–Pallahara–Mahagiri group)"
+},
+{
+"id": "odisha-12-076",
+"q": "What is pyrophyllite, and where is it found?",
+"a": "A hydrous aluminium silicate; Mayurbhanj, Keonjhar and Sundargarh"
+},
+{
+"id": "odisha-12-077",
+"q": "Give Odisha's share of India's mineral reserves.",
+"a": "Chromite 96%\nNickel 92%\nBauxite 52.65%\nManganese 45%\nIron ore 35%\nCoal 24.57%"
+},
+{
+"id": "odisha-12-078",
+"q": "Which minerals is Odisha India's largest producer of, as per the book?",
+"a": "Bauxite, nickel, chromite, manganese and sillimanite"
+},
+{
+"id": "odisha-12-079",
+"q": "Which minerals make up 86% of Odisha's exports?",
+"a": "Iron ore and aluminium"
+},
+{
+"id": "odisha-12-080",
+"q": "Where is NALCO's aluminium smelter?",
+"a": "Angul (its alumina refinery is at Damanjodi, Koraput)"
+},
+{
+"id": "odisha-12-081",
+"q": "How many zonal offices does Odisha's Directorate of Geology have, and where?",
+"a": "Six: Balangir, Berhampur, Dhenkanal, Keonjhar, Koraput, Sambalpur"
+},
+{
+"id": "odisha-12-082",
+"q": "Which district has no Directorate of Geology zonal office: Koraput, Cuttack, Sambalpur, Balangir?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-12-083",
+"q": "Which district gives most of Odisha's coal (2015–16)?",
+"a": "Angul (58.24%)"
+},
+{
+"id": "odisha-12-084",
+"q": "Which districts give most of Odisha's iron ore (2015–16)?",
+"a": "Keonjhar (67.44%), then Sundargarh (28%)"
+},
+{
+"id": "odisha-12-085",
+"q": "Which districts give most of Odisha's bauxite?",
+"a": "Koraput, then Rayagada"
+},
+{
+"id": "odisha-12-086",
+"q": "What are the Odisha Minerals Rules 2007 for?",
+"a": "Stopping theft, smuggling and illegal mining; regulating storage, trade and transport of minerals"
+},
+{
+"id": "odisha-12-087",
+"q": "What is i3MS, and when did it start?",
+"a": "Integrated Mines and Minerals Management System, an IT system of the Steel and Mines Department; pilot from November 2010"
+},
+{
+"id": "odisha-12-088",
+"q": "Who joined i3MS from 2013–14?",
+"a": "The Directorate of Mines and all 14 Circle Mining Offices"
+},
+{
+"id": "odisha-12-089",
+"q": "When did District Mineral Foundations come into existence?",
+"a": "15 January 2015 (rules framed in 2015, amended 15 January 2016)"
+},
+{
+"id": "odisha-12-090",
+"q": "Who chairs a District Mineral Foundation Trust?",
+"a": "The Collector (trusts in all 30 districts)"
+},
+{
+"id": "odisha-12-091",
+"q": "When was PMKKKY launched, and for whom?",
+"a": "September 2015 (notified 17 September 2015), for people affected by mining"
+},
+{
+"id": "odisha-12-092",
+"q": "How much do miners pay to DMFs under PMKKKY?",
+"a": "10–30% of royalty"
+},
+{
+"id": "odisha-12-093",
+"q": "Name the aims of PMKKKY.",
+"a": "Development projects in mining areas, reduce harm to environment and health, sustainable livelihoods for affected people"
+},
+{
+"id": "odisha-12-094",
+"q": "When was Odisha Mining Corporation (OMC) set up?",
+"a": "16 May 1956, as a joint venture of the Odisha and Union governments"
+},
+{
+"id": "odisha-12-095",
+"q": "When did OMC become fully state-owned?",
+"a": "November 1961"
+},
+{
+"id": "odisha-12-096",
+"q": "What is OMC's standing among state PSUs?",
+"a": "The largest state PSU in India's mining sector; a \"Gold\" category PSU"
+},
+{
+"id": "odisha-12-097",
+"q": "Which minerals does OMC mainly mine?",
+"a": "Chromite, iron ore and manganese ore"
+},
+{
+"id": "odisha-12-098",
+"q": "True or false: China clay is mostly kaolinite, and Badampahar–Joshipur and Karanjia–Ramchandrapur are its main belts.",
+"a": "True, both"
+},
+{
+"id": "odisha-12-099",
+"q": "True or false: Platinum ore has 220–520 g per tonne, and copper and lead are base metals.",
+"a": "True, both"
+},
+{
+"id": "odisha-12-100",
+"q": "True or false: P. N. Bose found iron ore in 1904, and the five iron zones include Koraput.",
+"a": "First true; second false (the fifth zone is Hirapur in Nabarangpur)"
+},
+{
+"id": "odisha-12-101",
+"q": "True or false: OMC was set up in 1956 and is a \"Silver\" category PSU.",
+"a": "First true; second false (it is \"Gold\" category)"
+},
+{
+"id": "odisha-12-102",
+"q": "Match: Sargipali belt, Gangapur and Vindhya, Magarmuhan, Mayurbhanj.",
+"a": "Sargipali: Graphite\nGangapur and Vindhya: Dolomite\nMagarmuhan: Kyanite\nMayurbhanj: Pyrophyllite"
+},
+{
+"id": "odisha-12-103",
+"q": "Which pair is correct: Hirapur–bauxite, Adash (Sambalpur)–copper, Mahanadi valley–diamond, Maliparbat–diamond?",
+"a": "Adash (Sambalpur)–copper ore"
+},
+{
+"id": "odisha-12-104",
+"q": "Odd one out: Ferrous minerals: Iron, Manganese, Chromite, Tin.",
+"a": "Tin (non-ferrous)"
+},
+{
+"id": "odisha-12-105",
+"q": "Odd one out: Chromite areas: Sukinda, Boula–Nuasahi, Katpal, Talcher.",
+"a": "Talcher (coal)"
+},
+{
+"id": "odisha-12-106",
+"q": "Odd one out: Beach sand minerals: Ilmenite, Rutile, Zircon, Kyanite.",
+"a": "Kyanite"
+}
+]
+}
