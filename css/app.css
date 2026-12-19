@@ -258,3 +258,4 @@ table.qr td:first-child{font-weight:600;width:45%}
 .bnote{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:10px 12px;border-radius:14px;background:var(--orangebg);font-size:14px;font-weight:500;line-height:1.45}
 .bnote svg.i{flex:none;width:16px;height:16px;margin-top:2px}
 @media(max-width:430px){.fbar{gap:6px}.fbar button{padding:0 10px;font-size:12.5px;gap:5px}}
+@media(max-width:380px){.fcard{padding:18px}.fbar button{padding:0 9px;font-size:12px}.fbar svg.i{width:15px;height:15px}}
