@@ -1,0 +1,694 @@
+{
+"id": "odisha-15",
+"name": "Transport in Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-15-001",
+"q": "Which modes carry most of Odisha's traffic?",
+"a": "Rail, road and water transport"
+},
+{
+"id": "odisha-15-002",
+"q": "Into which four types is transport in Odisha divided?",
+"a": "Road, rail, air and water transport"
+},
+{
+"id": "odisha-15-003",
+"q": "How long was Odisha's total road network as per the Economic Survey 2017–18?",
+"a": "2,56,401.02 km"
+},
+{
+"id": "odisha-15-004",
+"q": "What was Odisha's road density in 2016–17?",
+"a": "165 km of road per 100 sq km"
+},
+{
+"id": "odisha-15-005",
+"q": "How many km of National Highways did NHAI give for Odisha, as per the book?",
+"a": "4,837 km\n(It has since grown to well over 6,000 km. Not in the book)"
+},
+{
+"id": "odisha-15-006",
+"q": "This is the road map of Odisha. Which national highway is marked running down the coast through Bhubaneswar?",
+"a": "The old NH 5 (now NH 16), Kolkata–Chennai, via Balasore, Cuttack, Bhubaneswar and Berhampur",
+"img": "img/odisha/road-map.jpg"
+},
+{
+"id": "odisha-15-007",
+"q": "Name the longest national highway in Odisha, as per the book.",
+"a": "NH 326 (new), 513.7 km: Aska–Rayagada–Koraput–Jeypore–Malkangiri–Motu to the Andhra border"
+},
+{
+"id": "odisha-15-008",
+"q": "Name the shortest national highway in Odisha, as per the book.",
+"a": "NH 130C (new), 20 km: Chhattisgarh border to Baldhimal"
+},
+{
+"id": "odisha-15-009",
+"q": "Which towns did the old NH 5 link in Odisha, and how long was it?",
+"a": "Balasore–Bhadrak–Cuttack–Bhubaneswar–Berhampur; 488 km"
+},
+{
+"id": "odisha-15-010",
+"q": "Where did NH 5A run, and how long was it?",
+"a": "From NH 5 near Haridaspur to Paradip Port; 77 km"
+},
+{
+"id": "odisha-15-011",
+"q": "Which route did the old NH 6 follow in Odisha?",
+"a": "Sambalpur–Deogarh–Barkot–Pallahara–Keonjhar–Jashipur (462 km)"
+},
+{
+"id": "odisha-15-012",
+"q": "Which route did NH 203 follow?",
+"a": "Bhubaneswar–Dhauli–Pipili–Puri–Konark (96.5 km)"
+},
+{
+"id": "odisha-15-013",
+"q": "Which route does NH 203A follow?",
+"a": "Puri–Brahmagiri–Satapada (49 km)"
+},
+{
+"id": "odisha-15-014",
+"q": "Which towns does NH 201 link?",
+"a": "Nabarangpur and Bargarh (310 km)"
+},
+{
+"id": "odisha-15-015",
+"q": "Which towns does NH 217 link?",
+"a": "Nuapada and Gopalpur (431.3 km)"
+},
+{
+"id": "odisha-15-016",
+"q": "Which towns does NH 215 link?",
+"a": "Keonjhar and Panikoili (348 km)"
+},
+{
+"id": "odisha-15-017",
+"q": "Which towns does NH 60 link, and how long is its Odisha part?",
+"a": "Kharagpur and Balasore; 57 km"
+},
+{
+"id": "odisha-15-018",
+"q": "Which towns does NH 43 link in Odisha?",
+"a": "Nuagaon and Pottangi (41.1 km)"
+},
+{
+"id": "odisha-15-019",
+"q": "Which route does NH 55 (new) follow?",
+"a": "Sambalpur–Cuttack–Jagatsinghpur–Naugaon (363.2 km)"
+},
+{
+"id": "odisha-15-020",
+"q": "Which route does NH 57 (new) follow?",
+"a": "Nayagarh–Dashapalla–Purunakatak–Boudh–Balangir (299.9 km)"
+},
+{
+"id": "odisha-15-021",
+"q": "Which route did NH 200 follow?",
+"a": "Deogarh–Talcher–Kamakhyanagar–Bhuban–Sukinda–Duburi–Chandikhol (440 km)"
+},
+{
+"id": "odisha-15-022",
+"q": "Which highway ran from the Jharkhand border through Rairangpur and Jashipur?",
+"a": "NH 220 (new), 125.4 km"
+},
+{
+"id": "odisha-15-023",
+"q": "Which highway runs from the Jharkhand border to Satabhaya via Jajpur and Chandbali?",
+"a": "NH 20 (new), 114 km"
+},
+{
+"id": "odisha-15-024",
+"q": "Which highway runs through Biramitrapur, Panposh, Pallahara and Talcher?",
+"a": "NH 23 (210 km)"
+},
+{
+"id": "odisha-15-025",
+"q": "Which highway links Purunakatak, Phulbani, Bhanjanagar and Aska?",
+"a": "NH 157 (new), 159 km"
+},
+{
+"id": "odisha-15-026",
+"q": "Which highway links Mohana, Chandiput, Ramagiri and Udayagiri?",
+"a": "NH 326A (new), 114 km"
+},
+{
+"id": "odisha-15-027",
+"q": "Which highway links Sarapal, Redhakhol and Boudh?",
+"a": "NH 153B (new), 118.4 km"
+},
+{
+"id": "odisha-15-028",
+"q": "What new numbers did the old highways get, as per the book?",
+"a": "NH 5 and NH 60: NH 16\nNH 203 and 203A: NH 316\nNH 201 and NH 43: NH 26\nNH 200 and NH 6: NH 53"
+},
+{
+"id": "odisha-15-029",
+"q": "What is the old NH 5 called now?",
+"a": "NH 16"
+},
+{
+"id": "odisha-15-030",
+"q": "How long is the Biju Expressway?",
+"a": "650 km"
+},
+{
+"id": "odisha-15-031",
+"q": "Where does the Biju Expressway run?",
+"a": "From Chandili (Koraput area) through western Odisha (Sambalpur, Jharsuguda, Sundargarh) to Rourkela\n(The book spells it \"Chanditi\".)"
+},
+{
+"id": "odisha-15-032",
+"q": "Which part of the Biju Expressway opened in March 2018?",
+"a": "Rourkela to Sambalpur"
+},
+{
+"id": "odisha-15-033",
+"q": "Which Odisha cities lie on the Golden Quadrilateral?",
+"a": "Balasore, Cuttack, Bhubaneswar and Berhampur"
+},
+{
+"id": "odisha-15-034",
+"q": "How long is the Golden Quadrilateral inside Odisha?",
+"a": "About 440 km (part of Kolkata–Chennai)"
+},
+{
+"id": "odisha-15-035",
+"q": "What do State Highways connect?",
+"a": "Important cities, towns and district HQs within the state, and link them to NHs or neighbouring states' highways"
+},
+{
+"id": "odisha-15-036",
+"q": "Which department builds and maintains Odisha's roads?",
+"a": "The Works Department"
+},
+{
+"id": "odisha-15-037",
+"q": "How many state highways does Odisha have, as per the book?",
+"a": "31"
+},
+{
+"id": "odisha-15-038",
+"q": "What was the total length of State Highways (Economic Survey 2017–18)?",
+"a": "4,100.63 km"
+},
+{
+"id": "odisha-15-039",
+"q": "What are urban roads?",
+"a": "Roads within built-up areas; highways passing through towns are also classed as urban roads"
+},
+{
+"id": "odisha-15-040",
+"q": "What was the total length of urban roads (Economic Survey 2017–18)?",
+"a": "18,590.69 km"
+},
+{
+"id": "odisha-15-041",
+"q": "What do district roads connect?",
+"a": "District HQs with main towns and other districts' HQs, and towns with state highways"
+},
+{
+"id": "odisha-15-042",
+"q": "What was the total length of district roads (Economic Survey 2017–18)?",
+"a": "16,270.92 km"
+},
+{
+"id": "odisha-15-043",
+"q": "Which department looks after rural roads?",
+"a": "The Rural Development Department"
+},
+{
+"id": "odisha-15-044",
+"q": "What was the total length of rural roads (Economic Survey 2017–18)?",
+"a": "36,128.34 km"
+},
+{
+"id": "odisha-15-045",
+"q": "Arrange Odisha's road types by length (Economic Survey 2017–18), longest first.",
+"a": "Rural roads 36,128 km\nUrban roads 18,591 km\nDistrict roads 16,271 km\nNational highways 4,837 km\nState highways 4,101 km"
+},
+{
+"id": "odisha-15-046",
+"q": "When was the Odisha Bridge and Construction Corporation (OB&CC) set up, and under which department?",
+"a": "1983, under the Works Department"
+},
+{
+"id": "odisha-15-047",
+"q": "Name the wings of the Works Department.",
+"a": "OB&CC, Design Planning and Investigation, Research Development and Quality Promotion, National Highways wing"
+},
+{
+"id": "odisha-15-048",
+"q": "When did Odisha take over the bus services of the old princely states?",
+"a": "1948, as State Transport Services"
+},
+{
+"id": "odisha-15-049",
+"q": "Which central Act of 1950 led to state transport corporations?",
+"a": "The Road Transport Corporations (RTC) Act"
+},
+{
+"id": "odisha-15-050",
+"q": "When was OSRTC set up, and where is its HQ?",
+"a": "15 May 1974; Bhubaneswar"
+},
+{
+"id": "odisha-15-051",
+"q": "How many depots or divisions does OSRTC have, as per the book?",
+"a": "23"
+},
+{
+"id": "odisha-15-052",
+"q": "When was RIDF set up, and who manages it?",
+"a": "1995–96, by the Government of India; managed by NABARD"
+},
+{
+"id": "odisha-15-053",
+"q": "What is RIDF for?",
+"a": "Loans to state governments and state corporations to finish ongoing rural infrastructure projects"
+},
+{
+"id": "odisha-15-054",
+"q": "When was PMGSY launched?",
+"a": "25 December 2000"
+},
+{
+"id": "odisha-15-055",
+"q": "What is PMGSY's aim?",
+"a": "All-weather road connectivity for rural villages"
+},
+{
+"id": "odisha-15-056",
+"q": "What was Odisha's rank in PMGSY work till 2017?",
+"a": "First"
+},
+{
+"id": "odisha-15-057",
+"q": "How many roads were built under PMGSY in Odisha by December 2017?",
+"a": "43,222 km, linking 19,862 habitations"
+},
+{
+"id": "odisha-15-058",
+"q": "When did the State Highways Development Programme (SHDP) start, and what does it do?",
+"a": "2013–14; widens single or intermediate-lane state highways to 2 lanes"
+},
+{
+"id": "odisha-15-059",
+"q": "How much SHDP road was widened by 2016–17?",
+"a": "About 1,213 km"
+},
+{
+"id": "odisha-15-060",
+"q": "When was Biju Gaon Gadi Yojana (BGGY) launched, and why?",
+"a": "February 2014; to run transport in rural villages and link them to towns"
+},
+{
+"id": "odisha-15-061",
+"q": "In how many phases is BGGY run?",
+"a": "Three: 12, 5 and 13 districts"
+},
+{
+"id": "odisha-15-062",
+"q": "When and where did Odisha's first train run, as per the book?",
+"a": "20 July 1896, Khordha to Bhubaneswar"
+},
+{
+"id": "odisha-15-063",
+"q": "Through how many districts do railway lines pass, as per the book?",
+"a": "24"
+},
+{
+"id": "odisha-15-064",
+"q": "How long was Odisha's rail network at the end of 2016–17?",
+"a": "2,606.267 km"
+},
+{
+"id": "odisha-15-065",
+"q": "Name the eight feeder lines listed by the book.",
+"a": "Nirgundi–Talcher–Angul, Khurda–Puri, Cuttack–Paradip, Naupada–Gunupur, Jajpur–Daitari, Vizianagaram–Raipur, Kottavalasa–Kirandul"
+},
+{
+"id": "odisha-15-066",
+"q": "What does the Visakhapatnam–Kirandul line via Koraput carry?",
+"a": "Iron ore from the Bastar plateau\n(Kirandul is now in Chhattisgarh. The book says Madhya Pradesh, as it was before 2000.)"
+},
+{
+"id": "odisha-15-067",
+"q": "What does the Koraput–Rayagada line link, and how long is it?",
+"a": "The Damanjodi (NALCO) bauxite area; about 164 km"
+},
+{
+"id": "odisha-15-068",
+"q": "Which two railway zones serve Odisha?",
+"a": "East Coast Railway and South Eastern Railway"
+},
+{
+"id": "odisha-15-069",
+"q": "This is the railway map of Odisha. Which zone has its headquarters at the main junction marked near the coast?",
+"a": "East Coast Railway, headquarters Bhubaneswar",
+"img": "img/odisha/rail-map.jpg"
+},
+{
+"id": "odisha-15-070",
+"q": "When was the East Coast Railway formed, and where is its HQ?",
+"a": "1 April 2003; Bhubaneswar"
+},
+{
+"id": "odisha-15-071",
+"q": "Which states does East Coast Railway cover?",
+"a": "Most of Odisha, plus parts of Andhra Pradesh and Chhattisgarh"
+},
+{
+"id": "odisha-15-072",
+"q": "Name East Coast Railway's divisions, as per the book.",
+"a": "Sambalpur, Khurda Road and Waltair\n(In 2025 a new Rayagada division was formed and Waltair moved to the new South Coast Railway zone. Not in the book)"
+},
+{
+"id": "odisha-15-073",
+"q": "When was the South Eastern Railway formed, and from what?",
+"a": "1 August 1955, from the old Bengal–Nagpur Railway"
+},
+{
+"id": "odisha-15-074",
+"q": "In which Odisha district does the South Eastern Railway pass, as per the book's answer key?",
+"a": "Sambalpur\n(Since 2003 the Sambalpur and Khurda Road divisions belong to East Coast Railway. SER still serves north Odisha.)"
+},
+{
+"id": "odisha-15-075",
+"q": "Which places does the book say are fully served by South Eastern Railway?",
+"a": "NALCO and Paradip port\n(Paradip is now served by East Coast Railway.)"
+},
+{
+"id": "odisha-15-076",
+"q": "When did Odisha sign for a mass rapid transit system between Bhubaneswar and Cuttack, and how long is it?",
+"a": "23 August 2014; about 30 km"
+},
+{
+"id": "odisha-15-077",
+"q": "Which two cities are called Odisha's twin cities?",
+"a": "Bhubaneswar and Cuttack"
+},
+{
+"id": "odisha-15-078",
+"q": "Name some new railway lines the state took up, as per the book.",
+"a": "Berhampur–Phulbani–Sambalpur, Bargarh–Nuapada via Padmapur, Bhadrachalam–Malkangiri, Lanjigarh–Talcher"
+},
+{
+"id": "odisha-15-079",
+"q": "Which two freight corridors did Odisha plan for its ports?",
+"a": "East Coast Dedicated Freight Corridor (Kharagpur–Vijayawada) and East–West Dedicated Freight Corridor (Jharsuguda side, as per the book)"
+},
+{
+"id": "odisha-15-080",
+"q": "Which upcoming ports were the freight corridors meant to serve?",
+"a": "Kirtania, Chudamani, Dhamra, Astaranga and Gopalpur"
+},
+{
+"id": "odisha-15-081",
+"q": "Which body manages air transport in Odisha?",
+"a": "The Directorate of Civil Aviation"
+},
+{
+"id": "odisha-15-082",
+"q": "How many airstrips and helipads did Odisha have (Economic Survey 2017–18)?",
+"a": "19 airstrips in 15 districts (12 state-owned) and 16 helipads"
+},
+{
+"id": "odisha-15-083",
+"q": "Which airport is Odisha's international airport?",
+"a": "Biju Patnaik International Airport, Bhubaneswar"
+},
+{
+"id": "odisha-15-084",
+"q": "Where did the state announce a full domestic airport, which is now Veer Surendra Sai Airport?",
+"a": "Jharsuguda (it opened in 2018)"
+},
+{
+"id": "odisha-15-085",
+"q": "Where were five greenfield airports planned?",
+"a": "Rayagada, Paradip, Dhamra, Angul and Kalinganagar"
+},
+{
+"id": "odisha-15-086",
+"q": "Which aerodromes were upgraded?",
+"a": "Jharsuguda, Gopalpur, Barbil and Rourkela"
+},
+{
+"id": "odisha-15-087",
+"q": "Where is the Savitri Jindal Airport?",
+"a": "Angul"
+},
+{
+"id": "odisha-15-088",
+"q": "Where is the Rasgovindpur airstrip?",
+"a": "Balasore, as per the book (the airfield lies just inside Mayurbhanj, near the Balasore border)"
+},
+{
+"id": "odisha-15-089",
+"q": "Where is the Charbatia airstrip?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-15-090",
+"q": "Where is the Hirakud airstrip?",
+"a": "Sambalpur"
+},
+{
+"id": "odisha-15-091",
+"q": "Where is the Utkela airstrip?",
+"a": "Bhawanipatna (Kalahandi)\n(The book spells it \"Utkala\".)"
+},
+{
+"id": "odisha-15-092",
+"q": "Where is Birasal airstrip?",
+"a": "Dhenkanal"
+},
+{
+"id": "odisha-15-093",
+"q": "Where is Satibhata airstrip?",
+"a": "Bargarh"
+},
+{
+"id": "odisha-15-094",
+"q": "Where is Therubali airport?",
+"a": "Rayagada"
+},
+{
+"id": "odisha-15-095",
+"q": "Where are Tonto aerodrome and Jeypore airport?",
+"a": "Barbil (Keonjhar) and Jeypore (Koraput)"
+},
+{
+"id": "odisha-15-096",
+"q": "Where are Lanjigarh, Phulbani and Kendujhar airstrips?",
+"a": "In Kalahandi, Kandhamal and Keonjhar districts"
+},
+{
+"id": "odisha-15-097",
+"q": "Where is Berhampur airport?",
+"a": "Brahmapur (Ganjam)"
+},
+{
+"id": "odisha-15-098",
+"q": "How many national waterways did the National Waterways Act 2016 declare?",
+"a": "111"
+},
+{
+"id": "odisha-15-099",
+"q": "How many national waterways serve Odisha?",
+"a": "Six (NW 5, 14, 22, 23, 64, 96)"
+},
+{
+"id": "odisha-15-100",
+"q": "How long is NW 5, and which states does it cover?",
+"a": "623 km; Odisha and West Bengal"
+},
+{
+"id": "odisha-15-101",
+"q": "Which rivers and canals make up NW 5?",
+"a": "Talcher–Dhamra stretch of the Brahmani, Kharsua, Tantighai, Pandua and Dudhei nallas, the Dhamra; Geonkhali–Charbatia stretch of the East Coast Canal; Charbatia–Dhamra stretch of the Matai and Mahanadi delta rivers"
+},
+{
+"id": "odisha-15-102",
+"q": "Which river is NW 14 on, and how long is it?",
+"a": "Baitarani; 49 km"
+},
+{
+"id": "odisha-15-103",
+"q": "Which rivers make up NW 22, and how long is it?",
+"a": "Birupa–Badi Genguti–Brahmani; 156 km"
+},
+{
+"id": "odisha-15-104",
+"q": "Which river is NW 23 on, and how long is it?",
+"a": "Budhabalanga; 56 km"
+},
+{
+"id": "odisha-15-105",
+"q": "Which river is NW 64 on, and how long is it?",
+"a": "Mahanadi; 425 km"
+},
+{
+"id": "odisha-15-106",
+"q": "Which river is NW 96 on, and which states does it cover?",
+"a": "Subarnarekha (314 km); Jharkhand, West Bengal and Odisha"
+},
+{
+"id": "odisha-15-107",
+"q": "How long does this chapter say Odisha's coastline is?",
+"a": "476 km\n(Other chapters and official figures use about 480 km.)"
+},
+{
+"id": "odisha-15-108",
+"q": "Name Odisha's important sea ports.",
+"a": "Paradip, Dhamra, Gopalpur, Chudamani"
+},
+{
+"id": "odisha-15-109",
+"q": "Which is Odisha's only major port?",
+"a": "Paradip"
+},
+{
+"id": "odisha-15-110",
+"q": "When was Paradip declared a major port, and which number?",
+"a": "March 1966; India's 8th major port"
+},
+{
+"id": "odisha-15-111",
+"q": "Where is Paradip port?",
+"a": "Jagatsinghpur district, where the Mahanadi meets the Bay of Bengal"
+},
+{
+"id": "odisha-15-112",
+"q": "What does \"Paradip\" mean, as per the book?",
+"a": "Sacred island"
+},
+{
+"id": "odisha-15-113",
+"q": "What kind of harbour is Paradip?",
+"a": "An artificial lagoon-type harbour"
+},
+{
+"id": "odisha-15-114",
+"q": "What cargo capacity does the book give Paradip?",
+"a": "80 million tonnes\n(It now handles well over 140 million tonnes a year. Not in the book)"
+},
+{
+"id": "odisha-15-115",
+"q": "Who runs Paradip port?",
+"a": "The Paradip Port Trust (now Paradip Port Authority), owned by the Government of India"
+},
+{
+"id": "odisha-15-116",
+"q": "What kind of port is Gopalpur, and where is it?",
+"a": "A natural deep-sea port near Berhampur, Ganjam, between Paradip and Visakhapatnam"
+},
+{
+"id": "odisha-15-117",
+"q": "Who runs Gopalpur port?",
+"a": "Adani Ports (since 2024)\n(The book says the Tata group. It was earlier run by the Shapoorji Pallonji group.)"
+},
+{
+"id": "odisha-15-118",
+"q": "Where is Dhamra port?",
+"a": "Bhadrak district, about 7 km from the old Dhamra port"
+},
+{
+"id": "odisha-15-119",
+"q": "When was the Dhamra port deal signed?",
+"a": "April 1998"
+},
+{
+"id": "odisha-15-120",
+"q": "Which companies formed the Dhamra Port Company Ltd (DPCL)?",
+"a": "Larsen & Toubro and Tata Steel (50:50)"
+},
+{
+"id": "odisha-15-121",
+"q": "What was Dhamra port's first capacity, and who took it over in 2014?",
+"a": "25 million tonnes a year; the Adani group"
+},
+{
+"id": "odisha-15-122",
+"q": "In which district are Palur and Bahuda Muhan ports?",
+"a": "Ganjam"
+},
+{
+"id": "odisha-15-123",
+"q": "In which district are Bali-Harichandi and Astaranga ports?",
+"a": "Puri"
+},
+{
+"id": "odisha-15-124",
+"q": "In which district is Chudamani port?",
+"a": "Bhadrak"
+},
+{
+"id": "odisha-15-125",
+"q": "In which district are Inchuri, Chandipur, Kirtania and Bahabalpur ports?",
+"a": "Balasore"
+},
+{
+"id": "odisha-15-126",
+"q": "In which district is Jatadhar Muhan port?",
+"a": "Jagatsinghpur"
+},
+{
+"id": "odisha-15-127",
+"q": "Which of these ports has an artificial lagoon: Bahabalpur, Chudamani, Chandipur, Paradip?",
+"a": "Paradip"
+},
+{
+"id": "odisha-15-128",
+"q": "True or false: BGGY started in February 2014, and it develops rural transport.",
+"a": "Both true"
+},
+{
+"id": "odisha-15-129",
+"q": "True or false: Most East Coast Railway routes run near the coast, and its HQ is Bhubaneswar.",
+"a": "Both true"
+},
+{
+"id": "odisha-15-130",
+"q": "Match each port with its district: Bali-Harichandi, Jatadhar Muhan, Kirtania, Palur.",
+"a": "Bali-Harichandi: Puri\nJatadhar Muhan: Jagatsinghpur\nKirtania: Balasore\nPalur: Ganjam"
+},
+{
+"id": "odisha-15-131",
+"q": "Match: Biju Patnaik International, Cuttack, Hirakud airstrip, Balasore with Sambalpur, Rasgovindpur, Bhubaneswar, Charbatia.",
+"a": "Biju Patnaik International: Bhubaneswar\nCuttack: Charbatia airstrip\nHirakud airstrip: Sambalpur\nBalasore: Rasgovindpur airstrip"
+},
+{
+"id": "odisha-15-132",
+"q": "Match each waterway with its river: NW 14, NW 23, NW 64, NW 96.",
+"a": "NW 14: Baitarani\nNW 23: Budhabalanga\nNW 64: Mahanadi\nNW 96: Subarnarekha"
+},
+{
+"id": "odisha-15-133",
+"q": "Odd one out: Cities on the Golden Quadrilateral: Balasore, Cuttack, Berhampur, Bhawanipatna.",
+"a": "Bhawanipatna"
+},
+{
+"id": "odisha-15-134",
+"q": "Odd one out: Road schemes: PMGSY, SHDP, BGGY, BGJY.",
+"a": "BGJY (electricity)"
+},
+{
+"id": "odisha-15-135",
+"q": "Odd one out: Ports of Balasore district: Chandipur, Kirtania, Inchuri, Palur.",
+"a": "Palur (Ganjam)"
+},
+{
+"id": "odisha-15-136",
+"q": "Odd one out: Odisha's national waterways: NW 5, NW 14, NW 64, NW 1.",
+"a": "NW 1 (Ganga)"
+},
+{
+"id": "odisha-15-137",
+"q": "Arrange by year: OSRTC, OB&CC, East Coast Railway, PMGSY.",
+"a": "OSRTC 1974, OB&CC 1983, PMGSY 2000, East Coast Railway 2003"
+}
+]
+}
