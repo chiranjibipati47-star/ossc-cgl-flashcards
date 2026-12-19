@@ -1,0 +1,627 @@
+{
+"id": "odisha-11",
+"name": "National Parks and Wildlife Sanctuaries of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-11-001",
+"q": "What is a national park?",
+"a": "A government-owned protected area where no encroachment or development is allowed"
+},
+{
+"id": "odisha-11-002",
+"q": "How many national parks does Odisha have (ENVIS)?",
+"a": "Two: Simlipal and Bhitarkanika"
+},
+{
+"id": "odisha-11-003",
+"q": "Where is Bhitarkanika National Park, and when was it set up?",
+"a": "North-east Kendrapara district; 1998 (the book's table says 1988)"
+},
+{
+"id": "odisha-11-004",
+"q": "What is the area of Bhitarkanika National Park?",
+"a": "145 sq km (surrounded by Bhitarkanika Wildlife Sanctuary)"
+},
+{
+"id": "odisha-11-005",
+"q": "Bhitarkanika National Park is one of how many marine protected areas of Odisha?",
+"a": "Five"
+},
+{
+"id": "odisha-11-006",
+"q": "Name animals of Bhitarkanika National Park.",
+"a": "Saltwater crocodile, white crocodile, Indian python, king cobra, black ibis"
+},
+{
+"id": "odisha-11-007",
+"q": "Name plants of Bhitarkanika National Park.",
+"a": "Sundari, Thespesia, teak, salia, bamboo, babool, palas, indigo bush"
+},
+{
+"id": "odisha-11-008",
+"q": "Where is Simlipal National Park, and when was it set up?",
+"a": "Mayurbhanj district (north-east Odisha); 1980"
+},
+{
+"id": "odisha-11-009",
+"q": "What is the area of Simlipal National Park?",
+"a": "845.70 sq km"
+},
+{
+"id": "odisha-11-010",
+"q": "How many rivers flow through Simlipal National Park?",
+"a": "Twelve, including the Budhabalanga, Palpala and Deo"
+},
+{
+"id": "odisha-11-011",
+"q": "What is unique about Simlipal?",
+"a": "It is a national park, a tiger reserve, a sanctuary and a biosphere reserve at once"
+},
+{
+"id": "odisha-11-012",
+"q": "Name animals of Simlipal National Park.",
+"a": "Tiger (Royal Bengal), Asian elephant, gaur, four-horned antelope, leopard, sloth bear, spotted and barking deer, sambar, langur"
+},
+{
+"id": "odisha-11-013",
+"q": "Which waterfalls are in Simlipal?",
+"a": "Joranda (about 150 m) and Barehipani (about 400 m)"
+},
+{
+"id": "odisha-11-014",
+"q": "What is a wildlife sanctuary?",
+"a": "A protected area that allows limited human activity"
+},
+{
+"id": "odisha-11-015",
+"q": "How many wildlife sanctuaries does Odisha have (ENVIS, as per the book)?",
+"a": "19"
+},
+{
+"id": "odisha-11-016",
+"q": "Which is the largest wildlife sanctuary of Odisha?",
+"a": "Gahirmatha (Marine) Wildlife Sanctuary, 1,435 sq km"
+},
+{
+"id": "odisha-11-017",
+"q": "Which is the smallest wildlife sanctuary of Odisha?",
+"a": "Nandankanan Wildlife Sanctuary, 14.16 sq km"
+},
+{
+"id": "odisha-11-018",
+"q": "Which sanctuary is also called Ushakothi Sanctuary?",
+"a": "Badrama Wildlife Sanctuary (Sambalpur)"
+},
+{
+"id": "odisha-11-019",
+"q": "When was Badrama Sanctuary set up, and how big is it?",
+"a": "1962; 304.03 sq km (the oldest sanctuary in the book's list)"
+},
+{
+"id": "odisha-11-020",
+"q": "Which reserve forests form Badrama Sanctuary?",
+"a": "Badrama, Ushakothi, Binjipali and Kansar reserve forests"
+},
+{
+"id": "odisha-11-021",
+"q": "Name animals of Badrama Sanctuary.",
+"a": "Tiger, elephant, leopard, hyena, gaur, wild boar, spotted deer, sambar, bear, porcupine"
+},
+{
+"id": "odisha-11-022",
+"q": "Where is Bhitarkanika Wildlife Sanctuary, and when was it set up?",
+"a": "Brahmani–Baitarani estuary, north-east Kendrapara; 1975"
+},
+{
+"id": "odisha-11-023",
+"q": "What is the area of Bhitarkanika Wildlife Sanctuary?",
+"a": "672 sq km\n(The book says 525 sq km. Official figures give 672 sq km.)"
+},
+{
+"id": "odisha-11-024",
+"q": "When do Olive Ridley turtles come to the beaches near Bhitarkanika?",
+"a": "January to April"
+},
+{
+"id": "odisha-11-025",
+"q": "Name animals of Bhitarkanika Wildlife Sanctuary.",
+"a": "Saltwater crocodile, hyena, fishing cat, jungle cat, civet, porcupine, wild boar, spotted deer, sambar, storks, Asian openbill, egrets, black ibis, cormorants, darters"
+},
+{
+"id": "odisha-11-026",
+"q": "Where is Satkosia Gorge Sanctuary, and when was it set up?",
+"a": "Angul (with Boudh, Nayagarh and Cuttack); 1976"
+},
+{
+"id": "odisha-11-027",
+"q": "What is the area of Satkosia Gorge Sanctuary?",
+"a": "795.52 sq km\n(The book says 745.52 sq km. With Baisipalli's 168.35 sq km, 795.52 makes the 963.87 sq km tiger reserve.)"
+},
+{
+"id": "odisha-11-028",
+"q": "Which river forms the Satkosia Gorge?",
+"a": "The Mahanadi"
+},
+{
+"id": "odisha-11-029",
+"q": "Where is the Gharial Research and Conservation Unit of Satkosia?",
+"a": "Tikarpada"
+},
+{
+"id": "odisha-11-030",
+"q": "Name animals of Satkosia Gorge Sanctuary.",
+"a": "Gharial, elephant, leopard, gaur, sloth bear, giant squirrel, mugger"
+},
+{
+"id": "odisha-11-031",
+"q": "Where is Simlipal Wildlife Sanctuary, and when was it set up?",
+"a": "Mayurbhanj; 1979 (about 1,354.30 sq km)"
+},
+{
+"id": "odisha-11-032",
+"q": "Name animals of Simlipal Wildlife Sanctuary.",
+"a": "Tiger, elephant, panther, gaur, pangolin, four-horned antelope, red jungle fowl, crested serpent eagle, grey hornbill, peafowl, hill myna"
+},
+{
+"id": "odisha-11-033",
+"q": "Where is Nandankanan Wildlife Sanctuary, and when was it set up?",
+"a": "Khurda, in the Chandaka forests; 1979 (14.16 sq km)"
+},
+{
+"id": "odisha-11-034",
+"q": "What world first does Nandankanan have for pangolins?",
+"a": "The only conservation breeding centre of Indian pangolins in the world"
+},
+{
+"id": "odisha-11-035",
+"q": "Which sanctuary is famed for the world's biggest collection of white tigers?",
+"a": "Nandankanan"
+},
+{
+"id": "odisha-11-036",
+"q": "Where is Baisipalli Sanctuary, and when was it set up?",
+"a": "Nayagarh; 1981 (168.35 sq km), next to Satkosia"
+},
+{
+"id": "odisha-11-037",
+"q": "Name animals of Baisipalli Sanctuary.",
+"a": "Elephant, tiger, leopard, water birds, python, king cobra"
+},
+{
+"id": "odisha-11-038",
+"q": "Where is Chandaka-Dampara Sanctuary, and when was it set up?",
+"a": "Khurda and Cuttack; 1982, as an elephant reserve (175.79 sq km)"
+},
+{
+"id": "odisha-11-039",
+"q": "Name animals of Chandaka-Dampara Sanctuary.",
+"a": "Indian elephant, leopard, chital, barking deer, mouse deer, pangolin, sloth bear, hyena, peafowl, red jungle fowl"
+},
+{
+"id": "odisha-11-040",
+"q": "Where is Balukhand-Konark Sanctuary, and when was it set up?",
+"a": "Puri coast between Puri and Konark; 1984 (71.72 sq km)"
+},
+{
+"id": "odisha-11-041",
+"q": "Name animals of Balukhand-Konark Sanctuary.",
+"a": "Blackbuck, spotted deer, monkey, jungle cat, hyena, mongoose, jackal"
+},
+{
+"id": "odisha-11-042",
+"q": "Which sanctuary of Odisha lies along the sea coast between Puri and Konark?",
+"a": "Balukhand-Konark Wildlife Sanctuary"
+},
+{
+"id": "odisha-11-043",
+"q": "Which sanctuary is also called Nalabana Bird Sanctuary?",
+"a": "Chilika Wildlife Sanctuary (an island in Chilika Lake)"
+},
+{
+"id": "odisha-11-044",
+"q": "When was Nalabana set up, and how big is it?",
+"a": "1987; 15.53 sq km (Khurda, Puri and Ganjam)"
+},
+{
+"id": "odisha-11-045",
+"q": "What happens to Nalabana in the monsoon?",
+"a": "It is fully under water"
+},
+{
+"id": "odisha-11-046",
+"q": "What share of Chilika's migratory bird species visit Nalabana?",
+"a": "About 60%"
+},
+{
+"id": "odisha-11-047",
+"q": "Which dolphins are found in Chilika?",
+"a": "Endangered Irrawaddy dolphins (bottlenose dolphins are also seen)"
+},
+{
+"id": "odisha-11-048",
+"q": "Name birds of Chilika's sanctuary.",
+"a": "White-bellied sea eagle, greylag goose, purple moorhen, jacana, herons, flamingos"
+},
+{
+"id": "odisha-11-049",
+"q": "Which island of Chilika is a haven for birds?",
+"a": "Birds Island"
+},
+{
+"id": "odisha-11-050",
+"q": "Where is Sunabeda Sanctuary, and when was it set up?",
+"a": "Nuapada; 1988 (500 sq km per the book; some sources give 600 sq km)"
+},
+{
+"id": "odisha-11-051",
+"q": "Which Chhattisgarh sanctuaries adjoin Sunabeda?",
+"a": "Sitanadi and Udanti"
+},
+{
+"id": "odisha-11-052",
+"q": "Name animals of Sunabeda Sanctuary.",
+"a": "Wild water buffalo, tiger, leopard, hyena, gaur, nilgai, barking and spotted deer; about 200 bird species"
+},
+{
+"id": "odisha-11-053",
+"q": "Why is Sunabeda important for wild buffalo?",
+"a": "It is a migration link for wild buffalo between Odisha and Chhattisgarh"
+},
+{
+"id": "odisha-11-054",
+"q": "Where is Gahirmatha Marine Sanctuary, and when was it set up?",
+"a": "Kendrapara; 1997 (1,435 sq km)"
+},
+{
+"id": "odisha-11-055",
+"q": "Which is the only marine sanctuary of Odisha?",
+"a": "Gahirmatha"
+},
+{
+"id": "odisha-11-056",
+"q": "Which beach is the world's largest nesting beach of Olive Ridley turtles?",
+"a": "Gahirmatha"
+},
+{
+"id": "odisha-11-057",
+"q": "Which sanctuary is the habitat of the Chousingha and borders the Hirakud reservoir?",
+"a": "Debrigarh (Sambalpur/Bargarh)\n(The book puts this line under Balukhand-Konark, which is on the Puri coast.)"
+},
+{
+"id": "odisha-11-058",
+"q": "Give the year, district and area of Debrigarh Sanctuary.",
+"a": "1985, Sambalpur, 346.91 sq km"
+},
+{
+"id": "odisha-11-059",
+"q": "Give the year, district and area of Hadgarh Sanctuary.",
+"a": "1978, Keonjhar (and Mayurbhanj), 191.06 sq km"
+},
+{
+"id": "odisha-11-060",
+"q": "Give the year, district and area of Karlapat Sanctuary.",
+"a": "1992, Kalahandi, 147.66 sq km"
+},
+{
+"id": "odisha-11-061",
+"q": "Give the year, district and area of Khalasuni Sanctuary.",
+"a": "1982, Sambalpur, 116 sq km"
+},
+{
+"id": "odisha-11-062",
+"q": "Give the year, district and area of Kotagarh Sanctuary.",
+"a": "1981, Kandhamal (Phulbani), 399.50 sq km"
+},
+{
+"id": "odisha-11-063",
+"q": "Give the year, district and area of Kuldiha Sanctuary.",
+"a": "1984, Balasore, 272.75 sq km"
+},
+{
+"id": "odisha-11-064",
+"q": "Give the year, district and area of Lakhari Valley Sanctuary.",
+"a": "1985, Gajapati, 185.87 sq km (the book's other table says Ganjam)"
+},
+{
+"id": "odisha-11-065",
+"q": "Give the year, district and area of Kapilash Sanctuary.",
+"a": "2011, Dhenkanal, 125.50 sq km (the newest in the list)"
+},
+{
+"id": "odisha-11-066",
+"q": "Match the sanctuaries with their districts: Baisipalli, Karlapat, Kapilash, Kotagarh.",
+"a": "Baisipalli: Nayagarh\nKarlapat: Kalahandi\nKapilash: Dhenkanal\nKotagarh: Kandhamal"
+},
+{
+"id": "odisha-11-067",
+"q": "What is a wildlife reserve?",
+"a": "A protected area managed for conservation and research of a particular species"
+},
+{
+"id": "odisha-11-068",
+"q": "When did Simlipal become a tiger reserve, and how big is it?",
+"a": "1956 (as per the book); about 2,750 sq km"
+},
+{
+"id": "odisha-11-069",
+"q": "When was Simlipal brought under Project Tiger?",
+"a": "1973, as one of the first 9 tiger reserves"
+},
+{
+"id": "odisha-11-070",
+"q": "How many plant and orchid species does Simlipal Tiger Reserve have?",
+"a": "About 1,352 plants and 94 orchids (35 endemic)"
+},
+{
+"id": "odisha-11-071",
+"q": "Which protected areas form the Mayurbhanj Elephant Reserve?",
+"a": "Simlipal Tiger Reserve, Hadgarh Sanctuary and Kuldiha Sanctuary"
+},
+{
+"id": "odisha-11-072",
+"q": "When was the Mayurbhanj Elephant Reserve set up, and how big is it?",
+"a": "2001; 3,214 sq km (Mayurbhanj, Balasore, Bhadrak, Keonjhar)"
+},
+{
+"id": "odisha-11-073",
+"q": "On which river is the Hadgarh reservoir?",
+"a": "The Salandi"
+},
+{
+"id": "odisha-11-074",
+"q": "When was the Mahanadi Elephant Reserve set up, and where?",
+"a": "2002; Angul, Cuttack, Nayagarh, Kandhamal and Dhenkanal (about 1,038 sq km)"
+},
+{
+"id": "odisha-11-075",
+"q": "When was the Sambalpur Elephant Reserve set up, and how big is it?",
+"a": "2002; 427 sq km (Sambalpur, Sundargarh, Jharsuguda), including Badrama"
+},
+{
+"id": "odisha-11-076",
+"q": "When was Satkosia Tiger Reserve set up, and which sanctuaries form it?",
+"a": "2007; Satkosia Gorge and Baisipalli sanctuaries (963.87 sq km)"
+},
+{
+"id": "odisha-11-077",
+"q": "In which districts is Satkosia Tiger Reserve?",
+"a": "Cuttack, Nayagarh, Angul and Boudh"
+},
+{
+"id": "odisha-11-078",
+"q": "Which reptiles is Satkosia Tiger Reserve known for?",
+"a": "Gharial, mugger crocodile and freshwater turtles"
+},
+{
+"id": "odisha-11-079",
+"q": "How many elephants live in Satkosia Tiger Reserve, as per the book?",
+"a": "About 155"
+},
+{
+"id": "odisha-11-080",
+"q": "Which vulnerable bird flocks are seen in Satkosia?",
+"a": "Indian skimmers"
+},
+{
+"id": "odisha-11-081",
+"q": "Which sanctuaries of Odisha are tiger reserves?",
+"a": "Simlipal and Satkosia"
+},
+{
+"id": "odisha-11-082",
+"q": "Which are Odisha's Ramsar sites in the book?",
+"a": "Chilika Lake (1981) and Bhitarkanika (2002)"
+},
+{
+"id": "odisha-11-083",
+"q": "Where does Simlipal lie geographically?",
+"a": "At the northern edge of the Deccan plateau and southern edge of the lower Gangetic plains, next to the Chota Nagpur highlands"
+},
+{
+"id": "odisha-11-084",
+"q": "When was Simlipal Biosphere Reserve set up, and how big is it?",
+"a": "1994; 4,374 sq km"
+},
+{
+"id": "odisha-11-085",
+"q": "When did Simlipal join UNESCO's World Network of Biosphere Reserves? (Not in the book)",
+"a": "2009"
+},
+{
+"id": "odisha-11-086",
+"q": "What share of Odisha's tigers live in Simlipal Biosphere Reserve, as per the book?",
+"a": "Over 50%"
+},
+{
+"id": "odisha-11-087",
+"q": "Name birds of Simlipal Biosphere Reserve.",
+"a": "Red-breasted falconet, grey-headed fish eagle, white-eared bulbul, long-tailed minivet, common sandpiper"
+},
+{
+"id": "odisha-11-088",
+"q": "Which forests mark western Odisha's biodiversity?",
+"a": "Gandhamardan and Badrama forest ranges, with the Hirakud reservoir"
+},
+{
+"id": "odisha-11-089",
+"q": "Where are the Bhitarkanika mangroves, and how big are they?",
+"a": "Brahmani, Baitarani and Dhamra delta; about 3,000 sq km"
+},
+{
+"id": "odisha-11-090",
+"q": "What is Bhitarkanika's rank among Indian mangroves?",
+"a": "Second largest after the Sundarbans"
+},
+{
+"id": "odisha-11-091",
+"q": "When was Bhitarkanika named a Ramsar site?",
+"a": "19 August 2002 (the book says \"by UNESCO\"; Ramsar sites are named under the Ramsar Convention)"
+},
+{
+"id": "odisha-11-092",
+"q": "How many of India's mangrove species are in Bhitarkanika, as per the book?",
+"a": "55 of 58"
+},
+{
+"id": "odisha-11-093",
+"q": "Which three protected areas make up the Bhitarkanika region?",
+"a": "Bhitarkanika Wildlife Sanctuary, Bhitarkanika National Park, Gahirmatha Marine Sanctuary"
+},
+{
+"id": "odisha-11-094",
+"q": "Which dolphins are found in Gahirmatha's waters?",
+"a": "Gangetic, humpback and Irrawaddy dolphins"
+},
+{
+"id": "odisha-11-095",
+"q": "When was Chilika named a Ramsar site?",
+"a": "1981"
+},
+{
+"id": "odisha-11-096",
+"q": "How many rivers and rivulets drain into Chilika?",
+"a": "52"
+},
+{
+"id": "odisha-11-097",
+"q": "What is Chilika's claim for migratory birds?",
+"a": "The largest wintering ground for migratory waterfowl on the Indian subcontinent"
+},
+{
+"id": "odisha-11-098",
+"q": "Where is Nandankanan Zoological Park, and when was it set up?",
+"a": "Bhubaneswar, in the Chandaka forests; 1960"
+},
+{
+"id": "odisha-11-099",
+"q": "What does \"Nandankanan\" mean?",
+"a": "Garden of Pleasure"
+},
+{
+"id": "odisha-11-100",
+"q": "What gharial first did Nandankanan achieve?",
+"a": "India's first gharial breeding centre; gharials born in captivity in 1980"
+},
+{
+"id": "odisha-11-101",
+"q": "When did Nandankanan join WAZA?",
+"a": "2009, the first zoo in India to do so"
+},
+{
+"id": "odisha-11-102",
+"q": "For which big cat was Nandankanan the first breeding place?",
+"a": "Black panther"
+},
+{
+"id": "odisha-11-103",
+"q": "Which lake lies in Nandankanan?",
+"a": "Kanjia Lake, about 66 ha (the book spells it \"Kania\")"
+},
+{
+"id": "odisha-11-104",
+"q": "What is the area of Nandankanan Zoological Park?",
+"a": "About 4 sq km (400 hectares)"
+},
+{
+"id": "odisha-11-105",
+"q": "How many white tigers does Nandankanan have, as per the book?",
+"a": "Over 34"
+},
+{
+"id": "odisha-11-106",
+"q": "How many orchid species are found in Odisha, as per the Nandankanan section?",
+"a": "About 130 (the Orchid House is over 5,000 sq ft)"
+},
+{
+"id": "odisha-11-107",
+"q": "How many aquaria does Nandankanan have?",
+"a": "34"
+},
+{
+"id": "odisha-11-108",
+"q": "When was Project Tiger launched?",
+"a": "1973"
+},
+{
+"id": "odisha-11-109",
+"q": "When was the Odisha Wildlife Organisation formed?",
+"a": "1974"
+},
+{
+"id": "odisha-11-110",
+"q": "When was crocodile conservation started in Odisha?",
+"a": "1974–75"
+},
+{
+"id": "odisha-11-111",
+"q": "Where are Odisha's crocodile breeding centres?",
+"a": "Nandankanan, Ramatirtha and Satkosia Gorge"
+},
+{
+"id": "odisha-11-112",
+"q": "Which species is Ramatirtha known for conserving?",
+"a": "Crocodiles (mugger)"
+},
+{
+"id": "odisha-11-113",
+"q": "When did sea turtle conservation start in Odisha?",
+"a": "1976"
+},
+{
+"id": "odisha-11-114",
+"q": "What is \"Arribada\"?",
+"a": "Mass, synchronised nesting of Olive Ridley turtles"
+},
+{
+"id": "odisha-11-115",
+"q": "What share of the world's Olive Ridley turtles nest on Odisha's coast, as per the book?",
+"a": "About 50%"
+},
+{
+"id": "odisha-11-116",
+"q": "Name the three mass nesting sites of Olive Ridley turtles in Odisha.",
+"a": "Gahirmatha (Dhamra mouth), Devi river mouth and Rushikulya river mouth"
+},
+{
+"id": "odisha-11-117",
+"q": "When was Project Elephant launched?",
+"a": "1992\n(The book says 1991. Project Elephant started in February 1992.)"
+},
+{
+"id": "odisha-11-118",
+"q": "True or false: Arribada is the mass nesting of Olive Ridleys, and Gahirmatha is one of their few nesting beaches.",
+"a": "True, both"
+},
+{
+"id": "odisha-11-119",
+"q": "True or false: Simlipal shelters Royal Bengal tigers and many medicinal and aromatic plants.",
+"a": "True, both"
+},
+{
+"id": "odisha-11-120",
+"q": "Which pair is wrong: Chilika–Irrawaddy dolphin, Bhitarkanika–Asiatic elephant, Sunabeda–wild buffalo, Nandankanan–Indian pangolin?",
+"a": "Bhitarkanika–Asiatic elephant"
+},
+{
+"id": "odisha-11-121",
+"q": "Odd one out: Elephant reserves: Mayurbhanj, Mahanadi, Sambalpur, Satkosia.",
+"a": "Satkosia (a tiger reserve)"
+},
+{
+"id": "odisha-11-122",
+"q": "Odd one out: Kendrapara protected areas: Bhitarkanika NP, Bhitarkanika WLS, Gahirmatha, Nalabana.",
+"a": "Nalabana (Chilika)"
+},
+{
+"id": "odisha-11-123",
+"q": "Odd one out: Sanctuaries in Sambalpur: Badrama, Khalasuni, Debrigarh, Kuldiha.",
+"a": "Kuldiha (Balasore)"
+},
+{
+"id": "odisha-11-124",
+"q": "Arrange in order of creation: Bhitarkanika WLS, Badrama, Gahirmatha, Satkosia Tiger Reserve.",
+"a": "Badrama (1962), Bhitarkanika WLS (1975), Gahirmatha (1997), Satkosia TR (2007)"
+}
+]
+}
