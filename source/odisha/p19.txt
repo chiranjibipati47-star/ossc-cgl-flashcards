@@ -1,0 +1,58 @@
+## Odisha Judiciary
+What is the highest court in Odisha? || The Orissa High Court
+What does a High Court consist of? || A Chief Justice and other judges
+Which Article says every state shall have a High Court? || Article 214
+Under which High Court were Bihar and Odisha in 1912? || Calcutta High Court
+When was Odisha put under the Patna High Court, and under which law? || 9 February 1916, under Section 113 of the Government of India Act 1915
+When and where did the Patna High Court first sit in Odisha? || 18 May 1916, at Cuttack (circuit court)
+Did Odisha get its own High Court when it became a province in 1936? || No
+Under which order and law was the Orissa High Court created? || The Orissa High Court Order 1948, under Section 229(1) of the Government of India Act 1935 (issued 30 April 1948)
+When was the Orissa High Court opened, and where is it? || 26 July 1948, at Cuttack
+[img/odisha/high-court.jpg] Which building is this? || The Orissa High Court, Cuttack
+What are a High Court's two kinds of jurisdiction? || Original and appellate
+Which Article lets a High Court issue writs? || Article 226
+Which Article gives the Supreme Court its writ power? || Article 32
+Besides writs, what does a High Court's original jurisdiction cover? || Admiralty, probate, matrimonial and contempt of court cases
+True or false: A High Court can make rules for its business, and it can punish contempt of itself. || Both true
+What does a High Court's appellate jurisdiction cover? || Both civil and criminal cases
+From which courts do civil appeals reach the High Court? || Munsif courts and District Judges
+From which courts do criminal appeals reach the High Court? || Sessions and Additional Sessions Judges
+Who can extend or exclude a High Court's jurisdiction over a Union Territory? || Parliament
+True or false: Parliament can make laws on the jurisdiction of all courts, and it can legislate on Concurrent List subjects. || Both true
+Why does the Constitution not spell out High Court powers in detail? || High Courts already existed with well-defined powers before the Constitution
+Which Article gives a High Court superintendence over lower courts? || Article 227
+Over which courts does a High Court NOT have superintendence? || Courts and tribunals of the armed forces
+What can a High Court do under its power of superintendence? || Make general rules and forms for lower courts' practice, and set how their books and accounts are kept
+True or false: The High Court supervises all courts in the state, including armed forces courts. || First true; second false
+True or false: The Constitution puts no limit on a High Court's superintendence, and the Supreme Court has the same power over High Courts. || First true; second false, as per the book
+True or false: Any party can ask the High Court to use its revision power, but it cannot act on its own (suo motu). || First true; second false, as per the book
+When can a High Court take over a case from a lower court? || When it involves a substantial question of law on interpreting the Constitution
+What can the High Court do after taking over such a case? || Decide the case itself, or settle the legal question and send it back to the lower court
+Who appoints the Chief Justice of a High Court? || The President, after consulting the Chief Justice of India and the Governor
+At what age does a High Court judge retire? || 62
+What was the sanctioned strength of the Orissa High Court, as per the book? || 27 judges (it has since been raised)
+Who was the first Chief Justice of Orissa High Court? || Justice Bira Kishore Ray (also CJ when India became a Republic)
+Who was the first woman judge of the Orissa High Court? || Justice Amiya Kumari Padhi
+Who was Chief Justice of Orissa in March 2019, as per the book? || Justice Kalpesh Satyendra Jhaveri
+Who served longest as Chief Justice of Orissa? || Justice R. L. Narasimham
+Which Chief Justice of Orissa later became Chief Justice of India? || Ranganath Misra (21st CJI, 25 September 1990 to 24 November 1991)\n(The book misprints 1900.)
+When was Ranganath Misra Chief Justice of Orissa? || 1981–1983
+Who was the first Chief Justice of Orissa to serve as (acting) Governor? || Justice Ranganath Misra
+Which judges from Orissa High Court became Chief Justice of India? || Ranganath Misra, G. B. Pattanaik and Dipak Misra\n(The book calls all three Chief Justices of Orissa. G. B. Pattanaik and Dipak Misra were judges there but became Chief Justices of other High Courts.)
+Under whom do subordinate courts work? || The High Court
+What is the highest court in a district? || The District and Sessions Judge's court
+Who appoints a District Judge? || The Governor, in consultation with the High Court's Chief Justice
+What is a District Judge called when hearing criminal cases? || Sessions Judge
+Name other officers in district courts. || Chief Judicial Magistrate (CJM) and Civil Judges I and II
+Who looks after the administrative work of district courts? || The Chief Judicial Magistrate
+What is a special court? || A court with limited jurisdiction set up under a special Act, e.g. SC/ST Act 1989 or anti-corruption laws
+Which courts act as special courts for honour killing and violence cases? || SDJM court, Nabarangpur, and 2nd Additional District and Sessions Judge court, Berhampur
+What do Lok Adalats do? || Settle disputes by compromise to save court time; led by a sitting or retired judge
+How many permanent Lok Adalats does Odisha have? || 13
+Where are the permanent Lok Adalats? || Undivided districts of Cuttack, Ganjam, Dhenkanal, Sambalpur, Balasore, Sundargarh, Balangir, Mayurbhanj (Baripada), Koraput (Jeypore), Keonjhar, Puri, Kalahandi (Bhawanipatna), and Bhubaneswar
+What is a Lokayukta? || A state anti-corruption body that probes complaints against politicians and officials
+When did Odisha pass its Lokayukta Bill? || 14 February 2014 (the first state to do so after the Lokpal Act 2013)
+Match: Article 214, 226, 227, 32. || 214: A High Court for each state\n226: High Court writs\n227: Superintendence of lower courts\n32: Supreme Court writs
+Arrange in order: Calcutta HC jurisdiction, Patna HC sitting at Cuttack, Odisha province, Orissa High Court. || Calcutta HC (1912), Patna HC at Cuttack (1916), Odisha province (1936), Orissa High Court (1948)
+Odd one out: Original jurisdiction of a High Court: Admiralty, Probate, Matrimonial, Budget. || Budget
+Odd one out: Chief Justices of India linked to Orissa High Court: Ranganath Misra, G. B. Pattanaik, Dipak Misra, Bira Kishore Ray. || Bira Kishore Ray (first CJ of Orissa, not CJI)

@@ -1,0 +1,498 @@
+{
+"id": "odisha-18",
+"name": "Administrative Set-up of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-18-001",
+"q": "What are the three organs of Odisha's government?",
+"a": "The Executive, the Legislature and the Judiciary"
+},
+{
+"id": "odisha-18-002",
+"q": "Where are Odisha's Vidhan Sabha and Secretariat?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-18-003",
+"q": "What kind of legislature does Odisha have?",
+"a": "Unicameral: only a Legislative Assembly, no Legislative Council"
+},
+{
+"id": "odisha-18-004",
+"q": "Which Article lets a state choose one House or two?",
+"a": "Article 169"
+},
+{
+"id": "odisha-18-005",
+"q": "What makes up the Odisha legislature?",
+"a": "The Governor (appointed by the President) and the Legislative Assembly"
+},
+{
+"id": "odisha-18-006",
+"q": "Under which order did Odisha become a province on 1 April 1936?",
+"a": "The Government of India (Constitution of Orissa) Order, 1936"
+},
+{
+"id": "odisha-18-007",
+"q": "Which areas were joined to form Odisha province?",
+"a": "Parts of Bihar–Odisha province, Madras Presidency and the Central Provinces"
+},
+{
+"id": "odisha-18-008",
+"q": "Why was 1 April 1936 a landmark for India?",
+"a": "It was the first time a province was formed on the basis of language"
+},
+{
+"id": "odisha-18-009",
+"q": "Until when was Odisha under the Governor's personal rule?",
+"a": "The end of March 1937"
+},
+{
+"id": "odisha-18-010",
+"q": "When was Odisha's first pre-Independence assembly formed?",
+"a": "3 February 1937"
+},
+{
+"id": "odisha-18-011",
+"q": "When was Odisha's first post-Independence assembly formed?",
+"a": "20 February 1952 (after the 1952 elections)"
+},
+{
+"id": "odisha-18-012",
+"q": "When was the Odisha assembly first elected after Independence?",
+"a": "1952"
+},
+{
+"id": "odisha-18-013",
+"q": "Who was the first Leader of the House before Independence?",
+"a": "Maharaja Krushna Chandra Gajapati"
+},
+{
+"id": "odisha-18-014",
+"q": "Who was the first Leader of the House after Independence?",
+"a": "Harekrushna Mahatab"
+},
+{
+"id": "odisha-18-015",
+"q": "Who was the first woman Leader of the Odisha assembly?",
+"a": "Nandini Satpathy"
+},
+{
+"id": "odisha-18-016",
+"q": "How many seats does the Odisha Legislative Assembly have?",
+"a": "147"
+},
+{
+"id": "odisha-18-017",
+"q": "What was the make-up of the 15th assembly, as per the book?",
+"a": "147 members, including 12 women, 35 ST and 25 SC members\n(The 17th assembly was elected in 2024. Not in the book)"
+},
+{
+"id": "odisha-18-018",
+"q": "Which building is this?",
+"a": "The Odisha Legislative Assembly, Bhubaneswar",
+"img": "img/odisha/assembly.jpg"
+},
+{
+"id": "odisha-18-019",
+"q": "When was the assembly building opened, and by whom?",
+"a": "12 February 1961, by Dr Sarvepalli Radhakrishnan (during the third assembly)"
+},
+{
+"id": "odisha-18-020",
+"q": "Who was Chief Minister when the assembly building opened?",
+"a": "Harekrushna Mahatab (he served till 25 February 1961)\n(The book says Biju Patnaik, who became CM only in June 1961.)"
+},
+{
+"id": "odisha-18-021",
+"q": "Which statements about the assembly building are false: opened by Rajendra Prasad; opened in 1961; Nandini Satpathy was CM?",
+"a": "Rajendra Prasad and Nandini Satpathy (it was opened by Radhakrishnan)"
+},
+{
+"id": "odisha-18-022",
+"q": "What is the assembly's main job?",
+"a": "Passing bills, which become law with the assent of the Governor or the President"
+},
+{
+"id": "odisha-18-023",
+"q": "On which lists can the state legislature make laws?",
+"a": "The State List and the Concurrent List (Seventh Schedule)"
+},
+{
+"id": "odisha-18-024",
+"q": "What happens if a state law on a Concurrent subject clashes with a Union law?",
+"a": "The state law is void to the extent of the clash"
+},
+{
+"id": "odisha-18-025",
+"q": "When can Parliament make laws on State List subjects?",
+"a": "During an emergency"
+},
+{
+"id": "odisha-18-026",
+"q": "What qualifications must an MLA have?",
+"a": "Be a citizen of India, at least 25 years old, and meet conditions set by Parliament"
+},
+{
+"id": "odisha-18-027",
+"q": "True or false: An MLA must be at least 25, and must be a citizen of Odisha.",
+"a": "First true; second false (citizen of India)"
+},
+{
+"id": "odisha-18-028",
+"q": "How long is the assembly's term?",
+"a": "5 years from its first meeting"
+},
+{
+"id": "odisha-18-029",
+"q": "Which Article says the first session begins with the Governor's address?",
+"a": "Article 176(1)"
+},
+{
+"id": "odisha-18-030",
+"q": "How does the assembly control the executive?",
+"a": "By asking ministers direct and supplementary questions"
+},
+{
+"id": "odisha-18-031",
+"q": "Which Article deals with the state's annual financial statement (budget)?",
+"a": "Article 202"
+},
+{
+"id": "odisha-18-032",
+"q": "Where can a Money Bill be introduced, and how long can a Council hold it?",
+"a": "Only in the Assembly; a Council must return it within 14 days"
+},
+{
+"id": "odisha-18-033",
+"q": "What are the assembly's electoral functions?",
+"a": "Elected MLAs help elect the President, elect Rajya Sabha members, and elect the Speaker and Deputy Speaker"
+},
+{
+"id": "odisha-18-034",
+"q": "What are the Speaker's main duties?",
+"a": "Presides over the House, certifies bills before they go to the Governor, decides if a bill is a Money Bill, keeps order, forms committees"
+},
+{
+"id": "odisha-18-035",
+"q": "Who decides finally whether a bill is a Money Bill?",
+"a": "The Speaker"
+},
+{
+"id": "odisha-18-036",
+"q": "Who was the first Speaker of the Odisha assembly before Independence?",
+"a": "Mukunda Prasad Das"
+},
+{
+"id": "odisha-18-037",
+"q": "Who was the first Speaker after Independence, as per the book?",
+"a": "Nanda Kishore Das\n(The book's practice key says \"Nanda Kishore Mishra\".)"
+},
+{
+"id": "odisha-18-038",
+"q": "Which party was formed in the early 1990s as a split from CPI(M)?",
+"a": "Odisha Communist Party (led by Ajaya Rout)"
+},
+{
+"id": "odisha-18-039",
+"q": "When was the Biju Janata Dal founded, and after whom is it named?",
+"a": "26 December 1997; former CM Biju Patnaik"
+},
+{
+"id": "odisha-18-040",
+"q": "Which party wants a separate Kosal state for western Odisha?",
+"a": "Kosal Kranti Dal (founded 2007)"
+},
+{
+"id": "odisha-18-041",
+"q": "Which of these is not an Odisha state party: Kosal Kranti Dal, Samata Dal, BJD, Odisha Communist Party?",
+"a": "Samata Dal"
+},
+{
+"id": "odisha-18-042",
+"q": "What does the executive do?",
+"a": "Runs day-to-day administration and carries out the laws"
+},
+{
+"id": "odisha-18-043",
+"q": "Who is the chief executive head of the state?",
+"a": "The Governor, helped by the Council of Ministers"
+},
+{
+"id": "odisha-18-044",
+"q": "Which Article says every state shall have a Governor?",
+"a": "Article 153"
+},
+{
+"id": "odisha-18-045",
+"q": "Which Article says the President appoints the Governor?",
+"a": "Article 155"
+},
+{
+"id": "odisha-18-046",
+"q": "Who is the nominal head and who is the real head of a state?",
+"a": "Nominal: the Governor; real: the Chief Minister"
+},
+{
+"id": "odisha-18-047",
+"q": "Since which amendment year can one person be Governor of two or more states?",
+"a": "1956"
+},
+{
+"id": "odisha-18-048",
+"q": "Name the Governor's main powers.",
+"a": "All executive action is in his or her name; appoints the CM, Advocate General and OPSC members; summons, prorogues and dissolves the assembly; issues ordinances; acts for the President under President's rule"
+},
+{
+"id": "odisha-18-049",
+"q": "Under which Article does the Governor issue ordinances?",
+"a": "Article 213"
+},
+{
+"id": "odisha-18-050",
+"q": "Under which Articles does the Governor act for the President in a state emergency?",
+"a": "Articles 356 and 365"
+},
+{
+"id": "odisha-18-051",
+"q": "Who appoints the members of the Odisha Public Service Commission?",
+"a": "The Governor"
+},
+{
+"id": "odisha-18-052",
+"q": "Who was Odisha's first Governor?",
+"a": "Sir John Austin Hubback (1936)"
+},
+{
+"id": "odisha-18-053",
+"q": "Who was Odisha's first Governor after Independence?",
+"a": "Dr Kailash Nath Katju (1947)"
+},
+{
+"id": "odisha-18-054",
+"q": "Who was Odisha's first Indian Governor?",
+"a": "Sir Chandulal Madhavlal Trivedi (1946)"
+},
+{
+"id": "odisha-18-055",
+"q": "What qualifications must a Chief Minister have?",
+"a": "Indian citizen, at least 25, an MLA (or become one within six months), and hold no office of profit"
+},
+{
+"id": "odisha-18-056",
+"q": "To whom is the Chief Minister responsible, as per the book?",
+"a": "The Governor"
+},
+{
+"id": "odisha-18-057",
+"q": "Who was the first Prime Minister of Odisha province?",
+"a": "Maharaja Krushna Chandra Gajapati Narayan Deo (1937)\n(The book writes 1/4/1936. The first ministry took office on 1 April 1937.)"
+},
+{
+"id": "odisha-18-058",
+"q": "Who was Odisha's last Prime Minister and first Chief Minister?",
+"a": "Harekrushna Mahatab"
+},
+{
+"id": "odisha-18-059",
+"q": "Who was Odisha's first woman Chief Minister?",
+"a": "Nandini Satpathy"
+},
+{
+"id": "odisha-18-060",
+"q": "How many times was Nandini Satpathy Chief Minister?",
+"a": "Twice (1972–73 and 1974–76)"
+},
+{
+"id": "odisha-18-061",
+"q": "Who is the longest-serving Chief Minister of Odisha?",
+"a": "Naveen Patnaik (5 March 2000 to 12 June 2024)"
+},
+{
+"id": "odisha-18-062",
+"q": "Who became Chief Minister in June 2024?",
+"a": "Mohan Charan Majhi (BJP), from 12 June 2024 (Not in the book)"
+},
+{
+"id": "odisha-18-063",
+"q": "Who was Chief Minister from 1950 to 1956?",
+"a": "Nabakrushna Choudhury"
+},
+{
+"id": "odisha-18-064",
+"q": "When was Biju Patnaik Chief Minister?",
+"a": "1961–63 and 1990–95"
+},
+{
+"id": "odisha-18-065",
+"q": "Who followed Biju Patnaik as CM in 1963?",
+"a": "Biren Mitra (1963–65)"
+},
+{
+"id": "odisha-18-066",
+"q": "Who was CM from 1965 to 1967?",
+"a": "Sadashiva Tripathy"
+},
+{
+"id": "odisha-18-067",
+"q": "Who was CM from 1967 to 1971?",
+"a": "Rajendra Narayan Singh Deo"
+},
+{
+"id": "odisha-18-068",
+"q": "Who was CM from 1971 to 1972?",
+"a": "Biswanath Das"
+},
+{
+"id": "odisha-18-069",
+"q": "Who was CM from December 1976 to April 1977?",
+"a": "Binayak Acharya"
+},
+{
+"id": "odisha-18-070",
+"q": "Who was CM from 1977 to 1980?",
+"a": "Nilamani Routray"
+},
+{
+"id": "odisha-18-071",
+"q": "When was Janaki Ballabh Patnaik Chief Minister?",
+"a": "1980–89 and 1995–99"
+},
+{
+"id": "odisha-18-072",
+"q": "Who was CM twice for short spells (1989–90 and 1999–2000)?",
+"a": "Hemananda Biswal"
+},
+{
+"id": "odisha-18-073",
+"q": "Who was CM in 1999 between J. B. Patnaik and Hemananda Biswal?",
+"a": "Giridhar Gamang"
+},
+{
+"id": "odisha-18-074",
+"q": "How many times has Odisha been under President's rule?",
+"a": "Six (1961, 1971, 1973, 1976, 1977, 1980)"
+},
+{
+"id": "odisha-18-075",
+"q": "When was the first spell of President's rule in Odisha?",
+"a": "25 February to 23 June 1961"
+},
+{
+"id": "odisha-18-076",
+"q": "List Odisha's Chief Ministers in order.",
+"a": "Harekrushna Mahatab, Nabakrushna Choudhury, Mahatab, Biju Patnaik, Biren Mitra, Sadashiva Tripathy, R. N. Singh Deo, Biswanath Das, Nandini Satpathy, Binayak Acharya, Nilamani Routray, J. B. Patnaik, Hemananda Biswal, Biju Patnaik, J. B. Patnaik, Giridhar Gamang, Hemananda Biswal, Naveen Patnaik, Mohan Charan Majhi"
+},
+{
+"id": "odisha-18-077",
+"q": "When was the State Vigilance set up, and under which department?",
+"a": "1944, as an anti-corruption body under the Supply and Transport Department"
+},
+{
+"id": "odisha-18-078",
+"q": "When was the Vigilance reorganised, and when was it renamed?",
+"a": "Expanded in 1950; renamed from \"Anti-Corruption\" to \"Vigilance\" in August 1957"
+},
+{
+"id": "odisha-18-079",
+"q": "Which three Vigilance divisions were created in 1961?",
+"a": "Cuttack, Sambalpur and Berhampur"
+},
+{
+"id": "odisha-18-080",
+"q": "When were the other Vigilance divisions added?",
+"a": "Balasore (1987), Bhubaneswar (1997), Koraput (2004)"
+},
+{
+"id": "odisha-18-081",
+"q": "Who heads the Vigilance, and under which department?",
+"a": "An officer of DG and IG of Police rank, under the General Administration Department"
+},
+{
+"id": "odisha-18-082",
+"q": "When was the Odisha Public Service Commission set up?",
+"a": "1 April 1949 (split from Bihar's commission)"
+},
+{
+"id": "odisha-18-083",
+"q": "Under which Articles is the PSC set up?",
+"a": "Articles 315 to 323"
+},
+{
+"id": "odisha-18-084",
+"q": "How many members did OPSC have at the start?",
+"a": "Three, including the Chairman"
+},
+{
+"id": "odisha-18-085",
+"q": "What kind of body is the State Election Commission, and when did it start?",
+"a": "A single-member body (the State Election Commissioner); 27 May 1994"
+},
+{
+"id": "odisha-18-086",
+"q": "When were the first PRI and urban body elections held under the SEC?",
+"a": "1997"
+},
+{
+"id": "odisha-18-087",
+"q": "Which Panchayati Raj posts are directly elected?",
+"a": "Ward member, Sarpanch, Panchayat Samiti member, Zilla Parishad member"
+},
+{
+"id": "odisha-18-088",
+"q": "Which Panchayati Raj posts are indirectly elected?",
+"a": "Naib Sarpanch, Panchayat Samiti Chairman and Vice-Chairman, Zilla Parishad President and Vice-President"
+},
+{
+"id": "odisha-18-089",
+"q": "Under which law was the Odisha Human Rights Commission set up, and when?",
+"a": "Section 21 of the Protection of Human Rights Act 1993; constituted in 2000"
+},
+{
+"id": "odisha-18-090",
+"q": "When did the OHRC start working, and who was its first chairperson?",
+"a": "11 July 2003; Justice D. P. Mohapatra, a former Supreme Court judge"
+},
+{
+"id": "odisha-18-091",
+"q": "Where is the OHRC's headquarters?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-18-092",
+"q": "What does the Finance Department do?",
+"a": "Raises revenue and loans, prepares and carries out the budget, manages spending and accounts, audits, and advises on finance, service and pensions"
+},
+{
+"id": "odisha-18-093",
+"q": "Which of these is not run by the state executive: Vigilance, State Election Commission, OHRC, District Sessions Court?",
+"a": "District Sessions Court (judiciary)"
+},
+{
+"id": "odisha-18-094",
+"q": "True or false: The Odisha assembly is bicameral, and it sits at Bhubaneswar.",
+"a": "First false (it is unicameral); second true"
+},
+{
+"id": "odisha-18-095",
+"q": "Match: Article 153, 155, 169, 213.",
+"a": "153: A Governor for each state\n155: President appoints the Governor\n169: Creating or abolishing a Council\n213: Governor's ordinances"
+},
+{
+"id": "odisha-18-096",
+"q": "Odd one out: Governors of Odisha: John Hubback, K. N. Katju, C. M. Trivedi, Biren Mitra.",
+"a": "Biren Mitra (Chief Minister)"
+},
+{
+"id": "odisha-18-097",
+"q": "Which of these was Odisha's first woman CM: Narmada Kar, Nandini Satpathy, Giribala Mohanty, Sudhansubala Das?",
+"a": "Nandini Satpathy"
+},
+{
+"id": "odisha-18-098",
+"q": "Arrange in order: OPSC, State Election Commission, OHRC operational, Vigilance created.",
+"a": "Vigilance (1944), OPSC (1949), State Election Commission (1994), OHRC working (2003)"
+}
+]
+}

@@ -1,0 +1,293 @@
+{
+"id": "odisha-19",
+"name": "Odisha Judiciary",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-19-001",
+"q": "What is the highest court in Odisha?",
+"a": "The Orissa High Court"
+},
+{
+"id": "odisha-19-002",
+"q": "What does a High Court consist of?",
+"a": "A Chief Justice and other judges"
+},
+{
+"id": "odisha-19-003",
+"q": "Which Article says every state shall have a High Court?",
+"a": "Article 214"
+},
+{
+"id": "odisha-19-004",
+"q": "Under which High Court were Bihar and Odisha in 1912?",
+"a": "Calcutta High Court"
+},
+{
+"id": "odisha-19-005",
+"q": "When was Odisha put under the Patna High Court, and under which law?",
+"a": "9 February 1916, under Section 113 of the Government of India Act 1915"
+},
+{
+"id": "odisha-19-006",
+"q": "When and where did the Patna High Court first sit in Odisha?",
+"a": "18 May 1916, at Cuttack (circuit court)"
+},
+{
+"id": "odisha-19-007",
+"q": "Did Odisha get its own High Court when it became a province in 1936?",
+"a": "No"
+},
+{
+"id": "odisha-19-008",
+"q": "Under which order and law was the Orissa High Court created?",
+"a": "The Orissa High Court Order 1948, under Section 229(1) of the Government of India Act 1935 (issued 30 April 1948)"
+},
+{
+"id": "odisha-19-009",
+"q": "When was the Orissa High Court opened, and where is it?",
+"a": "26 July 1948, at Cuttack"
+},
+{
+"id": "odisha-19-010",
+"q": "Which building is this?",
+"a": "The Orissa High Court, Cuttack",
+"img": "img/odisha/high-court.jpg"
+},
+{
+"id": "odisha-19-011",
+"q": "What are a High Court's two kinds of jurisdiction?",
+"a": "Original and appellate"
+},
+{
+"id": "odisha-19-012",
+"q": "Which Article lets a High Court issue writs?",
+"a": "Article 226"
+},
+{
+"id": "odisha-19-013",
+"q": "Which Article gives the Supreme Court its writ power?",
+"a": "Article 32"
+},
+{
+"id": "odisha-19-014",
+"q": "Besides writs, what does a High Court's original jurisdiction cover?",
+"a": "Admiralty, probate, matrimonial and contempt of court cases"
+},
+{
+"id": "odisha-19-015",
+"q": "True or false: A High Court can make rules for its business, and it can punish contempt of itself.",
+"a": "Both true"
+},
+{
+"id": "odisha-19-016",
+"q": "What does a High Court's appellate jurisdiction cover?",
+"a": "Both civil and criminal cases"
+},
+{
+"id": "odisha-19-017",
+"q": "From which courts do civil appeals reach the High Court?",
+"a": "Munsif courts and District Judges"
+},
+{
+"id": "odisha-19-018",
+"q": "From which courts do criminal appeals reach the High Court?",
+"a": "Sessions and Additional Sessions Judges"
+},
+{
+"id": "odisha-19-019",
+"q": "Who can extend or exclude a High Court's jurisdiction over a Union Territory?",
+"a": "Parliament"
+},
+{
+"id": "odisha-19-020",
+"q": "True or false: Parliament can make laws on the jurisdiction of all courts, and it can legislate on Concurrent List subjects.",
+"a": "Both true"
+},
+{
+"id": "odisha-19-021",
+"q": "Why does the Constitution not spell out High Court powers in detail?",
+"a": "High Courts already existed with well-defined powers before the Constitution"
+},
+{
+"id": "odisha-19-022",
+"q": "Which Article gives a High Court superintendence over lower courts?",
+"a": "Article 227"
+},
+{
+"id": "odisha-19-023",
+"q": "Over which courts does a High Court NOT have superintendence?",
+"a": "Courts and tribunals of the armed forces"
+},
+{
+"id": "odisha-19-024",
+"q": "What can a High Court do under its power of superintendence?",
+"a": "Make general rules and forms for lower courts' practice, and set how their books and accounts are kept"
+},
+{
+"id": "odisha-19-025",
+"q": "True or false: The High Court supervises all courts in the state, including armed forces courts.",
+"a": "First true; second false"
+},
+{
+"id": "odisha-19-026",
+"q": "True or false: The Constitution puts no limit on a High Court's superintendence, and the Supreme Court has the same power over High Courts.",
+"a": "First true; second false, as per the book"
+},
+{
+"id": "odisha-19-027",
+"q": "True or false: Any party can ask the High Court to use its revision power, but it cannot act on its own (suo motu).",
+"a": "First true; second false, as per the book"
+},
+{
+"id": "odisha-19-028",
+"q": "When can a High Court take over a case from a lower court?",
+"a": "When it involves a substantial question of law on interpreting the Constitution"
+},
+{
+"id": "odisha-19-029",
+"q": "What can the High Court do after taking over such a case?",
+"a": "Decide the case itself, or settle the legal question and send it back to the lower court"
+},
+{
+"id": "odisha-19-030",
+"q": "Who appoints the Chief Justice of a High Court?",
+"a": "The President, after consulting the Chief Justice of India and the Governor"
+},
+{
+"id": "odisha-19-031",
+"q": "At what age does a High Court judge retire?",
+"a": "62"
+},
+{
+"id": "odisha-19-032",
+"q": "What was the sanctioned strength of the Orissa High Court, as per the book?",
+"a": "27 judges (it has since been raised)"
+},
+{
+"id": "odisha-19-033",
+"q": "Who was the first Chief Justice of Orissa High Court?",
+"a": "Justice Bira Kishore Ray (also CJ when India became a Republic)"
+},
+{
+"id": "odisha-19-034",
+"q": "Who was the first woman judge of the Orissa High Court?",
+"a": "Justice Amiya Kumari Padhi"
+},
+{
+"id": "odisha-19-035",
+"q": "Who was Chief Justice of Orissa in March 2019, as per the book?",
+"a": "Justice Kalpesh Satyendra Jhaveri"
+},
+{
+"id": "odisha-19-036",
+"q": "Who served longest as Chief Justice of Orissa?",
+"a": "Justice R. L. Narasimham"
+},
+{
+"id": "odisha-19-037",
+"q": "Which Chief Justice of Orissa later became Chief Justice of India?",
+"a": "Ranganath Misra (21st CJI, 25 September 1990 to 24 November 1991)\n(The book misprints 1900.)"
+},
+{
+"id": "odisha-19-038",
+"q": "When was Ranganath Misra Chief Justice of Orissa?",
+"a": "1981–1983"
+},
+{
+"id": "odisha-19-039",
+"q": "Who was the first Chief Justice of Orissa to serve as (acting) Governor?",
+"a": "Justice Ranganath Misra"
+},
+{
+"id": "odisha-19-040",
+"q": "Which judges from Orissa High Court became Chief Justice of India?",
+"a": "Ranganath Misra, G. B. Pattanaik and Dipak Misra\n(The book calls all three Chief Justices of Orissa. G. B. Pattanaik and Dipak Misra were judges there but became Chief Justices of other High Courts.)"
+},
+{
+"id": "odisha-19-041",
+"q": "Under whom do subordinate courts work?",
+"a": "The High Court"
+},
+{
+"id": "odisha-19-042",
+"q": "What is the highest court in a district?",
+"a": "The District and Sessions Judge's court"
+},
+{
+"id": "odisha-19-043",
+"q": "Who appoints a District Judge?",
+"a": "The Governor, in consultation with the High Court's Chief Justice"
+},
+{
+"id": "odisha-19-044",
+"q": "What is a District Judge called when hearing criminal cases?",
+"a": "Sessions Judge"
+},
+{
+"id": "odisha-19-045",
+"q": "Name other officers in district courts.",
+"a": "Chief Judicial Magistrate (CJM) and Civil Judges I and II"
+},
+{
+"id": "odisha-19-046",
+"q": "Who looks after the administrative work of district courts?",
+"a": "The Chief Judicial Magistrate"
+},
+{
+"id": "odisha-19-047",
+"q": "What is a special court?",
+"a": "A court with limited jurisdiction set up under a special Act, e.g. SC/ST Act 1989 or anti-corruption laws"
+},
+{
+"id": "odisha-19-048",
+"q": "Which courts act as special courts for honour killing and violence cases?",
+"a": "SDJM court, Nabarangpur, and 2nd Additional District and Sessions Judge court, Berhampur"
+},
+{
+"id": "odisha-19-049",
+"q": "What do Lok Adalats do?",
+"a": "Settle disputes by compromise to save court time; led by a sitting or retired judge"
+},
+{
+"id": "odisha-19-050",
+"q": "How many permanent Lok Adalats does Odisha have?",
+"a": "13"
+},
+{
+"id": "odisha-19-051",
+"q": "Where are the permanent Lok Adalats?",
+"a": "Undivided districts of Cuttack, Ganjam, Dhenkanal, Sambalpur, Balasore, Sundargarh, Balangir, Mayurbhanj (Baripada), Koraput (Jeypore), Keonjhar, Puri, Kalahandi (Bhawanipatna), and Bhubaneswar"
+},
+{
+"id": "odisha-19-052",
+"q": "What is a Lokayukta?",
+"a": "A state anti-corruption body that probes complaints against politicians and officials"
+},
+{
+"id": "odisha-19-053",
+"q": "When did Odisha pass its Lokayukta Bill?",
+"a": "14 February 2014 (the first state to do so after the Lokpal Act 2013)"
+},
+{
+"id": "odisha-19-054",
+"q": "Match: Article 214, 226, 227, 32.",
+"a": "214: A High Court for each state\n226: High Court writs\n227: Superintendence of lower courts\n32: Supreme Court writs"
+},
+{
+"id": "odisha-19-055",
+"q": "Arrange in order: Calcutta HC jurisdiction, Patna HC sitting at Cuttack, Odisha province, Orissa High Court.",
+"a": "Calcutta HC (1912), Patna HC at Cuttack (1916), Odisha province (1936), Orissa High Court (1948)"
+},
+{
+"id": "odisha-19-056",
+"q": "Odd one out: Original jurisdiction of a High Court: Admiralty, Probate, Matrimonial, Budget.",
+"a": "Budget"
+},
+{
+"id": "odisha-19-057",
+"q": "Odd one out: Chief Justices of India linked to Orissa High Court: Ranganath Misra, G. B. Pattanaik, Dipak Misra, Bira Kishore Ray.",
+"a": "Bira Kishore Ray (first CJ of Orissa, not CJI)"
+}
+]
+}
