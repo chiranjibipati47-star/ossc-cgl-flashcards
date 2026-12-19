@@ -372,7 +372,8 @@ function vProgress(){
 function vSettings(){
  setTitle('Settings',true);
  const s=P.meta.settings,total=decks.reduce((a,d)=>a+d.cards.length,0);
- return `<div class="card"><h3 style="font-size:18px;margin-bottom:10px">Daily targets</h3>
+ return `<div class="card"><h3 style="font-size:18px;margin-bottom:8px">App update</h3><p class="note" style="margin-top:0" id="verNote">Get the newest cards and features. Your progress is kept.</p><button class="prim wide" id="updNow" type="button">Check for update</button></div>
+ <div class="card"><h3 style="font-size:18px;margin-bottom:10px">Daily targets</h3>
  <div class="grid2"><div><label for="goal">Daily goal (cards)</label><input id="goal" type="number" min="1" max="1000" inputmode="numeric" value="${s.goal||50}"></div><div><label for="exam">Exam date</label><input id="exam" type="date" value="${esc(s.exam||'')}"></div>
  <div><label for="newPerDay">New cards per deck</label><input id="newPerDay" type="number" min="0" max="500" inputmode="numeric" value="${s.newPerDay}"></div><div><label for="newTotal">New cards in total</label><input id="newTotal" type="number" min="0" max="1000" inputmode="numeric" value="${s.newTotal??40}"></div></div>
  <button class="prim" id="saveSet" type="button" style="margin-top:12px">Save</button><p class="note" style="margin-bottom:0">Reviews of cards you've already seen are never limited.</p></div>
@@ -384,7 +385,7 @@ function vSettings(){
  <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Backup file</h3><p class="note" style="margin-top:0">An extra copy of your progress, saved to Files or iCloud Drive.</p>
   <div class="row"><button class="btn" id="exp" type="button">Save backup</button><button class="btn" id="copy" type="button">Copy backup</button><label class="btn" style="display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;margin:0;cursor:pointer">Restore from file<input id="imp" type="file" accept=".json,application/json,text/plain" class="hidden"></label></div>
   <details style="margin-top:12px"><summary>Paste a backup instead</summary><textarea id="paste" rows="4" style="margin-top:8px"></textarea><button class="btn" id="pasteGo" type="button" style="margin-top:8px">Restore pasted backup</button></details></div>
- <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 6.</p></div>`;
+ <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Where your data lives</h3><p class="note" style="margin:0">Your ${total} cards in ${decks.length} decks are built into this app, so clearing your phone never deletes them. Progress is kept on this phone${gh&&gh.token?' and synced to your private GitHub gist.':'. Connect GitHub above so a wipe can never lose it.'}</p><p class="note">Prepo, version 7.</p></div>`;
 }
 
 /* ---------- study screen ---------- */
@@ -569,6 +570,7 @@ $('#main').addEventListener('click',e=>{
  else if(ds.act==='unhideall'){for(const c of hidIds())unhideCard(c);render();toast('All cards restored.')}
  else if(ds.act==='computer'){stack=[];go('topics');setTimeout(()=>$('#g-Computer')?.scrollIntoView({behavior:'smooth'}),50)}
  else if(t.id==='saveSet'){const n=(id,a,b,d)=>Math.max(a,Math.min(b,parseInt($('#'+id).value,10)||d));P.meta.settings={newPerDay:n('newPerDay',0,500,10),newTotal:n('newTotal',0,1000,40),goal:n('goal',1,1000,50),exam:$('#exam').value||'',st:Date.now()};flushSoon(100);toast('Saved.')}
+ else if(t.id==='updNow')checkUpdate(t);
  else if(t.id==='ghConnect')ghConnect();
  else if(t.id==='ghSyncNow')sync();
  else if(t.id==='ghOff2'){gh=null;saveGh();setSync('local');renderSyncBox();toast('Sync turned off on this phone. Your saved copy on GitHub is kept.')}
@@ -615,6 +617,22 @@ async function loadAll(){
 loadAll().then(()=>{rehome();render()}).catch(()=>{$('#main').innerHTML='<div class="card empty"><p>Couldn\'t load the cards. Check your internet connection and reopen the app.</p></div>'});
 sync();
 setInterval(()=>{if(!Q&&(tab==='home'||tab==='flash'))render()},60000);
+async function curVer(){try{const k=(await caches.keys()).find(k=>k.startsWith('ossc-cards-'));return k?k.slice(11):''}catch(e){return ''}}
+async function checkUpdate(btn){
+ if(!navigator.onLine){toast('You are offline. Connect to the internet to update.');return}
+ btn.disabled=true;btn.textContent='Checking…';saveLocal();
+ const reset=()=>{btn.disabled=false;btn.textContent='Check for update'};
+ try{
+  const r=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();
+  if(!r){location.reload();return}
+  await r.update();
+  const w=r.installing||r.waiting;
+  if(!w){btn.textContent='You have the latest version';toast('Prepo is up to date.');setTimeout(reset,2500);return}
+  btn.textContent='Updating…';
+  if(w.state!=='activated')await new Promise(res=>{const t=setTimeout(res,20000);w.addEventListener('statechange',()=>{if(w.state==='activated'||w.state==='redundant'){clearTimeout(t);res()}})});
+  location.reload();
+ }catch(e){reset();toast('Could not check right now. Try again in a minute.')}
+}
 if('serviceWorker' in navigator){
  addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{}));
  let had=!!navigator.serviceWorker.controller,re=false;
