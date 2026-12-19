@@ -1,0 +1,508 @@
+{
+"id": "odisha-10",
+"name": "Forests of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-10-001",
+"q": "Name the main forest types of Odisha.",
+"a": "Tropical semi-evergreen, tropical moist deciduous, tropical dry deciduous, and coastal (mangrove) forests"
+},
+{
+"id": "odisha-10-002",
+"q": "What do Odisha's forests provide?",
+"a": "Timber, pulp, herbs, fuelwood and fodder; they also stop soil erosion, add fertility, reduce pollution and help rainfall"
+},
+{
+"id": "odisha-10-003",
+"q": "What is Odisha's recorded forest area (ISFR 2017)?",
+"a": "61,204.17 sq km, about 39.31% of the state's area"
+},
+{
+"id": "odisha-10-004",
+"q": "Into which three parts is recorded forest area divided?",
+"a": "Reserved, Protected and Unclassed forests"
+},
+{
+"id": "odisha-10-005",
+"q": "What is a Reserved Forest?",
+"a": "Forest permanently set aside for timber and forest produce, where grazing and cultivation are not allowed unless specially permitted\n(The book says grazing and cultivation are allowed. That is wrong for reserved forests.)"
+},
+{
+"id": "odisha-10-006",
+"q": "What is a Protected Forest?",
+"a": "Forest where grazing and cultivation are allowed with a few minor restrictions"
+},
+{
+"id": "odisha-10-007",
+"q": "What is an Unclassed Forest?",
+"a": "Mostly inaccessible forest or unoccupied waste land"
+},
+{
+"id": "odisha-10-008",
+"q": "What are the shares and areas of reserved, protected and unclassed forest in Odisha (ISFR 2017)?",
+"a": "Reserved: 58.90% (36,049.25 sq km)\nProtected: 40.75% (24,940.69 sq km)\nUnclassed: 0.35% (214.21 sq km)"
+},
+{
+"id": "odisha-10-009",
+"q": "What is Odisha's forest cover (ISFR 2017)?",
+"a": "51,345 sq km, about 32.98% of the state's area\n(The book's text says 35.54%. Its own district table gives 32.98%.)"
+},
+{
+"id": "odisha-10-010",
+"q": "What share of India's forest cover is in Odisha, as per the book?",
+"a": "6.90% (by ISFR 2017 totals it is about 7.2%)"
+},
+{
+"id": "odisha-10-011",
+"q": "What are Odisha's very dense, moderately dense and open forest areas (ISFR 2017)?",
+"a": "Very dense: 6,967 sq km\nModerately dense: 21,370 sq km\nOpen: 23,008 sq km"
+},
+{
+"id": "odisha-10-012",
+"q": "Which forest density class covers the most area in Odisha?",
+"a": "Open forest (23,008 sq km)"
+},
+{
+"id": "odisha-10-013",
+"q": "What is Odisha's forest cover in ISFR 2021? (Not in the book)",
+"a": "About 52,156 sq km, about 33.50% of the state"
+},
+{
+"id": "odisha-10-014",
+"q": "Which district of Odisha has the most forest cover (ISFR 2017)?",
+"a": "Kandhamal: 5,392 sq km, 67.22% of its area"
+},
+{
+"id": "odisha-10-015",
+"q": "Which district of Odisha has the least forest cover (ISFR 2017)?",
+"a": "Bhadrak: 75 sq km, 2.99% of its area"
+},
+{
+"id": "odisha-10-016",
+"q": "Which districts have more than half their area under forest (ISFR 2017)?",
+"a": "Kandhamal (67.22%), Gajapati (58.27%), Debagarh (50.07%)"
+},
+{
+"id": "odisha-10-017",
+"q": "Which districts have less than 10% forest cover (ISFR 2017)?",
+"a": "Bhadrak (2.99%), Puri (6.15%), Jagatsinghpur (8.15%), Baleshwar (9.98%)"
+},
+{
+"id": "odisha-10-018",
+"q": "After Kandhamal, which districts have the largest forest area in sq km (ISFR 2017)?",
+"a": "Sundargarh (4,264), Mayurbhanj (4,080), Sambalpur (3,280), Kendujhar (3,212), Rayagada (3,126)"
+},
+{
+"id": "odisha-10-019",
+"q": "What is the forest cover of Sambalpur and Nayagarh (ISFR 2017)?",
+"a": "Sambalpur 49.52%; Nayagarh 43.96%"
+},
+{
+"id": "odisha-10-020",
+"q": "What is the forest cover of Koraput and Malkangiri (ISFR 2017)?",
+"a": "Koraput 23.72%; Malkangiri 40.44%"
+},
+{
+"id": "odisha-10-021",
+"q": "How many forest types does Odisha have under the Champion and Seth classification?",
+"a": "18"
+},
+{
+"id": "odisha-10-022",
+"q": "Into how many broad forest types does the Odisha Forest Department divide the state?",
+"a": "Four"
+},
+{
+"id": "odisha-10-023",
+"q": "Name the four broad forest types of Odisha.",
+"a": "1. Northern Tropical Semi-Evergreen\n2. Tropical Moist Deciduous (Monsoon)\n3. Tropical Dry Deciduous\n4. Tidal Mangrove (Coastal)"
+},
+{
+"id": "odisha-10-024",
+"q": "Which forests of Odisha grow above 600 m, in lower hills and valleys?",
+"a": "Northern Tropical Semi-Evergreen forests"
+},
+{
+"id": "odisha-10-025",
+"q": "In which forest divisions are semi-evergreen forests found?",
+"a": "Dhenkanal, Athgarh, Puri, Mayurbhanj, Nayagarh, Parlakhemundi, Koraput and Kalahandi"
+},
+{
+"id": "odisha-10-026",
+"q": "What is the storey pattern of semi-evergreen forests?",
+"a": "Deciduous trees form the top storey (leafless briefly); evergreen trees form the second storey"
+},
+{
+"id": "odisha-10-027",
+"q": "Which forest type of Odisha has no bamboo?",
+"a": "Northern Tropical Semi-Evergreen forests"
+},
+{
+"id": "odisha-10-028",
+"q": "Name important trees of the semi-evergreen forests.",
+"a": "Mango, mankarkendu, arjun, champa, rai, nageswar and manda"
+},
+{
+"id": "odisha-10-029",
+"q": "Where are tropical moist deciduous forests found?",
+"a": "Lower elevations: Mayurbhanj, Keonjhar, and districts bordering Madhya Pradesh/Chhattisgarh and Andhra Pradesh"
+},
+{
+"id": "odisha-10-030",
+"q": "Which forest type covers the largest area of Odisha?",
+"a": "Tropical Moist Deciduous (about 80% of forest area, as per the book)"
+},
+{
+"id": "odisha-10-031",
+"q": "Which is the most important tree of Odisha's moist deciduous forests?",
+"a": "Sal"
+},
+{
+"id": "odisha-10-032",
+"q": "Where is sal mostly found?",
+"a": "North and north-east of the Brahmani, east of the Tel, and in the Sabari basin"
+},
+{
+"id": "odisha-10-033",
+"q": "What are the two bamboos of the moist deciduous forests?",
+"a": "Male bamboo (Dendrocalamus strictus) and thorny bamboo (Bambusa arundinacea)"
+},
+{
+"id": "odisha-10-034",
+"q": "Where are male and thorny bamboo found?",
+"a": "Eastern Ghats forests, mainly the Mahanadi and Rushikulya basins"
+},
+{
+"id": "odisha-10-035",
+"q": "What is male bamboo used for?",
+"a": "Paper pulp, house building, fencing and rafts"
+},
+{
+"id": "odisha-10-036",
+"q": "Which trees mix with sal in the heterogeneous deciduous zone?",
+"a": "Kusum, Burra ironwood (Xylia xylocarpa), Dhau (Anogeissus latifolia) and Hualtu (Machilus villosa)"
+},
+{
+"id": "odisha-10-037",
+"q": "Where is the moist deciduous mixed zone?",
+"a": "Keonjhar, west Deogarh, Bhuban, east Dhenkanal, Nayagarh, Parlakhemundi, Bhubaneswar, Sonepur, Athmalik, Phulbani"
+},
+{
+"id": "odisha-10-038",
+"q": "Name important trees of the mixed zone.",
+"a": "Sal (top canopy), Piasal, Kusum, Asan, Dhaura and Daba bamboo"
+},
+{
+"id": "odisha-10-039",
+"q": "Which is the second most common forest type of Odisha?",
+"a": "Tropical Dry Deciduous"
+},
+{
+"id": "odisha-10-040",
+"q": "Where are dry deciduous forests found?",
+"a": "Drier central and western Odisha: Balangir, Kalahandi, Sambalpur, Khariar, Gobindpur, Deogarh; upper Tel, Nagavali and Sabari basins"
+},
+{
+"id": "odisha-10-041",
+"q": "Which trees dominate the dry deciduous forests?",
+"a": "Teak and Salia bamboo (also sal and Daba bamboo)"
+},
+{
+"id": "odisha-10-042",
+"q": "Which forest type covers the smallest area of Odisha?",
+"a": "Tidal mangrove (coastal) forests"
+},
+{
+"id": "odisha-10-043",
+"q": "Where are Odisha's mangroves found?",
+"a": "Bhitarkanika, Mahanadi delta, mouths of the Devi, Dhamara, Budhabalanga and Subarnarekha"
+},
+{
+"id": "odisha-10-044",
+"q": "Which place has the largest mangrove area in Odisha?",
+"a": "Bhitarkanika (about 14,987 ha, as per the book)"
+},
+{
+"id": "odisha-10-045",
+"q": "In which districts are mangroves found?",
+"a": "Kendrapara, Bhadrak, Jagatsinghpur and Balasore"
+},
+{
+"id": "odisha-10-046",
+"q": "What are mangroves?",
+"a": "Salt-tolerant trees of tidal creeks and estuaries; they can live in fresh and brackish water"
+},
+{
+"id": "odisha-10-047",
+"q": "Why are mangroves important?",
+"a": "They shield the coast from cyclones and tidal surges and stop sea erosion"
+},
+{
+"id": "odisha-10-048",
+"q": "Which tidal forest is called the \"Little Sundarbans\"?",
+"a": "The tidal forest at the mouth of the Mahanadi"
+},
+{
+"id": "odisha-10-049",
+"q": "Which tree dominates Odisha's mangroves, and what local name does it give them?",
+"a": "Hental (Phoenix paludosa); the mangroves are called \"Hental Van\""
+},
+{
+"id": "odisha-10-050",
+"q": "Name the mangrove trees of Odisha.",
+"a": "Sundari (Heritiera), Karika (Bruguiera), Bani (Avicennia), Rai (Rhizophora), Guan (Excoecaria), palm, coconut"
+},
+{
+"id": "odisha-10-051",
+"q": "Which tree is planted on the Puri coast for fuel?",
+"a": "Casuarina (iron wood)"
+},
+{
+"id": "odisha-10-052",
+"q": "Where is the strip of grassland between mangroves and farmland?",
+"a": "From Chilika Lake to the Mahanadi mouth"
+},
+{
+"id": "odisha-10-053",
+"q": "What are the flat hilltops of the Eastern Ghats called?",
+"a": "Pats or Mulis"
+},
+{
+"id": "odisha-10-054",
+"q": "What kind of vegetation grows on the Pats of the Eastern Ghats?",
+"a": "Rich sub-tropical and temperate species, with medicinal plants"
+},
+{
+"id": "odisha-10-055",
+"q": "What threatens the Eastern Ghats forests?",
+"a": "Mining, podu (shifting) cultivation, and rubber, tea and coffee plantations"
+},
+{
+"id": "odisha-10-056",
+"q": "Where has podu cultivation damaged forests?",
+"a": "Bhuyan Pidh and Juang Pidh (Keonjhar), Padwa (Koraput), Paralakhemundi and Phulbani"
+},
+{
+"id": "odisha-10-057",
+"q": "Where do rubber, tea and coffee plantations reduce forest cover?",
+"a": "Koraput and Keonjhar"
+},
+{
+"id": "odisha-10-058",
+"q": "Look at the forest map. Where are the black mangrove patches?",
+"a": "Along the Kendrapara–Bhadrak–Balasore coast (Bhitarkanika and the river mouths)",
+"img": "img/odisha/forest-map.jpg"
+},
+{
+"id": "odisha-10-059",
+"q": "What share of Odisha's forest cover is sal and its related species?",
+"a": "About 33%"
+},
+{
+"id": "odisha-10-060",
+"q": "What share of the deciduous forests does bamboo cover?",
+"a": "About 26%"
+},
+{
+"id": "odisha-10-061",
+"q": "Name the timber species of Odisha.",
+"a": "Sal, teak, piasal, bandhan, kangad, kasi, asan, sissoo, kusum, bamboo, kendu, cane, sandalwood, myrobalan"
+},
+{
+"id": "odisha-10-062",
+"q": "Where is teak mainly found?",
+"a": "Koraput, Balangir and Kalahandi"
+},
+{
+"id": "odisha-10-063",
+"q": "What is Odisha's rank in kendu leaf production?",
+"a": "3rd, after Madhya Pradesh and Chhattisgarh"
+},
+{
+"id": "odisha-10-064",
+"q": "Where are Odisha's bamboo-based paper mills?",
+"a": "Cuttack and Rayagada districts"
+},
+{
+"id": "odisha-10-065",
+"q": "How many orchid species does Odisha have?",
+"a": "About 120 of India's 1,200"
+},
+{
+"id": "odisha-10-066",
+"q": "Which forests are to be declared orchidariums?",
+"a": "Simlipal and Mahendragiri"
+},
+{
+"id": "odisha-10-067",
+"q": "How many medicinal plants are found in the Gandhamardan hills?",
+"a": "More than 200"
+},
+{
+"id": "odisha-10-068",
+"q": "Name important medicinal plants of Odisha's forests.",
+"a": "Swasamari, Kochila, Thalkudi and Sarpagandha (Patalgaruda)"
+},
+{
+"id": "odisha-10-069",
+"q": "What is Sarpagandha used for?",
+"a": "A traditional remedy for snake bite; an endangered medicinal plant"
+},
+{
+"id": "odisha-10-070",
+"q": "Where is Kiya (an aromatic plant) found?",
+"a": "Ganjam coast"
+},
+{
+"id": "odisha-10-071",
+"q": "What is Chua oil?",
+"a": "Oil from sal resin, used in perfumes, tobacco flavouring and as an antiseptic"
+},
+{
+"id": "odisha-10-072",
+"q": "Which grass gives high-grade perfume from its roots?",
+"a": "Vetiver (khus)"
+},
+{
+"id": "odisha-10-073",
+"q": "Where does lemongrass grow in Odisha, and what is it used for?",
+"a": "Koraput, Kapilas, Simlipal and Khariar hills; mainly for thatching"
+},
+{
+"id": "odisha-10-074",
+"q": "What is Pignut (Chan) used for, and where?",
+"a": "Edible oil, in the Gandhamardan hills of Balangir"
+},
+{
+"id": "odisha-10-075",
+"q": "Name other forest products of Odisha.",
+"a": "Gum, resin, mahua, firewood and honey"
+},
+{
+"id": "odisha-10-076",
+"q": "Which policies does the Forest and Environment Department follow?",
+"a": "National Forest Policy 1988, Odisha Forest Sector Vision 2020, Joint Forest Management Resolution 2011"
+},
+{
+"id": "odisha-10-077",
+"q": "When was OFDC formed?",
+"a": "1990, by merging the state's forest corporations"
+},
+{
+"id": "odisha-10-078",
+"q": "Which corporations merged into OFDC, and when were they formed?",
+"a": "Odisha Forest Corporation (1962), Simlipal Forest Development Corporation (1979), Odisha Composite Board (1983), Odisha Plantation Development Corporation (1985)"
+},
+{
+"id": "odisha-10-079",
+"q": "What are OFDC's aims?",
+"a": "Scientific use of forests, fair wages to forest workers, forest-based industries and revenue"
+},
+{
+"id": "odisha-10-080",
+"q": "When did Odisha's Forest Department begin?",
+"a": "1883–84, when Odisha was part of Bengal"
+},
+{
+"id": "odisha-10-081",
+"q": "Into which divisions was the Odisha Forest Division split in 1912?",
+"a": "Angul and Puri (Sambalpur was added later)"
+},
+{
+"id": "odisha-10-082",
+"q": "Which is not a forest division in the book: Angul, Rayagada, Puri, Sambalpur?",
+"a": "Rayagada"
+},
+{
+"id": "odisha-10-083",
+"q": "When was a new Forest Department formed for the new state of Odisha?",
+"a": "1 April 1936"
+},
+{
+"id": "odisha-10-084",
+"q": "Name the aims of the Odisha Forest Department.",
+"a": "Ecological balance, conserve natural forests, afforestation and social forestry, meet rural fuel and fodder needs, check soil erosion in catchments, stop coastal sand dunes"
+},
+{
+"id": "odisha-10-085",
+"q": "When was the Sabuja Odisha Mission launched, and why?",
+"a": "November 2013, to increase green cover, regenerate bamboo and manage medicinal plants"
+},
+{
+"id": "odisha-10-086",
+"q": "What is the Odisha Bamboo Development Agency for?",
+"a": "Promoting commercial bamboo cultivation, especially on private land"
+},
+{
+"id": "odisha-10-087",
+"q": "When was State CAMPA set up?",
+"a": "2009, for compensatory afforestation and forest and wildlife protection"
+},
+{
+"id": "odisha-10-088",
+"q": "What is e-Green Watch?",
+"a": "A web portal to monitor CAMPA-funded works (geo-referenced)"
+},
+{
+"id": "odisha-10-089",
+"q": "What is Ama Jungle Yojana, and who runs it?",
+"a": "Forest restoration and community forest management, run by the Odisha Forestry Sector Development Society (OFSDS)"
+},
+{
+"id": "odisha-10-090",
+"q": "What does \"Ekamravan\" mean, and where is it?",
+"a": "\"One-mango-tree forest\"; a medicinal plant garden on the west bank of Bindusagar, near the Lingaraj temple, Bhubaneswar"
+},
+{
+"id": "odisha-10-091",
+"q": "Where were the Kalinga Herbal Fairs held in 2016–17?",
+"a": "Rairangpur, Bhawanipatna, Berhampur, Rourkela and Nabarangpur"
+},
+{
+"id": "odisha-10-092",
+"q": "Where does the Medicinal Plant Board maintain a two-acre garden?",
+"a": "Bhanja Bihar (Berhampur University)"
+},
+{
+"id": "odisha-10-093",
+"q": "Arrange Odisha's forest types from largest to smallest area.",
+"a": "Tropical moist deciduous, tropical dry deciduous, semi-evergreen, mangrove"
+},
+{
+"id": "odisha-10-094",
+"q": "Match the forest types with places: semi-evergreen, moist deciduous, dry deciduous, mangrove.",
+"a": "Semi-evergreen: Dhenkanal, Athgarh\nMoist deciduous: Keonjhar, Mayurbhanj\nDry deciduous: Balangir, Kalahandi, Sambalpur\nMangrove: Kendrapara, Bhadrak"
+},
+{
+"id": "odisha-10-095",
+"q": "True or false: Bhadrak has the least and Kandhamal the most forest cover in Odisha.",
+"a": "True (ISFR 2017)"
+},
+{
+"id": "odisha-10-096",
+"q": "True or false: Teak and Salia bamboo dominate the moist deciduous forests.",
+"a": "False. They dominate the dry deciduous forests. Sal and male/thorny bamboo dominate the moist deciduous forests."
+},
+{
+"id": "odisha-10-097",
+"q": "True or false: Sabuja Odisha Mission was launched in November 2013, and State CAMPA in 2009.",
+"a": "True, both"
+},
+{
+"id": "odisha-10-098",
+"q": "Odd one out: Mangrove trees: Sundari, Hental, Bani, Teak.",
+"a": "Teak (dry deciduous forest)"
+},
+{
+"id": "odisha-10-099",
+"q": "Odd one out: Semi-evergreen trees: Mango, Champa, Nageswar, Salia bamboo.",
+"a": "Salia bamboo (semi-evergreen forests have no bamboo)"
+},
+{
+"id": "odisha-10-100",
+"q": "Odd one out: Medicinal plants: Sarpagandha, Kochila, Swasamari, Vetiver.",
+"a": "Vetiver (an aromatic grass)"
+}
+]
+}
