@@ -152,7 +152,7 @@ main{max-width:760px;margin:0 auto;padding:8px max(18px,env(safe-area-inset-righ
 .prog{display:flex;align-items:center;gap:10px;padding:12px 18px 0;max-width:760px;width:100%;margin:0 auto;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;font-weight:600}
 .prog .bar{flex:1;margin:0}
 .fc{flex:1;overflow:auto;padding:12px 16px;max-width:760px;width:100%;margin:0 auto}
-.fcard{background:var(--card);border-radius:30px;padding:22px;min-height:58%;box-shadow:var(--sh);touch-action:pan-y;transition:transform .15s}
+.fcard{background:var(--card);border-radius:30px;padding:22px;min-height:58%;display:flex;flex-direction:column;box-shadow:var(--sh);touch-action:pan-y;transition:transform .15s}
 .fcard .q{font:800 23px/1.35 "Plus Jakarta Sans",Inter,"Noto Sans Oriya",sans-serif;margin:14px 0}
 .fcard img{display:block;max-width:100%;max-height:58vh;margin:14px auto;border-radius:16px;background:#fff;cursor:zoom-in}
 .fcard hr{border:0;border-top:2px dashed var(--line);margin:18px 0}
@@ -162,7 +162,8 @@ main{max-width:760px;margin:0 auto;padding:8px max(18px,env(safe-area-inset-righ
 .xbox{border-radius:18px;padding:12px 14px;margin-top:12px;font-size:15px}
 .xbox b{display:flex;align-items:center;gap:6px;margin-bottom:4px}
 .xbox.m{background:var(--orangebg)}.xbox.o{background:var(--olivebg)}.xbox.e{background:var(--soft)}
-.fbar{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.fbar{display:flex;gap:8px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.fcard .fbar{margin-top:auto}.fcard>.fsp{flex:1;min-height:36px}
 .fbar button{min-height:40px;font-size:13px;display:inline-flex;align-items:center;gap:6px;background:var(--soft);padding:0 12px;border-radius:99px}
 .fbar button.on{background:var(--lime);color:var(--limeink)}
 .fbar svg.i{width:17px;height:17px}
@@ -243,3 +244,17 @@ table.qr td:first-child{font-weight:600;width:45%}
 .rb.sm{width:34px;height:34px}.rb.sm svg.i{width:16px;height:16px}
 .mini small.note{font-size:12px;margin-top:-4px}
 .unh{min-height:34px;padding:0 14px;border-radius:99px;background:var(--lime);color:var(--limeink);font-size:13px;font-weight:600}
+
+.abox{background:var(--olivebg);border-radius:20px;padding:14px 16px 16px;margin-top:8px}
+.abox .lab{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:6px}
+.fcard .a{font-size:18px;font-weight:600;line-height:1.5}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.alist li{display:flex;gap:10px;align-items:flex-start}
+.alist li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--lime2);margin-top:.62em}
+.alist li:has(.n)::before{display:none}
+.alist .n{flex:none;min-width:26px;height:26px;border-radius:50%;background:var(--lime);color:var(--limeink);display:grid;place-items:center;font-size:14px;font-weight:800;margin-top:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border-radius:99px;padding:6px 13px;font-size:16px;font-weight:600}
+.bnote{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:10px 12px;border-radius:14px;background:var(--orangebg);font-size:14px;font-weight:500;line-height:1.45}
+.bnote svg.i{flex:none;width:16px;height:16px;margin-top:2px}
+@media(max-width:430px){.fbar{gap:6px}.fbar button{padding:0 10px;font-size:12.5px;gap:5px}}

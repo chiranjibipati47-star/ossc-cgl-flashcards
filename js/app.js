@@ -3,6 +3,18 @@
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+function fmtAns(a){
+ const lines=String(a).split('\n').map(x=>x.trim()).filter(Boolean),notes=[],body=[];
+ for(const l of lines)(/^\(.*\)$/.test(l)&&/book|exam|note|IMD|source/i.test(l)?notes:body).push(l);
+ let h='';
+ const row=l=>{let m=l.match(/^(\d+)\.\s+(.*)$/);if(m)return `<li><span class="n">${m[1]}</span><span>${fmt(m[2])}</span></li>`;
+  m=l.match(/^([^:]{2,40}):\s+(.+)$/);if(m&&!/^https?$/i.test(m[1]))return `<li><span><b>${esc(m[1])}</b> ${fmt(m[2])}</span></li>`;return `<li><span>${fmt(l)}</span></li>`};
+ if(body.length>1)h=`<ul class="alist">${body.map(row).join('')}</ul>`;
+ else if(body.length===1){const t=body[0],parts=t.replace(/\s+and others$/,'').replace(/,?\s+and\s+(?=[^,]+$)/,', ').split(/,\s+/);
+  if(parts.length>=4&&!/[.;:()]/.test(t)&&parts.every(x=>x.split(' ').length<=4))h=`<div class="chips">${parts.map(x=>`<span>${esc(x)}</span>`).join('')}</div>${/and others$/.test(t)?'<div class="note">and others</div>':''}`;
+  else h=`<div class="a1">${fmt(t)}</div>`}
+ return h+notes.map(n=>`<div class="bnote">${ic('file')}<span>${fmt(n.slice(1,-1))}</span></div>`).join('');
+}
 const safeImg=p=>typeof p==='string'&&/^(img\/[\w\-./]+|https:\/\/)/.test(p)&&!p.includes('..')?p:'';
 const MIN=60000,DAY=86400000,LKEY='ossc-cards-v1';
 const STEPS=[1,10],RSTEPS=[10];
@@ -410,11 +422,11 @@ function renderCard(){
  const img=safeImg(card.img),aimg=safeImg(card.aimg),mp=mapOf(dk);
  const oi=card.q.search(/\n\(a\) /),qText=oi>0?card.q.slice(0,oi):card.q,qOpts=oi>0?card.q.slice(oi+1).split('\n'):[];
  let h=`<div class="fcard" id="fcard"><div class="row" style="justify-content:space-between"><span class="chip">${ic(s.icon)}${esc(s.name)}</span>${!st||st.s===0?'<span class="chip y">New</span>':Q.shown?'<span class="chip y">Answer</span>':''}</div><div class="note" style="margin-top:6px">${esc(dk.name)}</div><div class="q">${fmt(qText)}</div>${qOpts.length?`<ul class="opts">${qOpts.map(o=>`<li class="${Q.shown&&o.replace(/^\([a-d]\)\s*/,'').trim()===String(card.a).trim()?'ok':''}">${fmt(o)}</li>`).join('')}</ul>`:''}${img?`<img src="${esc(img)}" alt="">`:''}`;
- if(Q.shown){h+=`<hr>${card.a?`<div class="a">${fmt(card.a)}</div>`:''}${aimg?`<img src="${esc(aimg)}" alt="">`:''}`;
+ if(Q.shown){h+=`<div class="abox">${card.a?`<div class="lab">Answer</div><div class="a">${fmtAns(card.a)}</div>`:''}</div>${aimg?`<img src="${esc(aimg)}" alt="">`:''}`;
   if(card.exp)h+=`<div class="xbox e"><b>${ic('check')}Explanation</b>${fmt(card.exp)}</div>`;
   if(card.mnemonic)h+=`<div class="xbox m"><b>${ic('zap')}Mnemonic</b>${fmt(card.mnemonic)}</div>`;
   if(card.oneliner)h+=`<div class="xbox o"><b>${ic('target')}One-liner revision</b>${fmt(card.oneliner)}</div>`;
-  h+=`<div class="fbar"><button type="button" data-f="bm" class="${isBm(Q.cur)?'on':''}">${ic('bookmark')}${isBm(Q.cur)?'Bookmarked':'Bookmark'}</button><button type="button" data-f="say">${ic('volume')}Listen</button><button type="button" data-f="hide">${ic('x')}Not relevant</button>${mp?`<button type="button" data-f="map" data-m="${esc(mp)}">${ic('map')}Mind map</button>`:''}</div>`}
+  h+=`<div class="fsp"></div><div class="fbar"><button type="button" data-f="bm" class="${isBm(Q.cur)?'on':''}">${ic('bookmark')}${isBm(Q.cur)?'Bookmarked':'Bookmark'}</button><button type="button" data-f="say">${ic('volume')}Listen</button><button type="button" data-f="hide">${ic('x')}Not relevant</button>${mp?`<button type="button" data-f="map" data-m="${esc(mp)}">${ic('map')}Mind map</button>`:''}</div>`}
  h+='</div>';
  if(Q.shown)h+='<p class="hint">Swipe left for Again, right for Good</p>';
  $('#face').innerHTML=h;
