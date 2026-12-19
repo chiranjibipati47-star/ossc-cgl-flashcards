@@ -65,3 +65,4 @@ if 'extra-computer' not in subs:idx['subjects'].append({'id':'extra-computer','n
 json.dump(idx,open(R+'index.json','w'),ensure_ascii=False,indent=1)
 c=sum(v for k,v in out.items() if k.startswith('cc-'));x=sum(v for k,v in out.items() if k.startswith('cx-'))
 print('core',c,'extra',x);print(out)
+exec(open('tools/apply_reword.py').read())
