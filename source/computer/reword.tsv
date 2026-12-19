@@ -864,3 +864,1021 @@ comp-04-070	Which unit does all arithmetic and logic work?
 comp-04-071	Computer speed is given in microseconds. One microsecond equals what?
 comp-04-072	What is MFLOPS?
 comp-06-002	Which is right about RAM and ROM?\n(i) ROM is faster than RAM because it holds permanent instructions.\n(ii) The CPU can read and write RAM, but RAM is wiped when power goes off.
+comp-06-006	Which memory loses its data when the power is cut?
+comp-06-007	Which non-volatile memory commonly holds firmware in embedded controllers?
+comp-06-010	With many apps open, what does RAM mainly do?
+comp-06-011	Which statement about RAM and ROM is right?
+comp-06-012	What best describes the roles of RAM and ROM?
+comp-06-013	Going from registers down to secondary storage, what happens to speed and cost per bit?
+comp-06-014	Which statement about cache memory is wrong?
+comp-06-016	Which non-volatile memory stores a computer's essential start-up instructions?
+comp-06-018	Which ROM can be programmed only once after it is made?
+comp-06-021	What is a feature of primary memory?
+comp-06-023	How do ROM and RAM differ in volatility and use?
+comp-06-025	Why must DRAM be refreshed again and again?
+comp-06-026	Which ROM can be erased electrically and reprogrammed many times?
+comp-06-027	Which is correct about memory?\n1. RAM is volatile and loses data when power goes off.\n2. ROM keeps the instructions needed to boot.
+comp-06-029	The CPU reads and writes directly with which memory?
+comp-06-030	Which bus carries addresses between the CPU and main memory?
+comp-06-032	An EPROM keeps its data until it is exposed to what?
+comp-06-033	Which part of the disk does the bootstrap loader read at start-up?
+comp-06-035	Which statement about memory is wrong?
+comp-06-036	What happens when the data the CPU wants is already in the cache?
+comp-06-037	Which statements about cache are true?\n1. It is faster than RAM.\n2. It keeps often-used data for quick access.\n3. It can only be outside the CPU.\n4. It is non-volatile.
+comp-06-038	Match each storage technology with its feature.\nA. EEPROM  B. NVMe  C. HDD  D. DRAM\ni. Moving parts, magnetic storage\nii. Fast volatile memory that needs refreshing\niii. Connects an SSD over PCI Express\niv. Can be erased and programmed electrically
+comp-06-042	Which statement about primary memory is WRONG?
+comp-06-044	Computer memory is divided into which two kinds?
+comp-06-045	Flash memory is a special kind of what?
+comp-07-002	CDs and DVDs use optical technology. What do HDDs use to store bits?
+comp-07-010	How is a copy-on-write (CoW) snapshot different from a normal backup?
+comp-07-012	Which disc lets you write data once, permanently, with no erasing?
+comp-07-013	Which backup device balances portability and capacity for carrying important files?
+comp-07-015	Which backup device is handy for full system images but slow to restore from?
+comp-07-017	Which statement about secondary memory is wrong?
+comp-07-018	What is also called an electronic disk?
+comp-07-019	Pick the wrong statement about secondary memory.
+comp-07-021	What is another name for a flash drive?
+comp-07-022	Which is not magnetic storage?
+comp-07-023	Which statement is wrong?
+comp-07-024	What kind of storage is a hard disk?
+comp-07-025	Which is a primary storage device in a PC?
+comp-07-026	When you use Open in MS Word, which hardware does it read the file from?
+comp-07-027	What can happen if you don't back up data?
+comp-07-028	How much data could IBM's 3.5-inch floppy hold?
+comp-07-029	Why do new computers prefer SSDs over HDDs?
+comp-07-030	Which statements about SSDs are true?\n1. They are slower than HDDs for sequential reads.\n2. They use NAND flash memory.\n3. They have no moving parts, so they last longer.\n4. They use less power than HDDs.
+comp-07-031	A magnetic disk's capacity does NOT depend on what?
+comp-07-032	Which memory keeps data in a swap file on the hard disk?
+comp-07-033	Which memory most often stores firmware in modern computers?
+comp-07-034	Which storage device brought sequential access?
+comp-07-035	Which statements about RAID are correct?\nI. It makes data safer by spreading copies over several drives.\nII. It removes single points of failure and lowers the risk of data loss.\nIII. It can raise read/write speed and total capacity.
+comp-07-040	What is getting a file from storage called?
+comp-08-003	Each memory cell can store how much information?
+comp-08-010	Which order of units is correct?
+comp-08-013	How many bits are in 100 nibbles?
+comp-08-014	In computing, what does Mb (small b) stand for?
+comp-08-015	A memory is 4K × 8 bits. How many address lines are needed to reach every byte?
+comp-08-016	Which list of units is in descending order?
+comp-08-017	How many bits make one word, as per the exam?
+comp-08-018	A register's size is also called the ______ size.
+comp-08-019	How many bits make 1 byte?
+comp-08-020	1 terabyte per second equals how many bytes per second?
+comp-08-021	A megabyte is 1024 of what?
+comp-08-022	One petabyte is 1024 of which unit?
+comp-08-023	Match each unit with its description.\n1. Bit  2. Byte  3. Kilobyte  4. Megabyte  5. Gigabyte\nA. 8 bits; holds one character\nB. 1024 bytes; small text or image files\nC. 1024 KB; documents, small videos, software\nD. 1024 MB; big videos and programs\nE. Smallest unit; a single 0 or 1
+comp-08-024	Match each unit with its size.\nA. Kilobyte  B. Gigabyte  C. Terabyte  D. Megabyte\ni. 1024 bytes\nii. 1024 MB\niii. 1024 KB\niv. 1024 GB
+comp-33-001	What is a set of linked files plus programs that let users read and change them called?
+comp-33-006	Which of these is NOT database software?
+comp-33-008	What is a block of side-by-side items of the same data type called?
+comp-33-009	Which method is often used to check that data hasn't been changed?
+comp-33-010	Which software manages large data collections and runs queries?
+comp-33-011	Which SQL command belongs to DDL?
+comp-33-013	In a DBMS, which language is used to read and change data?
+comp-33-014	Which database model is drawn as a data graph?
+comp-33-015	In a DBMS data dictionary, what helps find data quickly?
+comp-33-016	In an ER diagram, how is a single-valued attribute drawn?
+comp-33-017	What is moving data from one system or format to another called?
+comp-33-018	Put these in order from smallest to largest: A. Record  B. Database  C. Field  D. File
+comp-33-019	In the ER model, what describes the parts of an entity?
+comp-33-020	Pick the database software.
+comp-33-021	What is an ordered list where items are added and removed only at one end?
+comp-33-023	What is the data in a database at one moment called?
+comp-33-024	Which Hadoop tool moves structured data between an RDBMS and HDFS?
+comp-33-025	Which statement about databases is wrong?
+comp-33-027	Which is not one of the 3 V's of Big Data?
+comp-33-028	In Big Data, what is the ability to handle sudden jumps in data or users called?
+comp-33-029	Which open-source framework stores and processes large data across many computers?
+comp-33-030	In HDFS, which part manages data blocks and their copies?
+comp-33-031	Which V stands for how trustworthy data is?
+comp-33-032	A hospital must share private patient data safely between departments. What is the most secure way?
+comp-33-033	Claim (A): An array stores many items of the same type.\nReason (R): Array items are indexed starting from 0.\nWhich is right?
+comp-34-005	JPEG is a lossy image format. Expand JPEG.
+comp-34-006	What basic idea do most web page editors follow?
+comp-34-007	What best describes a Content Delivery Network (CDN)?
+comp-34-008	Which is a web hosting service?
+comp-34-009	Which trend pools resources like processor and memory in software and cuts IT costs most?
+comp-29-002	Which bank service is made for instant transfers by mobile phone?
+comp-29-003	Which is usually NOT needed to log in to internet banking?
+comp-29-006	Which statement about NEFT is wrong?
+comp-29-009	Which activity counts as an e-banking transaction?
+comp-29-010	One-time codes in e-banking are part of which security method?
+comp-29-011	What is a feature of mobile banking?
+comp-29-012	What is a main benefit of internet banking?
+comp-29-013	Which e-banking system lets anyone move funds from any bank branch to an account at any other bank branch in the scheme?
+comp-29-014	In e-banking, what is NEFT short for?
+comp-29-016	What does IMPS stand for?
+comp-29-017	Which instant payment system works 24×7, even on holidays?
+comp-29-018	Which transactions can be done with AEPS?
+comp-29-019	UPI is a more advanced form of which service?
+comp-29-020	Which platform gives USSD banking?
+comp-29-021	Claim (A): Digital wallets allow safe online payments.\nReason (R): Digital wallets depend only on encryption for safety.\nWhich is right?
+comp-29-022	Match each digital finance term with its job.\nA. Digital wallet  B. Blockchain  C. Payment gateway  D. Smart contract\ni. Secure decentralised record-keeping\nii. Runs a contract automatically when conditions are met\niii. Handles online payments securely\niv. Stores digital money and makes payments
+comp-29-023	On a credit card, what is APR?
+comp-29-024	Which alphanumeric code identifies a bank branch in NEFT?
+comp-40-001	Match each platform with its purpose.\nA. LinkedIn  B. Twitter  C. eSanjeevani  D. MyGov\ni. Professional networking and careers\nii. Microblogging and public updates\niii. Telemedicine for remote healthcare\niv. Citizen participation in governance
+comp-40-002	Pick the wrong statement.
+comp-40-003	Which is not a form of e-government?
+comp-40-008	What keeps digital documents secure and genuine in e-governance?
+comp-40-009	What is learning with technology, anytime and anywhere, called?
+comp-25-002	When was Hotmail launched?
+comp-25-005	In a multipart email, what does the boundary in the Content-Type header do?
+comp-25-006	In Outlook, how do you send a received email to someone else and keep the original?
+comp-25-009	What is the largest attachment Gmail allows?
+comp-25-010	Which part of an email shows sender, receiver, date and time?
+comp-25-013	Which are kinds of email user agent? I. Command-driven II. GUI-based
+comp-25-015	Pick the valid email address.
+comp-25-016	Which is correct about email?\nI. You can see the header before downloading.\nII. You can download part of an email.
+comp-25-018	If sender and receiver are on the same system, how many user agents are needed?
+comp-25-019	What are unwanted, unasked-for messages on the internet called?
+comp-25-020	Which is NOT an email provider? I. Outlook II. Gmail III. Yandex
+comp-25-023	How do most mail servers treat capital letters in the username part of an email address?
+comp-25-024	What must a user usually do for a malicious email to infect a system?\n(i) Click Reply\n(ii) Forward it to five or more people\n(iii) Click a malicious link\n(iv) Download and open an infected attachment
+comp-25-026	Which are valid email attachments? (i) Photos (ii) Videos (iii) Files (iv) Hyperlinks
+comp-25-027	Put the steps to send an email in order: (i) Click Compose (ii) Log in (iii) Fill in details and text (iv) Click Send
+comp-25-028	What is the main feature of sending by Bcc?
+comp-25-030	Which email feature moves incoming mails that meet set conditions into chosen folders?
+comp-25-031	An email is important but the inbox is cluttered. What should you do?
+comp-25-032	What is a safe habit when sending or opening attachments?
+comp-25-033	Which feature lets you reuse a ready-made message?
+comp-25-035	Which field must be filled to send an email?
+comp-25-038	If you stop writing an email to finish later, where is it saved?
+comp-25-039	Where does a removed email go first, before it is deleted for good?
+comp-25-044	Which belong in a professional email signature? (i) Full name and designation (ii) Passport photo (iii) Brand logo (iv) Contact details
+comp-25-045	What can an email attachment be? 1) Digital photos 2) Documents
+comp-25-046	Which icon attaches a file to an email?
+comp-25-049	Which field tells the reader what the email is about?
+comp-25-050	What is the right structure of an email address?
+comp-25-053	In Office 2016, which tab has Start Mail Merge?
+comp-25-055	Which is NOT part of an email message?
+comp-25-058	What is the unique ID for each user, usually name@domain.com?
+comp-25-059	Which symbol separates the username and domain in an email address?
+comp-25-061	When writing a new email, where do you usually put the main recipient's address?
+comp-25-062	Which field hides from other recipients that someone else got a copy?
+comp-25-064	Which are valid email domains? I. gmail.com II. outlook.com III. yahoo.com
+comp-25-067	In Gmail, how do you send a received message to someone not on the To or Cc lines?
+comp-25-068	Which is not a webmail provider?
+comp-25-074	Match each internet service with its protocol.\nA. Email  B. Newsgroups  C. Internet telephony  D. Chat/instant messaging\ni. VoIP\nii. SMTP / POP3 / IMAP\niii. NNTP\niv. IRC
+comp-25-076	Which was a suspicious email domain seen in 2025?
+comp-25-077	Where do you put the address of a secondary recipient?
+comp-25-078	Which is a strong email password?
+comp-25-079	When a mail server sends mail to other mail servers, what does it act as?
+comp-25-080	What kinds of files can be attached to an email?
+comp-25-081	What does Outlook offer for formatting?
+comp-25-083	Which statement about replying to email is right?
+comp-25-084	What is junk email also called?
+comp-25-086	Where is an email that was written but not sent usually kept?
+comp-25-087	Which email service does Microsoft run?
+comp-25-088	What is bulk email software for?
+comp-25-089	What is a program to read, write and manage email (mail client) also called?
+comp-25-090	In Gmail, what are used to group emails?
+comp-25-091	Match these.\na) Email server  b) LinkedIn  c) Orkut  d) Hotmail\ni) Free Microsoft webmail\nii) Postfix\niii) Social network for professionals\niv) Site to meet new and old friends
+comp-25-092	Which computer application lets users exchange messages?
+comp-25-094	Which service sends messages electronically over the internet?
+comp-25-095	Which protocols are used for email?
+comp-16-002	In Excel 2019, what is the widest a column can be, and what does the number mean?
+comp-16-005	In Excel 365, how do you save a workbook so others can view but not edit it?
+comp-16-006	What does a page break control in Excel 365?
+comp-16-007	Which part of Excel shows the name of the active cell or range?
+comp-16-008	Which is NOT a way to save a workbook in Excel?
+comp-16-010	What does cell address B5 mean?
+comp-16-012	In Excel 2019, what is Print Preview mainly for?
+comp-16-014	How do you keep your changes in a workbook under a new file name?
+comp-16-018	In Excel 2003, how many characters can a column hold at most?
+comp-16-019	In Excel 365, what between two columns shows a hidden column?
+comp-16-020	In Excel 365, what runs across the top below the title bar and holds all the commands?
+comp-16-022	Which view shows how a large sheet will split into printed pages, with margins and breaks?
+comp-16-024	Which File tab option starts a workbook from a ready design like a budget or calendar?
+comp-16-026	In Excel's Print dialog, which option prints only the open sheet?
+comp-16-027	Pasted numbers are treated as text and formulas fail. Which basic idea should you check?
+comp-16-029	Which part of Excel shows the active cell's address and lets you jump to a cell by typing it?
+comp-16-030	Why is it risky to keep all important workbooks on one computer with no backup?
+comp-16-033	Why learn page layout settings (margins, orientation, scaling) even if you mostly work on screen?
+comp-16-035	What on the sheet helps you see cell borders while working?
+comp-16-036	Which Excel feature spots the pattern in what you start typing and fills in the rest?
+comp-16-039	What does the Delete Cells box (Home > Cells > Delete) do?
+comp-16-042	How do you turn on filtering for a set of data in Excel?
+comp-16-043	How do you fully remove columns and let the data beside them close the gap?
+comp-16-044	You drag the fill handle from "Mon". Which option must be on to get Tue, Wed and so on?
+comp-16-045	Which Excel feature is best for highlighting repeated entries automatically?
+comp-16-046	How many columns can one sheet have in modern Excel?
+comp-16-047	How are rows and columns labelled in Excel?
+comp-16-049	Which feature makes every value over 100 stand out automatically?
+comp-16-050	Which ribbon tab has the commands to insert, delete or rename sheets?
+comp-16-051	Which feature gathers data from many sheets or workbooks into one sheet that is easy to update?
+comp-16-053	What can't be typed straight into an Excel cell as data?
+comp-16-054	How do you stop others changing a sheet's layout or formatting but still let them enter data?
+comp-16-056	How do you put a block of cells somewhere new and keep the original as it is?
+comp-16-060	What lets you move quickly between sheets in one workbook?
+comp-16-061	You select 2, 4 and 6 and drag the fill handle. What happens?
+comp-16-062	Which tool changes every "Pending" to "Completed" in a range?
+comp-16-063	Which feature changes a cell's look, such as its colour, based on set conditions?
+comp-16-064	After cutting cells, what does "Insert Cut Cells" do?
+comp-16-067	Which tool splits one cell's data into several columns?
+comp-16-068	What is the small black square at the bottom-right of the selection called?
+comp-16-069	Without any formatting, how does Excel align text and numbers?
+comp-16-072	Which feature changes cell colours or icons automatically based on rules?
+comp-16-073	Which Paste Special option turns columns into rows?
+comp-16-074	Which feature gives a dialog box to add, delete or find records in a list?
+comp-16-075	Under which tab is the Connections command?
+comp-16-077	Under which tab is "Allow Edit Ranges"?
+comp-16-079	Which statement about cell references is right?
+comp-16-080	What feature helps users finish what they are typing?
+comp-16-082	Match each feature with its purpose.\nA. Mail merge  B. Pivot Table  C. Track changes  D. VLOOKUP\ni. Dynamic summary for analysis\nii. Merges database data into a document\niii. Searches a table vertically\niv. Records document revisions
+comp-16-084	Which are correct about Excel?\nI. IF compares values logically.\nII. Conditional formatting changes how cells look based on rules.\nIII. Macros automate repeated tasks.
+comp-16-086	What does ####### in an Excel cell mean?
+comp-16-087	Which shortcut selects a whole column in Excel?
+comp-16-088	Which operator joins text in Excel?
+comp-16-089	Which function strips non-printable characters from text?
+comp-16-090	What makes complex spreadsheet calculations easier to set up?
+comp-16-091	Which cell format is used for exponential numbers?
+comp-17-005	What is the address of the cell in column 7, row 6?
+comp-17-007	Which of these is NOT a spreadsheet program?
+comp-17-011	How do you refer to the cell in column A, row 10 in a formula?
+comp-17-013	Which shortcut selects the whole current row in Excel 2010?
+comp-17-015	A workbook has so many sheets it is hard to find things. What helps most without changing data?
+comp-17-016	Text or a number is too wide for its column. How can you widen the column?
+comp-17-017	Why keep related tables as sheets in one workbook instead of separate files?
+comp-17-018	You close a changed workbook and choose "Don't Save". What happens?
+comp-17-021	How many rows can one Excel sheet have?
+comp-17-022	What is the box where a column and row meet called?
+comp-17-023	Which feature must be on so that locked cells can't be changed?
+comp-17-025	What is an Excel file holding several sheets called?
+comp-17-029	What lets you calculate across several sheets in one workbook?
+comp-17-031	What identifies each row in Excel?
+comp-17-033	How do you refer to cell A1 on a sheet named "Sheet2"?
+comp-17-034	What happens when you delete a whole column?
+comp-17-036	Where do you set a cell as "Locked" (for when the sheet is protected)?
+comp-17-037	By default, what does Excel 365 print?
+comp-17-038	In Excel 365, which shortcut selects a whole row?
+comp-17-039	In Excel 365, what are the steps to delete a column?
+comp-17-040	Which is a valid column-letter-and-row-number cell address?
+comp-17-041	What does the address C10 mean?
+comp-17-043	Which is an absolute reference to A1?
+comp-17-044	Which option sorts data in descending order in Excel 365?
+comp-17-045	In Excel 2010, what is the bottom strip of the window that shows sheet information called?
+comp-17-046	In Excel 2010, ______ are named from A and ______ are numbered from 1.
+comp-17-047	How many characters can one cell hold in Excel 2010?
+comp-17-048	Which cell is at row 5, column 5 in Excel 2010?
+comp-17-049	What is at the very top of the screen when you open a new Excel 2010 workbook?
+comp-17-051	At least how many sheets must a workbook have?
+comp-17-052	Which bar shows both the app name and the file name in Excel?
+comp-17-053	Pick the valid cell address.
+comp-17-055	What is the meeting point of a row and column in a sheet called?
+comp-17-056	By default, how are numbers aligned horizontally in a cell?
+comp-17-057	You click A1, hold Shift and click C5. How many cells are selected?
+comp-17-058	By default, how is text aligned horizontally in a cell?
+comp-17-059	What is at the far right of an Excel sheet window?
+comp-17-060	By default, what happens when you type a value and press Enter?
+comp-17-062	You select B3:G9 starting from B3. What does the name box show?
+comp-17-064	Which cell is at row 7, column 10?
+comp-17-066	What is the first sheet in a new workbook called by default?
+comp-17-067	You click B5, hold Shift and click G9. How many cells are selected?
+comp-17-068	Which part shows the address of the active cell or selection?
+comp-17-069	How can you edit what is in a cell?
+comp-17-071	What divides a workbook into separate sheets?
+comp-17-074	Which key do you hold to select scattered cells?
+comp-17-075	In Excel 2007, what is the range address of the first five cells in column 2?
+comp-17-076	What is the file extension of (older) Excel workbooks?
+comp-18-003	How do you save a new workbook in Excel?
+comp-18-004	While editing a cell, which shortcut adds a line break inside it?
+comp-18-005	Which key sequence sets the column width in Excel?
+comp-18-007	Which Excel 365 shortcut applies currency format with two decimals?
+comp-18-008	Which Excel 365 shortcut closes the open workbook?
+comp-18-009	Which Excel 365 shortcut underlines a cell's contents?
+comp-18-010	Which Excel 365 shortcut starts a new line inside a cell?
+comp-18-011	Which Excel 365 shortcut copies the top cell's content and format down the selection?
+comp-18-012	While typing in a cell, which key removes one character to the left?
+comp-18-014	A cell is selected (not editing). What does the Delete key do?
+comp-18-015	When saving for the first time, what does Save As let you do?
+comp-18-016	What is the downside of naming a detailed workbook something random like "abc.xlsx"?
+comp-18-017	A product name is misspelt the same way in many cells. What fixes them all at once?
+comp-18-023	Which Excel 365 shortcut inserts a new row?
+comp-18-024	Which cell is two columns right and three rows down from D7?
+comp-18-025	Which Excel 365 shortcut opens a new spreadsheet?
+comp-18-026	Which Excel 365 shortcut saves the workbook?
+comp-18-027	In Excel 365, what reverses your last changes?
+comp-18-028	Which Excel 365 shortcut opens an existing spreadsheet?
+comp-18-030	Which key sequence auto-fits a column's width in Excel 365?
+comp-18-031	Which Excel 365 shortcut copies data?
+comp-18-032	In Excel 365, how do you open an existing file with the keyboard?
+comp-18-033	What does Undo do in Excel?
+comp-18-034	Which Excel 365 shortcut puts a line break inside a cell?
+comp-18-035	In Excel 2010, which shortcut collapses the ribbon?
+comp-18-039	Which shortcut inserts a new sheet in Excel 2010?
+comp-18-040	Which shortcut opens Insert Hyperlink in Excel 2010?
+comp-18-046	Which shortcut selects the whole sheet in Excel 2010?
+comp-18-048	Which shortcut opens the Review tab in Excel 2010?
+comp-18-049	Which shortcut hides rows in Excel 2010?
+comp-18-050	Which shortcut adds an outline border to selected cells in Excel 2010?
+comp-18-051	Which shortcut closes a workbook in Excel 2010?
+comp-19-009	How does good knowledge of Excel functions help with numbers and text?
+comp-19-010	Why keep input, calculation and output cells clearly apart?
+comp-19-011	What happens to relative references when you copy a formula?
+comp-19-012	Which formula averages B2:B10 but skips zeros?
+comp-19-013	For a running total, C3 should add the previous total C2 to the new entry B3. Which formula?
+comp-19-014	Which function gives the square root of 25?
+comp-19-015	Which formula gives "High" above 80, "Medium" for 40 to 80 and "Low" below 40?
+comp-19-016	=IF(OR(A1>10, B1<5), "Yes", "No") with A1 = 12 and B1 = 3. What is the result?
+comp-19-018	Which function works out the internal rate of return for a series of cash flows?
+comp-19-020	A1 holds 100 and B1 has a formula pointing to A1. B1 is pasted into C1 with Paste Special > Formulas. What is in C1?
+comp-19-021	In Excel 2021, what is LET() mainly for?
+comp-19-022	Which function pair finds a value in a table by matching more than one column?
+comp-19-023	When B$4 is copied, which part stays fixed?
+comp-19-026	What does a mixed reference like A$1 mean when copied?
+comp-19-028	While editing a formula, which key switches a reference between relative, absolute and mixed?
+comp-19-031	What does D7:D15 mean?
+comp-19-032	How does $B$2 behave when the formula is copied?
+comp-19-033	Which function shows the current time?
+comp-19-034	=A1+10 where A1 holds text. Which error appears?
+comp-19-036	= B$2 + $C3 is copied from A1 to D4. What does it become?
+comp-19-037	Which formula adds A2:A6 and then a bonus of 5?
+comp-19-038	Which function tests a condition and returns one value if true and another if false?
+comp-19-039	Which formula finds the 3rd smallest number in A1:D10?
+comp-19-040	Where can you edit a long formula without typing inside the cell?
+comp-19-041	Which function finds the highest value in a range?
+comp-19-042	Which is an IF nested inside another function such as SUM?
+comp-20-004	What can Excel functions work on?
+comp-20-006	What does CONCATENATE do?
+comp-20-007	What is CONCATENATE used for in Excel 2016?
+comp-20-008	Which is a Math and Trig function in Excel 365?
+comp-20-009	What does =NOW() show?
+comp-20-010	Which Excel 2021 function lists the distinct items in a range?
+comp-20-012	How does the AND function work?
+comp-20-014	Which function gives a column's number (3 for column C)?
+comp-20-015	What does =LEN("Excel") return?
+comp-20-016	Which function turns a number into text in a chosen format?
+comp-20-021	Which function gives the ISO week number of a date?
+comp-20-025	Which function finds the kth percentile using the exclusive method?
+comp-20-026	Which function pulls values from several ranges and spills them into one list?
+comp-20-028	Which function looks for a value across the first row of a table?
+comp-20-029	Which function checks several conditions and returns the value for the first true one?
+comp-20-032	Which pair of functions finds the nth largest number while ignoring duplicates?
+comp-20-033	Which function shows today's date and updates on every recalculation?
+comp-20-034	What does =LEFT(text, num_chars) do?
+comp-20-035	Which function, with "m", counts full months between two dates?
+comp-20-037	Which Excel 365 function gives a random number (used in statistics, games and probability)?
+comp-20-038	In Excel 365, which formula averages A1 to A10?
+comp-20-039	In Excel 365, which function finds the smallest value in a range?
+comp-20-040	Which Excel 365 function raises a number to a power?
+comp-20-041	What is the right way to enter a date with a function in Excel 365?
+comp-20-042	Which Excel 2010 function capitalises the first letter of each word?
+comp-20-043	Which is not a text function in Excel 2007?
+comp-41-001	When was the Intel 4004, the first commercial microprocessor, launched?
+comp-41-005	Who developed the Indian supercomputer PARAM 10000?
+comp-41-007	Who designed the first small home computer?
+comp-41-008	What was the world's first electronic digital computer called?
+comp-41-009	Which computer by J. W. Mauchly and J. Presper Eckert had no mechanical parts?
+comp-41-011	Name a co-founder of Apple.
+comp-41-012	Name one of Google's founders.
+comp-41-013	What was Babbage's first mechanical computer called, as per the exam?
+comp-41-015	Who founded Microsoft with Paul Allen in 1975?
+comp-41-017	When did Bjarne Stroustrup develop C++ at AT&T Bell Labs?
+comp-41-018	Who developed the C language?
+comp-41-019	Who is called the father of modern computers?
+comp-41-020	Who pioneered binary logic for computers?
+comp-41-023	Who is known as the father of computers?
+comp-41-025	Who created HTML in 1990?
+comp-41-028	Which machine by Babbage is called the first mechanical computer?
+comp-41-030	Chad Hurley and Steve Chen co-founded what?
+comp-41-031	Who created FORTRAN, the first high-level language?
+comp-41-032	When was Microsoft Word 1.0 launched?
+comp-41-034	Who was a main developer of the first Microsoft Word?
+comp-41-035	Which developer is NOT matched correctly with the technology?
+comp-41-038	Who designed the Analytical Engine?
+comp-41-039	ENIAC is described in the exam as based on which architecture?
+comp-41-040	Which was the first general-purpose electronic computer for business use in the USA?
+comp-41-041	Which supercomputer does the exam call the world's most powerful?	Fugaku (Japan), as per the exam\n(Today El Capitan in the USA tops the TOP500 list.)
+comp-41-043	Where was the first electronic digital computer built?
+comp-41-044	Which calculating machine did Blaise Pascal make?
+comp-41-045	Who developed the integrated circuit?
+comp-05-001	Which device reads printed text and turns it into machine text using pattern recognition?
+comp-05-002	Which device is matched correctly with its main job?
+comp-05-004	A printer takes data from the computer and prints it on paper. What kind of device is it?
+comp-05-006	Which input device turns hand movements into signals for pointing and moving things on screen?
+comp-05-007	Which device turns digital signals into sound?
+comp-05-008	Which device does optical character recognition (OCR)?
+comp-05-009	Which keys open the File menu in most standard Windows apps?
+comp-05-012	Which shortcut quickly switches between open apps in Windows?
+comp-05-014	Which is NOT an input device?
+comp-05-015	Which device is used for CAD drawings?
+comp-05-016	What is another name for a monitor?
+comp-05-017	A monitor with 16 bits per pixel can show how many colours?
+comp-05-019	What is a pixel?
+comp-05-021	Line, daisy wheel, ledger and drum are types of what?
+comp-05-023	Which is an output device?
+comp-05-024	Pick the output device here.
+comp-05-025	Which output device comes in drum and flatbed types?
+comp-05-027	Which device reads printed text one character at a time?
+comp-05-028	What does a scanner mainly do?
+comp-05-030	Neeti wants an input device that senses finger movement and pressing. Which one?
+comp-05-032	What is a joystick used for in games and assistive technology?
+comp-05-036	Which shortcut saves a document at once in Word?
+comp-05-038	Which shortcut inserts a comment (as per the exam)?
+comp-05-039	In laser printers, what is PCR?
+comp-05-040	What is the main job of a device driver?
+comp-05-041	"Point and click" is done mainly with which device?
+comp-05-043	What kind of terminal neither processes nor stores data?
+comp-05-044	What do non-impact printers use to make images?
+comp-05-045	Pick the odd one out.
+comp-05-046	Which is not an output device?
+comp-05-047	Which is NOT a device for people to enter data by hand?
+comp-22-001	Which standard is used for wired LANs (Ethernet)?
+comp-22-004	In a LAN, what is a MAC address for?
+comp-22-010	Which two link types does NTFS support?
+comp-22-012	In asynchronous serial links, what does hardware handshaking (RTS/CTS) do?
+comp-22-013	Which OSI layer routes packets between networks using IP addresses?
+comp-22-016	What protects sensitive data while it is sent?
+comp-22-017	What lets IoT devices collect and share data over a network?
+comp-22-020	Which technology gives fast wireless data to mobile phones?
+comp-22-021	In which mode can data flow both ways at the same time?
+comp-22-025	What is a part of a coaxial cable?
+comp-22-026	Which network type uses satellite links?
+comp-22-027	Which modes does POP have? I. Delete mode II. Keep mode
+comp-22-028	In which medium are a light source, the medium and a detector used together?
+comp-22-029	In the OSI model, switches work at the ______ layer and treat data as ______.
+comp-22-030	Which wired medium has a cladding layer?
+comp-22-032	Which OSI layer sits between the presentation and transport layers?
+comp-22-034	Which device takes a weak signal and boosts it again?
+comp-22-035	What is the entry and exit point of a network that all traffic passes through?
+comp-22-037	What connects two networks that may use different models?
+comp-22-039	What is a USB port for?
+comp-22-040	How many holes does a VGA connector have?
+comp-22-041	Which port is also called the line printer port?
+comp-22-043	Which port is also called the mouse port?
+comp-22-044	Which server gives developers a set of parts through the platform's API?
+comp-22-045	In which network do all nodes share one communication line?
+comp-22-046	How many links are needed to fully connect 6 nodes?
+comp-22-048	What best describes the internet?
+comp-22-054	What is essential for sending and receiving email?
+comp-22-056	Which protocol gives two-way interactive text sessions over the internet or a LAN?
+comp-22-058	What is the main protocol suite of the internet?
+comp-22-059	Which protocol sets up a reliable link with a three-way handshake?
+comp-22-060	Which protocol is made for uploading and downloading files between client and server?
+comp-22-061	What is a go-between server that forwards requests and hides the user's identity?
+comp-22-062	What is the standard MTU for Ethernet frames?
+comp-22-063	Which protocol is the base of web data transfer?
+comp-22-064	Which layer of the internet model routes packets between networks?
+comp-22-065	Which service gives a secure link to a private network from far away?
+comp-22-066	Which network lets outsiders into an organisation's intranet?
+comp-22-067	In RIP version 2, what does an AFI of 0xFFFF mean?
+comp-22-069	What lets you mirror a phone screen to a TV or monitor?
+comp-22-070	Which device joins your computer to the telephone system?
+comp-22-071	What actually travels on an Ethernet wire?
+comp-22-073	Which device gives central storage to many devices on a home network?
+comp-22-074	What does infrared (IrDA) communication need?
+comp-22-075	What is a proxy server also called?
+comp-22-076	Which LAN standard uses CSMA/CD?
+comp-22-078	Match each protocol with its default port.\nA. HTTP  B. HTTPS  C. FTP  D. SMTP\ni. 443  ii. 21  iii. 80  iv. 25
+comp-22-081	Which is NOT a transmission mode?
+comp-22-082	In mobile security, what extends a private network over a public one?
+comp-22-083	Which has nothing to do with how search engines work?
+comp-22-084	Which network type covers the largest area?
+comp-22-085	How long is a MAC address?
+comp-21-001	Which shortcut opens the Open box in PowerPoint 2019?
+comp-21-003	How do you start a new blank presentation in PowerPoint?
+comp-21-004	In PowerPoint's Replace (Ctrl + H), which option replaces whole words only?
+comp-21-006	What does a new Blank Presentation NOT come with?
+comp-21-007	Which shortcut quickly opens a presentation in PowerPoint?
+comp-21-010	How do you add a new slide in PowerPoint 2019?
+comp-21-014	In a PowerPoint bulleted list, how do you make a sub-bullet after pressing Enter?
+comp-21-016	Which PowerPoint 2019 feature brings in slides from another file without copying by hand?
+comp-21-017	To make a file open straight into a slide show, even for people without PowerPoint, which format should you save as?
+comp-21-018	Which shortcut inserts a hyperlink in PowerPoint 365?
+comp-21-019	Which key starts a new line in a PowerPoint text box?
+comp-21-020	What does Ctrl + S do in PowerPoint?
+comp-21-021	Which shortcut quickly makes a new blank presentation in PowerPoint 365?
+comp-21-022	What steps start a blank presentation in PowerPoint 2016 or later?
+comp-21-024	Which shortcut quickly saves a presentation?
+comp-21-025	What is the fastest way to open an existing presentation?
+comp-21-026	Which PowerPoint view shows all slides at once as thumbnails?
+comp-21-028	Which keys make a new blank presentation in PowerPoint?
+comp-21-029	When reusing slides in PowerPoint 365, what keeps their original look?
+comp-21-030	What does Protected View do when you open a downloaded presentation?
+comp-21-031	What happens if you start a new blank presentation while another is open?
+comp-21-032	Why save as a Picture Presentation?
+comp-21-035	What are Sections for in a big presentation?
+comp-21-036	Which does NOT move to the next animation or slide?
+comp-21-037	What does AutoFit do in PowerPoint?
+comp-21-041	Which two kinds of sound files can be added in PowerPoint?
+comp-21-042	Which software is best for classroom presentations?
+comp-21-043	A text box moves when slide content is edited. What design mistake most likely causes this?
+comp-21-045	What are the steps to make a blank presentation?
+comp-21-046	Why is it useful to insert and delete slides?
+comp-21-047	Where are "From Beginning" and "From Current Slide"?
+comp-21-051	From where can slide numbers be added to every slide?
+comp-21-053	Which shortcut inserts a new slide?
+comp-21-054	How do templates help when making a presentation?
+comp-21-056	Which feature asks you questions to help build a presentation?
+comp-21-057	Which tab opens Backstage View in PowerPoint?
+comp-30-001	Optimal and LRU page replacement don't suffer from Belady's anomaly. Which class of algorithms are they?
+comp-30-002	What is a finite set of instructions that completes a task when followed?
+comp-30-003	Which way of writing algorithms mixes plain language and code?
+comp-30-006	Which ML algorithm type predicts continuous numbers?
+comp-30-007	Which old Facebook algorithm ranked posts by affinity, weight and time decay?
+comp-30-009	Match each algorithm with its purpose.\nA. Dijkstra's  B. AES  C. Quick Sort  D. PageRank\ni. Encrypts data\nii. Ranks web pages\niii. Sorts data fast\niv. Finds the shortest path in a graph
+comp-30-011	What is a step-by-step set of instructions, run in order, to get a result?
+comp-31-002	Expand COBOL.
+comp-31-004	Which program translates and runs one high-level instruction at a time?
+comp-31-005	What is FORTRAN known as?
+comp-31-006	What is COBOL suited for?
+comp-31-008	Pick the one that is NOT a programming language, as per the exam.
+comp-31-009	Which is not a high-level language?
+comp-31-014	Preet wants an object-oriented language for her app. Which should she choose?
+comp-31-017	Before coding, what shows the basic logic of a program?
+comp-31-019	Which is an interpreted, high-level, general-purpose language?
+comp-31-020	What kind of language is Python?
+comp-31-021	When did JavaScript appear?
+comp-31-022	Who created LISP, the AI language?
+comp-31-023	Which language did John Backus's IBM team build in 1954?
+comp-31-024	Which language is mainly used for Android apps?
+comp-31-025	Which feature is most linked to the move toward object-oriented programming?
+comp-31-026	Apache Hadoop is written in which language?
+comp-31-027	Python modules are files with which extension?
+comp-31-029	Which languages give no abstraction from the hardware?
+comp-31-030	Which HTML tag holds an external (non-HTML) application?
+comp-31-031	How many > signs make up the Python interpreter prompt?
+comp-31-032	In Python, a = -1 and b = 1. What does print(a ^ b) show?
+comp-31-033	What does this Python give? re.sub(r'[ad]', '*', 'abcdef')
+comp-31-034	Which are true of a Python module?\ni) It is a file of Python definitions and statements.\nii) It can define functions, classes and variables.\niii) It can contain runnable code.
+comp-31-035	Which IDE comes with Python?
+comp-31-036	All W3.CSS classes start with what?
+comp-31-037	Which Python statement ends a loop even if its condition is still true?
+comp-31-038	In AngularJS, what is MVC?
+comp-31-039	Which Python keyword gives a module an alias when importing?
+comp-31-040	Which is a Python membership operator?	in (and not in)
+comp-31-041	What is Python's unordered collection of key-value pairs called?
+comp-31-042	Which keyword defines a function in Python?
+comp-31-043	What are dimensions called in NumPy?
+comp-31-044	Which CSS framework is used for responsive design?
+comp-31-045	Which is NOT a NumPy ndarray attribute?
+comp-31-046	How do you make a list in Python?
+comp-31-047	Which function closes a file in Python?
+comp-31-048	Which CSS selector targets one unique element?
+comp-31-050	Which language does client-side scripting on the web?
+comp-31-051	What was JavaScript first called in 1995?
+comp-31-052	What is an object hiding its data behind its methods called?
+comp-31-053	What does "x in y" return in Python?
+comp-32-003	Which CSS property and value make text bold?
+comp-32-005	Which HTML tag is the biggest, most important heading?
+comp-32-007	Which markup language and file format stores and carries any data?
+comp-32-008	Which are correct about HTML?\nP: It was made to store and carry data.\nQ: Every HTML document must begin with <!DOCTYPE html>.\nR: It is the standard markup language for web pages.
+comp-32-009	Which is not a markup language?
+comp-32-010	Which is the standard front-end markup language for web pages?
+comp-32-011	Which are HTML editors? (i) Atom (ii) Sublime Text (iii) VS Code (iv) Notepad++ (v) JDK (vi) Safari
+comp-36-005	Which are signs of malware? I. Slow computer II. Strange behaviour III. Unexplained data loss IV. Frequent crashes
+comp-36-006	What is protecting data from unauthorised viewing, changes or destruction called?
+comp-36-008	What is a big weakness of symmetric encryption?
+comp-36-009	Why encrypt data as it travels over a network?
+comp-36-011	What installs system updates without the user doing anything?
+comp-36-013	What is two-factor authentication (2FA)?
+comp-36-014	Which is an example of multi-factor authentication on a PC?
+comp-36-015	What is a DDoS attack?
+comp-36-017	How many keys does symmetric encryption use?
+comp-36-018	What does the public key do when checking a digital signature?
+comp-36-021	What filters network traffic in and out using set security rules?
+comp-36-023	Which security measure checks a user's identity before giving access?
+comp-36-029	Which statement is wrong?
+comp-36-031	What records everything you type to steal logins and passwords?
+comp-36-034	Why is checking a bank site's domain name better than judging by its look?
+comp-36-036	Why is it unsafe to send private information by normal, unencrypted email?
+comp-36-040	In online banking, what is phishing, and how does checking URLs help?
+comp-36-041	What spreads easily to internet-connected computers and can crash systems or delete data?
+comp-36-042	What malware spreads between computers and damages data and software?
+comp-36-043	Which fraud takes tiny unnoticed amounts that add up to a lot?
+comp-36-044	Which are true about firewalls?\n1. They only watch incoming traffic.\n2. They can block unauthorised access.\n3. They stop every kind of attack.\n4. They can be hardware or software.
+comp-36-045	What is an automated social media account that spreads false information called?
+comp-36-046	What is the core idea of zero-trust security?
+comp-36-048	______ fakes an email address or URL to fool victims, while ______ tricks users into giving login details.
+comp-36-049	Which is NOT malware that antivirus protects against?
+comp-36-050	What is a zero-day vulnerability?
+comp-36-051	Which technique checks that a message hasn't been changed?
+comp-36-052	What is the study of right and ethical behaviour online called?
+comp-36-053	Which is a class of computer threat?
+comp-36-054	Match each attack with what it does.\nA. Ransomware  B. Phishing  C. Keylogging  D. DDoS\ni. Locks data for a ransom\nii. Sends fake emails to steal data\niii. Records keystrokes\niv. Floods servers with traffic
+comp-36-058	Match each attack with its method.\nA. Phishing  B. SQL injection  C. Ransomware  D. Man-in-the-middle\ni. Listens in between two parties\nii. Fake emails to steal logins\niii. Abuses database weaknesses\niv. Encrypts data and demands payment
+comp-36-059	How does a DDoS attack mainly work?
+comp-36-060	What kind of encryption does RSA use?
+comp-36-061	What are bots spread over a large network called?
+comp-36-062	Which statements about private keys are FALSE?\nI. It is given to the public.\nII. It opens a secret door.\nIII. It is also called a secret key.\nIV. It is shared only with its creator or those allowed to decrypt.
+comp-36-063	Which is NOT an IoT security threat?
+comp-36-064	In IoT security, what is DDoS short for?
+comp-36-065	What is a network of hijacked systems used to control victims' computers and spread malware called?
+comp-09-002	True or false about system software?\n(i) The OS runs in privileged mode with full hardware access.\n(ii) Core system software such as drivers is needed for the computer to start and work.
+comp-09-004	Which application type is key for designing cars, buildings and machines before they are made?
+comp-09-006	Which job depends on system software, not application software?
+comp-09-010	Which is not part of the Office 365 suite?
+comp-09-011	Which is NOT an office package?
+comp-09-012	What converts a whole program into machine language at once?
+comp-09-013	What are the sets of instructions computers follow called?
+comp-09-015	Which is NOT part of Microsoft Office 2019?
+comp-09-016	A menu holds a list of what?
+comp-09-017	Which app is NOT part of Microsoft Office?
+comp-09-018	Which is NOT part of the MS Office suite, as per the exam?
+comp-09-021	Which is application software?
+comp-09-024	Which is an example of application software?
+comp-09-025	What does Skype need on a computer? 1) Webcam 2) Microphone 3) Speaker
+comp-09-029	What is GIMP?
+comp-09-030	Pick the application software.
+comp-09-031	In MS Word, what does "word processing" mean?
+comp-09-032	Which software is used for word processing?
+comp-09-033	Which is NOT a word processor?
+comp-09-034	Which is not document processing software?
+comp-09-035	Which is NOT word processing software?
+comp-09-037	Which app gives directions?
+comp-09-038	Which licence lets users change software but requires changes to be shared under the same licence?
+comp-09-039	What is the set of programs that makes a computer do a task?
+comp-09-041	Which software may be copied and shared freely (often as a trial)?
+comp-09-044	Which is NOT a Linux shell?
+comp-09-046	WinZip is what kind of software?
+comp-09-048	Which main part of Linux talks to the hardware?
+comp-09-049	What are the small pictures for files, folders and programs in a GUI called?
+comp-09-050	Which is NOT a text editor?
+comp-09-051	What is Sublime Text?
+comp-09-052	About "instructions", which option is wrong?
+comp-09-053	Which statement about Windows is false?
+comp-10-001	Which interface makes you type commands with the keyboard?
+comp-10-002	The OS manages data flow between hardware and software. It acts as the system's core what?
+comp-10-004	What is true of hibernation mode?
+comp-10-005	Which is customised application software?
+comp-10-006	Which power mode uses little power while keeping your session open?
+comp-10-009	What does restarting a computer mean?
+comp-10-013	Why make subfolders?
+comp-10-014	In file systems, what is metadata for?
+comp-10-016	Which scheduling method suffers most from the convoy effect, where a long job holds up short ones?
+comp-10-019	What is a good way to keep files organised?
+comp-10-020	What is the root directory?
+comp-10-021	Which OS feature stops data damage when many processes change a file at once?
+comp-10-024	What best describes the main job of an OS?
+comp-10-025	In FIFO scheduling, which process runs first?
+comp-10-027	Which OS comes with hacking-test tools and suits cybersecurity work?
+comp-10-028	Which OS gives users the most control and is popular for software development?
+comp-10-030	In Linux, which command renames oldname.txt to newname.txt?
+comp-10-032	Privileged instructions run only when the CPU is in which mode?
+comp-10-034	In LFU page replacement, which page is removed?
+comp-10-038	What shows a list of tools to set up the system and install software and hardware?
+comp-10-039	Which statement is wrong?
+comp-10-043	Which memory technique uses part of the hard disk as virtual memory?
+comp-10-044	What sets FAT32 apart from NTFS?
+comp-10-045	Match these file management terms.\n1. Directory structures  2. File management tools  3. File information  4. Security mechanisms  5. File access protection\nA. Keeps files intact and blocks unauthorised access\nB. Controls and limits access to authorised users\nC. Prevents overwriting and manages access\nD. Name, size and protection details\nE. Tools to move and handle files between devices
+comp-10-046	Which interface needs you to remember and type commands?
+comp-10-047	Which call gets the parent process ID?
+comp-10-048	Which I/O method holds data in secondary storage to process later?
+comp-10-049	Pick the operating system.
+comp-10-050	What type of scheduling is round robin?
+comp-10-051	Which OS ran on RISC workstations in the 1980s?
+comp-10-053	Where are the PCBs of current processes kept?
+comp-10-054	Which table does the OS NOT keep?
+comp-10-055	Which is NOT an OS function?
+comp-10-056	Processes wait forever because each holds a resource another needs. What is this called?
+comp-10-057	Which statement about Windows is correct?
+comp-10-059	Which OS function covers creating, scheduling and ending processes and handling deadlocks?
+comp-10-060	What is a running program called?
+comp-11-001	Which OS is common on desktops?
+comp-11-002	You try to delete a folder that isn't empty without a recursive option. What usually happens?
+comp-11-003	In Unix, which command creates an empty file if it doesn't exist?
+comp-11-004	What stops you renaming a file in Windows?
+comp-11-005	Which OS is common on laptops?
+comp-11-006	Which OS is NOT normally used on computers and laptops?
+comp-11-008	Which open-source OS manages hardware and software?
+comp-11-009	Which is NOT an operating system?
+comp-11-010	Ubuntu, Mint and Fedora are versions of what?
+comp-11-011	Why do desktop operating systems need better memory management than embedded ones?
+comp-11-012	Which OS guarantees a response within a fixed time?
+comp-11-016	What are decompression tools for?
+comp-12-003	In Windows, which is the first user-mode process that starts sessions and key services?
+comp-12-004	Which power mode does Windows 10/11 need for instant-on, always-connected use?
+comp-12-005	Which Task Manager tab shows each app's live GPU use?
+comp-12-006	Which Windows command searches folders for file names without File Explorer?
+comp-12-007	True or false about Windows 11?\n(I) The OS loads programs onto the hard disk to run, as the CPU runs code only from permanent storage.\n(II) For multitasking, the OS gives each process short CPU time slices (time-sharing).
+comp-12-008	What is the main difference between Sleep and Hibernate in memory use?
+comp-12-009	Which Task Manager feature shows which services a program is waiting on?
+comp-12-010	Which File Explorer search finds Word files in the folder whose names start with "Unit", as per the exam?
+comp-12-012	Task Manager helps find apps that are ______ system performance.
+comp-12-013	Which Windows extension is a shared code library?
+comp-12-014	True or false about Windows 11 Task Manager?\n(I) It shows network use and which app uses the most bandwidth.\n(II) It can only view or end frozen apps, not start new ones.
+comp-12-015	In Windows 11, what does Alt + F4 do with no windows open?
+comp-12-017	Which shortcut opens File Explorer in Windows?
+comp-12-020	In Sleep mode, where is the current session kept?
+comp-12-022	In Windows 11, Alt + Tab is the quickest way to ______ between open programs.
+comp-12-023	Where in Windows 10 settings do you change when the PC goes into power saving?
+comp-12-025	Why do files have different extensions in Windows?
+comp-12-028	Which Windows 11 Task Manager tab changes a running app's priority?
+comp-12-029	config.ini is in the root of the main drive. What is its full path?
+comp-12-030	Which core part of Windows handles memory and process scheduling?
+comp-12-032	Maria wants to manage start-up programs and services in Windows 11. Which tool has "Startup" and "Services" tabs?
+comp-12-033	What opens when you press Ctrl + Shift + Esc in Windows 11?
+comp-12-035	Where can you see total CPU use across all cores?
+comp-12-040	Which part of Windows gives quick access to common apps and settings?
+comp-12-042	Which Windows feature changes the wallpaper, theme and screensaver?
+comp-12-044	Which is used to change system settings in Windows?
+comp-12-045	What happens if you make a folder with the same name in the same place?
+comp-12-046	What is a good way to organise files?
+comp-12-049	What must you give when you create a file or folder?
+comp-12-050	Why organise files and folders?
+comp-12-051	Which app does NOT help you create a file, as per the exam?
+comp-12-052	Which is a settings tool rather than a visible part of the desktop?
+comp-12-053	Which part of the desktop shows notifications, date, time and background apps?
+comp-12-057	What happens when you select a file and press Delete in File Explorer?
+comp-12-058	Which Windows feature pins often-used folders for easy access?
+comp-12-059	Which function key with Alt closes the current app?
+comp-12-060	Which shortcut opens File Explorer in Windows 11?
+comp-12-061	Which Windows 11 desktop feature shows all open windows and virtual desktops?
+comp-12-062	Which Windows feature lets you get back deleted files?
+comp-12-065	What can't be used in a Windows 11 file or folder name?
+comp-12-069	In OLE, which architecture handles object linking by keeping a reference to the server's CLSID?
+comp-12-070	Which shortcut moves through apps pinned on the Taskbar?
+comp-12-073	Match each Task Manager tab with its job.\n1. Processes  2. Performance  3. Startup  4. App history\na) Overall CPU, memory, disk and network use\nb) Running apps and background processes\nc) Programs that run at start-up\nd) Resource use of Store apps
+comp-12-074	What is the usual Paste shortcut in Windows apps?
+comp-12-075	Which shortcut opens File Explorer in Windows 10?
+comp-12-080	Which shortcut shows and hides the desktop in Windows 10?
+comp-12-081	Which button makes a window fill the whole screen?
+comp-12-083	How are files and folders arranged?
+comp-12-084	Which shortcut closes a window in Windows?
+comp-23-001	Which apps are mainly for messaging?
+comp-23-006	Which is NOT wired broadband?
+comp-23-010	What lets a computer send data over phone and cable lines?
+comp-23-011	Which technology gives fast internet over ordinary phone lines?
+comp-23-014	What kind of technology is ADSL?
+comp-23-015	How do emojis help avoid misunderstandings in chats?
+comp-23-016	Where are emoticons in a chat window?
+comp-23-017	What are you doing when you upload a file?
+comp-23-018	What is sending a file from your computer to the internet called?
+comp-23-019	What is the physical worldwide network of computers called?
+comp-23-020	When data goes from the user's machine to a server, it is called what?
+comp-23-021	Which technique increases bandwidth, as per the exam?
+comp-23-022	What sets video conferencing apart from text chat?
+comp-23-023	What is downloading?
+comp-23-024	What is a company that sells internet connections called?
+comp-23-025	Which broadband uses existing copper phone lines?
+comp-23-026	What do you NOT need to send someone an email?
+comp-23-028	Which service lets people buy and sell online?
+comp-23-030	Which social network is known for short posts with a character limit?
+comp-23-031	Pick the internet service provider.
+comp-23-032	Which internet service sends real-time private messages between users?
+comp-23-033	What is copying a page onto a server called?
+comp-23-034	What is an Ethernet card also called?
+comp-23-037	What global system links thousands of networks?
+comp-23-038	Which internet service needs no cable or phone line?
+comp-23-039	What is Hathway?
+comp-23-041	Which is a service of the internet?
+comp-23-043	What gives real-time chat between people and groups?
+comp-23-044	Which is NOT a feature of the internet?
+comp-23-047	Which is not an e-service?
+comp-23-048	Which is a way to get fixed internet at home or office?
+comp-23-049	What gives high-speed internet?
+comp-23-050	What do mobile phones mostly use to get online?
+comp-23-053	Which is not chat software?
+comp-23-054	Instant messaging is what type of service?
+comp-23-056	Which is not broadband?
+comp-23-059	What is real-time talk between two users by computer called?
+comp-23-060	What is each computer on the internet called?
+comp-23-063	What is a hashtag mainly for?
+comp-23-064	Which connection carries digital signals over phone lines?
+comp-23-065	Which is NOT a wireless medium?
+comp-24-001	Each of the four parts of an IPv4 address is a number between what?
+comp-24-003	In https://www.d2h.com/login.php, which part is the page path?
+comp-24-011	What is the unique address of each web page called?
+comp-24-012	In http://www.india.in/tallybook/tallybook.xyz, which part is the domain name?
+comp-24-013	Expand URL.
+comp-24-016	Which URL is right for a secure banking site (banksite.com)?
+comp-24-018	When you type a web address, what turns the name into an IP address?
+comp-24-019	How many bits long is an IPv6 address?
+comp-24-021	What correctly describes a URL?
+comp-24-022	In http://www.nasa.gov/news/index.html, which part is the top-level domain?
+comp-24-023	What is the address of a hypertext document on the internet called?
+comp-24-024	Every online image, video or page has a unique address. What is it called?
+comp-24-025	What is the right format of a URL?
+comp-24-027	What is the web address that points to a specific resource?
+comp-24-030	How many dots does a dotted-decimal IPv4 address have?	Three (four numbers, e.g. 192.168.1.1)\n(The exam key says four, which is wrong.)
+comp-24-031	How many bits are in an IPv4 address?
+comp-24-033	Which is not part of a URL?
+comp-24-034	What does URL mean?
+comp-24-035	Which is not a tool search engines use to search?
+comp-24-036	What identifies every computer on the internet?
+comp-24-037	How many dots are in a dotted-decimal IPv4 address?
+comp-24-038	How long is an IPv4 address?
+comp-24-043	Pick the valid IPv4 address.
+comp-24-044	Which technique turns an analog signal into a digital bitstream?
+comp-24-045	What is the go-between for client requests and server replies on the internet called?
+comp-24-046	Which statement about MAC addresses is right?
+comp-24-048	IPv6 addresses are ___ bits long; IPv4 addresses are ___ bits.
+comp-24-050	Which is a layered set of protocols?
+comp-24-051	Why is IP called a "lowest common denominator" protocol?
+comp-24-052	Which statement about DNS is wrong?
+comp-26-002	Which platform is mainly for professional networking?
+comp-26-003	Put the steps to set up a web browser in order (as per the exam):\nI. Enable cookies\nII. Enable scripts to change context menus (Firefox only)\nIII. Enable file download on IE 11 on Windows 2012\nIV. Enable JavaScript
+comp-26-005	What is the usual way to print a web page?
+comp-26-006	Which is NOT a microblogging site?
+comp-26-007	What was the first social media site?
+comp-26-008	What is the general term for the legal side of the internet and the web?
+comp-26-009	Which is NOT a social networking app?
+comp-26-010	What is a website's opening page, often like a table of contents, called?
+comp-26-011	Which is NOT a search engine?
+comp-26-013	Which is not a web browser?
+comp-26-015	Which social network focuses most on professional networking?
+comp-26-016	What is the World Wide Web?
+comp-26-018	True or false?\n(i) Google is a search engine owned and run by Microsoft.\n(ii) Bing is a search engine owned by Google and run by Microsoft.
+comp-26-022	Which was the first browser to show images inside the text instead of in a separate window?
+comp-26-023	Which is NOT an e-commerce site?
+comp-26-025	Which app is made for building websites?
+comp-26-028	Which is not a web browser?
+comp-26-030	In what order do posts usually appear on a blog?
+comp-26-031	What does the last part of an email address (after @) usually stand for? (i) User name (ii) Company domain (iii) Website name (iv) Service provider
+comp-26-032	What is a single document on the World Wide Web called?
+comp-26-033	Which search engine has the most users?
+comp-26-035	Which company released Internet Explorer in 1995?
+comp-26-038	Which is not a word processor?
+comp-26-041	When did Google release Chrome?
+comp-26-042	What is a set of web pages under one domain name, hosted on a web server?
+comp-26-043	What is Facebook?
+comp-26-044	Flipkart belongs to which e-commerce segment?
+comp-26-046	The home page is which page of a website?
+comp-26-047	What is a central place for many related web pages?
+comp-26-048	Which is NOT a search engine?
+comp-26-049	Pick the one that is NOT a web search engine.
+comp-26-050	What is the huge index of internet resources that helps you find information on the web?
+comp-26-051	Find the odd one out.
+comp-26-053	!Match each browser with its maker: 1. Internet Explorer  2. Safari  3. SeaMonkey	1. Microsoft\n2. Apple\n3. Mozilla Foundation
+comp-26-054	Pick the odd one out.
+comp-26-056	Match each web technology with its role.\nA. HTML  B. CSS  C. JavaScript  D. SQL\ni. Adds interactivity\nii. Styles pages\niii. Structures content\niv. Manages databases
+comp-26-057	When was the World Wide Web opened to the public?
+comp-26-061	Match each internet element with its main use.\n1. IMAP  2. Web server  3. Cable modem  4. Search engine\nA. Lets you read email on different devices\nB. Stores and runs websites\nC. Finds and fetches web pages\nD. Hardware that gives internet access
+comp-26-062	Which Google search operator finds a word and its synonyms (old feature)?
+comp-26-063	"Blog" is short for which two words?
+comp-26-064	Which is not a web browser?
+comp-27-001	Which file format is the standard for 3D printing models?
+comp-27-003	In Windows 11, what is a .msi file for?
+comp-27-004	Which file type is best for table data to import into spreadsheets?
+comp-27-006	A student double-clicks a file and a program starts at once. Which file type is it likely to be?
+comp-27-008	Which format saves PowerPoint templates?
+comp-27-010	What is the default format for workbooks in newer Excel versions?
+comp-27-011	PowerPoint can save in the newest format ___ or as a 97–2003 presentation ___.
+comp-27-012	Which Excel 2019 save format works with all other spreadsheet programs?
+comp-27-014	Which extension is most used for Windows install and program files?
+comp-27-015	Which is NOT a valid Word 365 file format?
+comp-27-016	Which is NOT a valid PowerPoint 365 file format?
+comp-27-017	"Draft.docx" is renamed to "Final.docx" in the file system without opening it. What changes inside the document?
+comp-27-018	To export Excel data to a program that needs a plain text table, which save option fits?
+comp-27-019	What naming habit makes long-term workbooks easy to find later?
+comp-27-020	Several Word files named "Resume.docx" sit in different folders. What problem can arise, and how to avoid it?
+comp-27-021	If someone always saves essays on the desktop as "NewDocument1" and so on, what problem comes up?
+comp-27-024	Which format keeps a document's layout exactly the same on any device?
+comp-27-025	Who is the .edu domain mainly for?
+comp-27-026	Match each domain with its meaning.\nP. .net  Q. .edu  R. .org  S. .com\n1. Non-profits  2. Commercial  3. Education  4. Government agencies  5. Department of Defense  6. Network organisations
+comp-27-027	Match each domain with its meaning.\n(1) .gov  (2) .org  (3) .edu  (4) .net\nA) Government  B) Network organisations  C) Non-profits  D) Education
+comp-28-001	In Google Docs, what happens in the background when you press Ctrl + S?
+comp-28-002	Which key reloads the current page?
+comp-28-003	Which shortcut bookmarks the current page?
+comp-28-005	In Chrome, which shortcut shows the page's HTML source?
+comp-28-007	In Chrome, which shortcut shows or hides the bookmarks bar?
+comp-28-010	In Chrome, which shortcut jumps to the last tab?
+comp-28-011	In Chrome, which shortcut closes the current tab?
+comp-28-012	In Chrome, which shortcut opens the Downloads page?
+comp-28-013	In Chrome, which shortcut moves to the tab on the right?
+comp-28-014	In Chrome, which shortcut cycles right through open tabs?
+comp-28-015	In Chrome, which shortcut opens an incognito window?
+comp-28-016	In Chrome, which shortcut cycles left through open tabs?
+comp-28-017	In Chrome, which shortcut resets the zoom?
+comp-28-018	In Chrome, which shortcut moves to the tab on the left?
+comp-13-002	In a Word form, where does Tab take you after you fill in the name field?
+comp-13-003	Which is NOT a way to find and replace text in Word?
+comp-13-004	Which picture layout option lets you place an image anywhere, ignoring the text flow?
+comp-13-006	In Word 365, where do you pick different bullet styles, sizes and colours?
+comp-13-007	What does adding bullets or numbers to selected text do?
+comp-13-008	In Word 2019, how do you change page orientation?
+comp-13-011	What happens when you press Enter inside a bulleted or numbered list in Word 365?
+comp-13-012	After a "Section Break (Next Page)", which settings can be changed for the new section alone?
+comp-13-013	Which Word feature gives headings, titles and subtitles a consistent look?
+comp-13-014	Match each file-finding feature with its job.\n1. Search bar  2. Quick Access  3. Wildcards  4. File sorting\na) Shows recently used files and folders\nb) Groups and sorts files by attributes\nc) Finds files from part of a name\nd) Finds files by typing keywords
+comp-13-015	Which shortcut opens a new blank document in Word?
+comp-13-016	What is the default font size in a new Office 2016 document?
+comp-13-017	Which option adds a table column and pushes the others right?
+comp-13-018	Which Word feature shows the document as it will look when printed?
+comp-13-019	Which option copies selected text to the clipboard and removes it from its place?
+comp-13-020	Which option removes all formatting but keeps the text?
+comp-13-024	Which option puts text at the bottom of a cell or text box?
+comp-13-026	About line spacing in Word 2010, which is correct?\nP. It sets the vertical space between lines.\nQ. It sets the diagonal space between lines.
+comp-13-028	Which mouse action selects a whole paragraph?
+comp-13-029	What is the blinking line that shows where you will type next called?
+comp-13-031	How are the paragraph mark and formatting linked in Word?
+comp-13-032	Which setting stops a single line of a paragraph sitting alone at the top or bottom of a page?
+comp-13-033	You want to share a Word file that others must not change. What should you do?
+comp-13-034	What is the first page you see in a program, with "Blank document" and recent files?
+comp-13-040	What makes page numbers update by themselves when pages are added or removed?
+comp-13-042	Which command switches text between upper, lower and sentence case?
+comp-13-043	Which Word feature shows two parts of one document at once?
+comp-13-046	Which conditional formatting option colours cells in a gradient by their value?
+comp-13-048	Which Word menu inserts fields like Author name or document properties?
+comp-13-049	What is the quickest way to make a formal letter with logo, standard layout and uniform headings?
+comp-13-050	Which Word view shows the page exactly as it will print?
+comp-13-051	Which option shows the same information, like the title or page number, at the top of each page?
+comp-13-052	Which feature moves text to the next line by itself at the line's end?
+comp-13-053	What is the strip at the top of Word with tabs like Home and Insert called?
+comp-13-054	Which paragraph option indents only the first line from the left margin?
+comp-13-057	What does a red wavy underline under a word usually mean?
+comp-13-059	What is Word's default tab stop spacing?
+comp-13-060	Which tab has footnotes and endnotes?
+comp-13-063	Only the horizontal ruler shows even though Ruler is on. Which view is likely active?
+comp-13-065	Under which tab is Protect Document?
+comp-13-068	Which print setting fits several pages onto one sheet?
+comp-13-069	On the Home tab, which group has bullets and numbering?
+comp-13-071	Which tool copies font style, colour and size to other text?
+comp-13-073	Which option applies a ready-made style to selected text?
+comp-13-074	Which command starts a fully blank document?
+comp-13-075	With Show/Hide on, what does the ¶ (pilcrow) mark show?
+comp-13-080	What is the usual default line spacing in new Word documents?
+comp-13-082	Which tool adds shadows, reflections and 3D rotation to text?
+comp-13-089	Which typing mode adds new text between characters without overwriting?
+comp-13-090	Which alignment spreads text evenly so both edges are straight?
+comp-13-091	Which Word 365 alignment lines text up on the left margin?
+comp-13-092	Which Word 365 icon lines text up along the right edge?
+comp-13-093	Which Word 365 shortcut centres text?
+comp-13-094	Which Word 365 feature makes numbered lists with several levels?
+comp-13-095	Which setting is on the Layout tab in Word 365?
+comp-13-096	What does Orientation in Page Setup change?
+comp-13-097	Which Page Setup option decides if the page is upright or sideways?
+comp-13-098	Which orientation means the page is upright?
+comp-13-099	Which orientations does Word 2010 offer? (i) Landscape (ii) Portrait
+comp-13-100	In which indent are all lines except the first indented?
+comp-13-101	Which Word view shows content as bullet points?
+comp-13-102	Which tab turns on the Ruler in Word 2010?
+comp-13-103	True or false in Word?\n(i) All paragraphs must have the same line spacing.\n(ii) All paragraphs must have the same indent.
+comp-13-104	Which setting sets up facing pages in Word 2007?
+comp-13-105	True or false in Word?\n(i) A document can have both bulleted and numbered lists.\n(ii) Page margins can be customised.
+comp-13-107	Which Word feature shows revisions in the margins?
+comp-13-111	What type of software is Microsoft Word?
+comp-13-112	What is 8.5" × 14" paper called in Word?
+comp-13-114	In a document, what is the gutter?
+comp-13-115	Which case option does Word 2010 NOT offer?
+comp-13-117	Which is not a file management tool?
+comp-13-118	What should you do before printing a document?
+comp-13-119	Which key moves to the next character in Word?
+comp-13-120	By default, how deep does a drop cap go in Word 2016?
+comp-13-121	Which gutter positions can you choose in Word?
+comp-14-001	Which Word 2019 shortcut deletes the word to the left?
+comp-14-002	Which command duplicates selected text and puts the copy somewhere else?
+comp-14-004	Which Word 365 shortcut makes text bold?
+comp-14-005	Which key starts a new paragraph in Word?
+comp-14-009	Which print option saves a web page as a file instead of printing?
+comp-14-013	Which Word 365 shortcut moves the cursor one word left?
+comp-14-015	Which Word 365 shortcut opens a new file?
+comp-14-016	Which Word shortcut adds a hyperlink to selected text?
+comp-14-018	Which key erases the letter to the left of the cursor?
+comp-14-019	Which File menu command prints a paper copy?
+comp-14-020	Which part of the window lets you move up and down through long documents?
+comp-14-023	Which Word shortcut jumps to a chosen page?
+comp-14-025	What is Word's Master Document feature for?
+comp-14-026	Which shortcut makes selected text bold?
+comp-14-028	To link "Click Here" to a website in Word, which shortcut opens Insert Hyperlink?
+comp-14-029	Which shortcut is matched with the right job?
+comp-14-030	Which command, used again and again, takes a document back step by step?
+comp-14-033	Which Word 365 shortcut inserts a hyperlink?
+comp-14-034	Which Word 365 key opens Help?
+comp-14-038	Which Word 365 shortcut lets you pick a new font?
+comp-14-039	How do you select a paragraph in Word 365?
+comp-14-041	Which Word 2016 shortcut switches to print preview?
+comp-14-042	Which Word 365 shortcut makes text one size bigger?
+comp-14-044	In Word 365, which keys move one preview page when zoomed out?
+comp-14-046	Which Word 2010 shortcut sets double line spacing?
+comp-14-047	Which Word 2010 shortcut aligns a paragraph to the right?
+comp-14-048	Which Word 2010 shortcut also saves, like Ctrl + S?
+comp-14-050	Which Word 2010 shortcut sets 1.5 line spacing?
+comp-14-051	Which Word 2010 shortcut jumps to the next bigger font size in the list?
+comp-14-053	Which Word 2010 shortcut moves the cursor up one paragraph?
+comp-14-054	Which keys open the File (Backstage) view in Word 2010?
+comp-14-055	What does F12 do in Word?
+comp-14-056	In Word 2010, what does Ctrl + Q do?
+comp-14-057	Which Word 2010 shortcut aligns text left?
+comp-14-059	Which Word shortcut opens Mark Citation?
+comp-14-060	Which Word shortcut splits the window or removes the split?
+comp-14-061	Which command removes paragraph formatting (options given)?
+comp-14-062	Which shortcut quickly changes the case of selected text?
+comp-14-063	Which shortcut opens the Font dialog box in Word (as per the exam)?
+comp-14-064	What is the shortcut for Paste?
+comp-14-065	Which keys move back one tab space to the left?
+comp-14-066	In Word, how do you make selected text one point bigger each time?
+comp-15-002	Which is NOT a paragraph spacing option in Word?
+comp-15-003	How do you create a new Word document?
+comp-15-004	Which toolbar icon usually saves the current Word document?
+comp-15-008	Which Home tab command clears content and formatting but keeps the cells?
+comp-15-009	Clicking a word in the menu bar opens a vertical list of commands called what?
+comp-15-011	Which Word tab sets paper size, margins and orientation?
+comp-15-012	Which part of Word gives quick, customisable access to Save, Undo and Redo?
+comp-15-013	What is the faint small toolbar that appears near selected text with Bold and Font Size called?
+comp-15-014	In older Word, which path opens the Customize dialog box?
+comp-15-019	Which menu inserts a Drop Cap in Word?
+comp-15-020	How do you give a Word page a gradient background?
+comp-15-028	In a Word 2010 table, where does Tab move the cursor?
+comp-15-029	Which is not a menu in Word 2007?
+comp-15-030	Which is in the Editing group of the Home tab in Word 2016?
+comp-15-031	Which is NOT in the Paragraph group of the Home tab in Word 2016?
+comp-15-032	In Word 2007, which tab has bold, italic, font and size?
+comp-15-034	In Word 2010, which tab has Start Mail Merge?
+comp-15-035	36-point font in Word 2007 is how many inches?
+comp-15-036	Which is true?\n(i) In Word, 18-point font is about 0.5 inch.\n(ii) In Word, paragraph spacing can't be more than 24 points.	(ii) only, as per the exam key\n(In fact both are false: 18 pt is 0.25 inch, and Word allows much more spacing.)
+comp-15-037	In Word 2007, what pops up as soon as you select text to format?
+comp-15-038	Italic belongs to which formatting category?
+comp-15-040	Which option changes text colour in Word?
+comp-15-041	How do you choose a page colour in Word 2010?
+comp-15-042	In Word 2007, which option applies table borders and shading?
+comp-15-043	Where is the menu bar in relation to the title bar?
