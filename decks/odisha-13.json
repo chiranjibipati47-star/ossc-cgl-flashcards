@@ -1,0 +1,832 @@
+{
+"id": "odisha-13",
+"name": "Industries of Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-13-001",
+"q": "What GDP growth did Odisha achieve in 2016–17, as per the book?",
+"a": "10.4% (expected to reach about 12% by 2020)"
+},
+{
+"id": "odisha-13-002",
+"q": "Which plan did the state start to widen its industrial base?",
+"a": "New Odisha Industrial Development Plan 2020"
+},
+{
+"id": "odisha-13-003",
+"q": "What share of India's aluminium smelting capacity is in Odisha?",
+"a": "About 50%"
+},
+{
+"id": "odisha-13-004",
+"q": "What share of India's steelmaking capacity is in Odisha, as per the book?",
+"a": "About 20%"
+},
+{
+"id": "odisha-13-005",
+"q": "Odisha is a pioneer of which clearance system for industry?",
+"a": "The Single Window clearance system"
+},
+{
+"id": "odisha-13-006",
+"q": "What was the manufacturing sector's share of Odisha's GSDP in 2017–18 (Economic Survey)?",
+"a": "16.23%"
+},
+{
+"id": "odisha-13-007",
+"q": "Name the key industries of Odisha.",
+"a": "Cement, aluminium, sugar, steel and various specialised industrial areas"
+},
+{
+"id": "odisha-13-008",
+"q": "What share of India's iron ore reserves does Odisha have, as per the Industries chapter?",
+"a": "Over 33% (the Minerals chapter says about 35%)"
+},
+{
+"id": "odisha-13-009",
+"q": "Odisha is India's largest producer of which kind of steel?",
+"a": "Stainless steel"
+},
+{
+"id": "odisha-13-010",
+"q": "How many major private steel plants are in Odisha, as per the book?",
+"a": "Seven"
+},
+{
+"id": "odisha-13-011",
+"q": "Where is the National Investment and Manufacturing Zone (NIMZ) being built, and how big is it?",
+"a": "Kalinga Nagar (Jajpur), about 160 sq km"
+},
+{
+"id": "odisha-13-012",
+"q": "Name the prominent steel companies in Odisha.",
+"a": "Rourkela Steel Plant, Nilachal Ispat Nigam Ltd, POSCO, Tata Steel, Vedanta Resources, Essar Steel, Jindal Stainless, Jindal Steel and Power"
+},
+{
+"id": "odisha-13-013",
+"q": "What is special about the Rourkela Steel Plant (RSP)?",
+"a": "It was India's first integrated steel plant in the public sector"
+},
+{
+"id": "odisha-13-014",
+"q": "With which country's help was the Rourkela Steel Plant set up?",
+"a": "Germany (West Germany)"
+},
+{
+"id": "odisha-13-015",
+"q": "What was RSP's first installed capacity?",
+"a": "1 million tonnes"
+},
+{
+"id": "odisha-13-016",
+"q": "What crude steel capacity does the book give RSP after its mid-1990s modernisation?",
+"a": "1.9 million tonnes\n(After its 2015 expansion RSP is rated about 4.5 million tonnes.)"
+},
+{
+"id": "odisha-13-017",
+"q": "Where does the book place RSP's other unit?",
+"a": "Barbil, Keonjhar"
+},
+{
+"id": "odisha-13-018",
+"q": "Which process did RSP adopt first in India?",
+"a": "External desulphurisation of hot metal by calcium carbide injection"
+},
+{
+"id": "odisha-13-019",
+"q": "Under which company does RSP work?",
+"a": "Steel Authority of India Ltd (SAIL)"
+},
+{
+"id": "odisha-13-020",
+"q": "Which bodies promoted Nilachal Ispat Nigam Ltd (NINL)?",
+"a": "MMTC, IPICOL and other government agencies\n(NINL was taken over by Tata Steel in 2022.)"
+},
+{
+"id": "odisha-13-021",
+"q": "NINL became India's largest exporter of what, and since when?",
+"a": "Saleable pig iron, since 2004–05"
+},
+{
+"id": "odisha-13-022",
+"q": "What does NINL supply to SAIL and RINL Visakhapatnam?",
+"a": "LAM (Low Ash Metallurgical) coke"
+},
+{
+"id": "odisha-13-023",
+"q": "Which steel company in Odisha is South Korean?",
+"a": "POSCO (Pohang Steel Company)"
+},
+{
+"id": "odisha-13-024",
+"q": "When was POSCO India incorporated in Odisha?",
+"a": "August 2005, under the Companies Act 1956"
+},
+{
+"id": "odisha-13-025",
+"q": "Where did POSCO propose its 12 MT steel plant?",
+"a": "Near Paradip (Jagatsinghpur)\n(POSCO dropped the project in 2017.)"
+},
+{
+"id": "odisha-13-026",
+"q": "Where is POSCO India's headquarters, as per the book?",
+"a": "Bhubaneswar"
+},
+{
+"id": "odisha-13-027",
+"q": "How much proven limestone does Odisha have?",
+"a": "2.224 billion tonnes"
+},
+{
+"id": "odisha-13-028",
+"q": "What are the raw materials for cement?",
+"a": "Cement-grade limestone and clay"
+},
+{
+"id": "odisha-13-029",
+"q": "Where was Odisha's first cement factory, and what was it called?",
+"a": "Rajgangpur (Sundargarh): Odisha Cement Limited (OCL)"
+},
+{
+"id": "odisha-13-030",
+"q": "When was OCL set up, and by whom, as per the book?",
+"a": "December 1948, by the state and M/s Dalmia Jain Agencies Ltd"
+},
+{
+"id": "odisha-13-031",
+"q": "From where does the Rajgangpur cement factory get its raw material?",
+"a": "Raibaga, Rajgangpur and Panposh areas"
+},
+{
+"id": "odisha-13-032",
+"q": "Which by-products help Odisha make blended cement?",
+"a": "Blast furnace slag and fly ash"
+},
+{
+"id": "odisha-13-033",
+"q": "Name the major cement units of Odisha.",
+"a": "ACC-IDCOL, UltraTech-Grasim, Shiva Cement, Chariot Cement, Sita Cement, OCL India"
+},
+{
+"id": "odisha-13-034",
+"q": "Where is \"The Hira Cement Works\"?",
+"a": "Bardol, near Bargarh"
+},
+{
+"id": "odisha-13-035",
+"q": "Who ran \"The Hira Cement Works\"?",
+"a": "The Industrial Development Corporation of Odisha Ltd (IDCOL)\n(The book writes \"IDCO\" and its answer key says IDCO. It is now ACC's Bargarh plant.)"
+},
+{
+"id": "odisha-13-036",
+"q": "Which state is India's largest producer of aluminium?",
+"a": "Odisha"
+},
+{
+"id": "odisha-13-037",
+"q": "What is Odisha's key advantage for aluminium?",
+"a": "It has about half of India's bauxite reserves (and is close to Chinese and South-East Asian markets, with large ports)"
+},
+{
+"id": "odisha-13-038",
+"q": "Name the prominent aluminium companies in Odisha.",
+"a": "NALCO, HINDALCO, INDALCO, Vedanta Alumina, Utkal Alumina"
+},
+{
+"id": "odisha-13-039",
+"q": "Where is NALCO's alumina refinery?",
+"a": "Damanjodi, Koraput"
+},
+{
+"id": "odisha-13-040",
+"q": "Where is Odisha's Aluminium Park?",
+"a": "Angul district"
+},
+{
+"id": "odisha-13-041",
+"q": "When were the Panchpatmali bauxite deposits found?",
+"a": "1975, on the flat-topped Panchpatmali hills of Koraput"
+},
+{
+"id": "odisha-13-042",
+"q": "From which ports are alumina and aluminium exported?",
+"a": "Visakhapatnam and Paradip"
+},
+{
+"id": "odisha-13-043",
+"q": "When was NALCO set up, and with whose help?",
+"a": "1981, with Aluminium Pechiney of France"
+},
+{
+"id": "odisha-13-044",
+"q": "What kind of plant is NALCO?",
+"a": "An integrated alumina/aluminium complex"
+},
+{
+"id": "odisha-13-045",
+"q": "Where is NALCO's smelter, said to be among Asia's biggest?",
+"a": "Angul"
+},
+{
+"id": "odisha-13-046",
+"q": "Where is NALCO's headquarters?",
+"a": "Bhubaneswar (Not in the book)"
+},
+{
+"id": "odisha-13-047",
+"q": "What capacity does the book give for NALCO's Damanjodi plant?",
+"a": "0.8 million tonnes per year (its first capacity; it has since been expanded)"
+},
+{
+"id": "odisha-13-048",
+"q": "At the foot of which hills is the Damanjodi plant?",
+"a": "Panchpatmali"
+},
+{
+"id": "odisha-13-049",
+"q": "Where is NALCO's captive power plant, and where does its coal come from?",
+"a": "Angul; coal (2.4 million tonnes) from Talcher"
+},
+{
+"id": "odisha-13-050",
+"q": "After NALCO started production, what changed for India?",
+"a": "India became self-sufficient in aluminium and started exporting it"
+},
+{
+"id": "odisha-13-051",
+"q": "Where was INDALCO (Indian Aluminium Company) set up?",
+"a": "Hirakud"
+},
+{
+"id": "odisha-13-052",
+"q": "To which group does INDALCO belong?",
+"a": "Aditya Birla Group (part of HINDALCO)"
+},
+{
+"id": "odisha-13-053",
+"q": "How many big ferro-manganese plants does Odisha have?",
+"a": "Two: Joda (Keonjhar) and Rayagada"
+},
+{
+"id": "odisha-13-054",
+"q": "Who runs the Joda ferro-manganese plant?",
+"a": "Tata Iron and Steel Company (Tata Steel)"
+},
+{
+"id": "odisha-13-055",
+"q": "Who managed the Rayagada ferro-manganese plant?",
+"a": "Jeypore Sugar Company Ltd\n(The book places Rayagada in Koraput district; it became a separate district in 1992.)"
+},
+{
+"id": "odisha-13-056",
+"q": "From where do the ferro-manganese plants get power?",
+"a": "Hirakud and Machkund hydroelectric projects"
+},
+{
+"id": "odisha-13-057",
+"q": "Where is the ferro-silicon plant, and when did it start?",
+"a": "Theruvali (Therubali), about 20 km from Rayagada; 1967\n(The book spells it \"Theriruveli\".)"
+},
+{
+"id": "odisha-13-058",
+"q": "What does the carbide plant at Theruvali make?",
+"a": "Silicon carbide"
+},
+{
+"id": "odisha-13-059",
+"q": "What is the main raw material of Odisha's paper industry?",
+"a": "Bamboo pulp"
+},
+{
+"id": "odisha-13-060",
+"q": "Which was Odisha's first paper mill?",
+"a": "Orient Paper Mills, Brajrajnagar (Jharsuguda), founded in 1936 by the Birlas"
+},
+{
+"id": "odisha-13-061",
+"q": "From where does Orient Paper Mills get coal and power?",
+"a": "Coal from Rampur; hydel power from Hirakud"
+},
+{
+"id": "odisha-13-062",
+"q": "Why was the Rayagada paper mill set up?",
+"a": "Cheap raw material nearby"
+},
+{
+"id": "odisha-13-063",
+"q": "Which industry ranks among Odisha's most exported commodities?",
+"a": "Textiles, especially handlooms"
+},
+{
+"id": "odisha-13-064",
+"q": "How many primary weavers' cooperative societies does Odisha have?",
+"a": "1,140"
+},
+{
+"id": "odisha-13-065",
+"q": "Which kind of silk is Odisha known for?",
+"a": "Tassar (tasar)"
+},
+{
+"id": "odisha-13-066",
+"q": "How much tassar silk does Odisha make, as per the book?",
+"a": "About 10 tonnes a year"
+},
+{
+"id": "odisha-13-067",
+"q": "Which state does the book say leads Odisha in tassar silk?",
+"a": "Bihar\n(Today Jharkhand, carved out of Bihar, is India's top tasar producer.)"
+},
+{
+"id": "odisha-13-068",
+"q": "In which districts is tassar silk mostly made?",
+"a": "Mayurbhanj, Sundargarh, Keonjhar, Sambalpur and Koraput"
+},
+{
+"id": "odisha-13-069",
+"q": "When and where did sericulture start in Odisha?",
+"a": "1926, in Cuttack, Puri and Ganjam"
+},
+{
+"id": "odisha-13-070",
+"q": "Which silk is less popular than tassar and eri in Odisha?",
+"a": "Mulberry silk"
+},
+{
+"id": "odisha-13-071",
+"q": "Since when has the Bivoltine Sericulture Development Project run?",
+"a": "1981"
+},
+{
+"id": "odisha-13-072",
+"q": "Which body gives money and working capital to sericulture societies?",
+"a": "Odisha State Tassar and Silk Cooperative Society"
+},
+{
+"id": "odisha-13-073",
+"q": "Where is the cold storage for mulberry silkworm eggs?",
+"a": "Chandragiri"
+},
+{
+"id": "odisha-13-074",
+"q": "How many mulberry rearing cooperative societies does the book mention?",
+"a": "Four"
+},
+{
+"id": "odisha-13-075",
+"q": "When was the Chaudwar textile mill set up, and how big was it?",
+"a": "1949; 50,000 spindles and 864 looms"
+},
+{
+"id": "odisha-13-076",
+"q": "From where does the Chaudwar mill get raw cotton?",
+"a": "The cotton belt of the Western Peninsula"
+},
+{
+"id": "odisha-13-077",
+"q": "Where are Odisha's other six cotton spinning mills?",
+"a": "Jharsuguda, Bargarh, Khurda, Tistol, Tora and Govindapur"
+},
+{
+"id": "odisha-13-078",
+"q": "Where is Odisha's oldest sugar factory?",
+"a": "Aska (Ganjam)"
+},
+{
+"id": "odisha-13-079",
+"q": "Which three sugar factories ran at the end of the Seventh Five Year Plan?",
+"a": "Aska, Bargarh and Rayagada"
+},
+{
+"id": "odisha-13-080",
+"q": "Where were new sugar factories being set up, as per the book?",
+"a": "Nayagarh district and Badamba (Cuttack); also mills at Dharmagarh (Kalahandi) and Haripur (Dhenkanal)"
+},
+{
+"id": "odisha-13-081",
+"q": "What raw materials are used to make glass?",
+"a": "Silica, soda and limestone (chromite and cobalt as colouring agents)"
+},
+{
+"id": "odisha-13-082",
+"q": "Where are Odisha's ceramic, glass and refractory units?",
+"a": "Barang, Khansbahal, Rajgangpur, Tharmigudi and Latikata"
+},
+{
+"id": "odisha-13-083",
+"q": "Where is the MiG engine factory of Odisha?",
+"a": "Sunabeda, near Koraput"
+},
+{
+"id": "odisha-13-084",
+"q": "Who set up the Sunabeda factory, and with whose help?",
+"a": "Hindustan Aeronautics Ltd (HAL), with the former USSR"
+},
+{
+"id": "odisha-13-085",
+"q": "Where is Jayshree Chemicals, and what does it make?",
+"a": "Ganjam, on the Rushikulya; caustic soda"
+},
+{
+"id": "odisha-13-086",
+"q": "When did the Fertilizer Corporation of India set up its Talcher unit, as per the book?",
+"a": "1971"
+},
+{
+"id": "odisha-13-087",
+"q": "Where and when was Paradip Phosphates Ltd set up?",
+"a": "Paradip, 1981"
+},
+{
+"id": "odisha-13-088",
+"q": "Which districts make salt from sea water?",
+"a": "Ganjam, Puri and Balasore"
+},
+{
+"id": "odisha-13-089",
+"q": "Under which scheme do salt workers get houses?",
+"a": "Namak Majdoor Awaas Yojana"
+},
+{
+"id": "odisha-13-090",
+"q": "What is coir?",
+"a": "Coconut fibre, used for mats, doormats, brushes and mattresses"
+},
+{
+"id": "odisha-13-091",
+"q": "Which is the apex body for coir marketing in Odisha?",
+"a": "Odisha Cooperative Coir Corporation"
+},
+{
+"id": "odisha-13-092",
+"q": "How many coir training centres does Odisha have?",
+"a": "Five"
+},
+{
+"id": "odisha-13-093",
+"q": "Where are Odisha's rice mills?",
+"a": "Balasore, Cuttack, Sambalpur and Bargarh"
+},
+{
+"id": "odisha-13-094",
+"q": "Where is Odisha's jute mill?",
+"a": "Dhanamandal (Jajpur)"
+},
+{
+"id": "odisha-13-095",
+"q": "Where is Odisha's tyre factory?",
+"a": "Balasore"
+},
+{
+"id": "odisha-13-096",
+"q": "Where is bidi made in Odisha?",
+"a": "Sambalpur, Sundargarh, Balangir, Keonjhar, Cuttack and Balasore"
+},
+{
+"id": "odisha-13-097",
+"q": "Where is leather made in Odisha?",
+"a": "Boudh, Bhanjanagar, Balangir and Cuttack"
+},
+{
+"id": "odisha-13-098",
+"q": "Which places are known for jewellery?",
+"a": "Cuttack and Berhampur"
+},
+{
+"id": "odisha-13-099",
+"q": "Which place is known for stone carving?",
+"a": "Puri"
+},
+{
+"id": "odisha-13-100",
+"q": "Where is coach building done?",
+"a": "Mancheswar (Bhubaneswar)"
+},
+{
+"id": "odisha-13-101",
+"q": "How many IT/ITES units are registered in Odisha?",
+"a": "Over 100 under STPI and about 200 under DIC"
+},
+{
+"id": "odisha-13-102",
+"q": "Which IT firms have large branches in Odisha?",
+"a": "Infosys, Hexaware, ICS and others"
+},
+{
+"id": "odisha-13-103",
+"q": "Name the major IT parks of Bhubaneswar.",
+"a": "Infocity, Fortune Tower, Tower 2000, IDCO Tower, Info Park"
+},
+{
+"id": "odisha-13-104",
+"q": "Which are the main cottage industries of Odisha?",
+"a": "Handlooms and handicrafts"
+},
+{
+"id": "odisha-13-105",
+"q": "Which place is known for handloom silk sarees and Bomkai silk?",
+"a": "Boudh"
+},
+{
+"id": "odisha-13-106",
+"q": "Which places are known for tassar silk?",
+"a": "Mayurbhanj and Gopalpur"
+},
+{
+"id": "odisha-13-107",
+"q": "Which district is known for fine cotton?",
+"a": "Jagatsinghpur"
+},
+{
+"id": "odisha-13-108",
+"q": "Which districts are known for coarse cotton sarees?",
+"a": "Sambalpur and Sundargarh"
+},
+{
+"id": "odisha-13-109",
+"q": "Where is badi (urad dal) making done?",
+"a": "Keonjhar"
+},
+{
+"id": "odisha-13-110",
+"q": "Where is the firecracker cottage industry?",
+"a": "Padampur, Cuttack"
+},
+{
+"id": "odisha-13-111",
+"q": "Where is cane and bamboo craft done?",
+"a": "Jagatsinghpur, Bargarh and Balangir"
+},
+{
+"id": "odisha-13-112",
+"q": "Where is wood craft done?",
+"a": "Khandpara (Balasore), Badhei Sahi (Cuttack) and Puri"
+},
+{
+"id": "odisha-13-113",
+"q": "Where is metal craft done?",
+"a": "Bargarh, Cuttack and Dhenkanal"
+},
+{
+"id": "odisha-13-114",
+"q": "What is a Special Economic Zone (SEZ)?",
+"a": "A duty-free enclave treated as foreign territory for trade, duties and tariffs, to attract investment and raise exports"
+},
+{
+"id": "odisha-13-115",
+"q": "Name the SEZs of Bhubaneswar.",
+"a": "IT/ITES, Infocity, IDCO Knowledge Park"
+},
+{
+"id": "odisha-13-116",
+"q": "Name the SEZs of Ganjam.",
+"a": "Gopalpur (multi-product) and Chhatrapur (minerals)"
+},
+{
+"id": "odisha-13-117",
+"q": "Which SEZ is in Sambalpur?",
+"a": "Rengali (HINDALCO)"
+},
+{
+"id": "odisha-13-118",
+"q": "Which SEZ is in Jharsuguda?",
+"a": "Vedanta Alumina Zone"
+},
+{
+"id": "odisha-13-119",
+"q": "Name the SEZs of Cuttack.",
+"a": "Chaudwar (LANCO Solar Park) and Jindal Steel"
+},
+{
+"id": "odisha-13-120",
+"q": "Which SEZ is in Jajpur?",
+"a": "Kalinga Nagar"
+},
+{
+"id": "odisha-13-121",
+"q": "Which SEZ is in Jagatsinghpur?",
+"a": "Paradip (POSCO)"
+},
+{
+"id": "odisha-13-122",
+"q": "How many more SEZs did Odisha plan?",
+"a": "18"
+},
+{
+"id": "odisha-13-123",
+"q": "Name the planned SEZ sites.",
+"a": "Lapanga (Sambalpur), Burkhamunda (Jharsuguda), Goudakashipur and Mancheswar (Khordha), Manoharpur (Jajpur), Tulasideipur (Chandaka), Belar (Nuagaon, Kendrapara)"
+},
+{
+"id": "odisha-13-124",
+"q": "What does IDCO do?",
+"a": "It is the nodal agency for industrial infrastructure, land and the land bank"
+},
+{
+"id": "odisha-13-125",
+"q": "When was IDCO set up?",
+"a": "1981\n(The book says 1962, which is when IDCOL was set up.)"
+},
+{
+"id": "odisha-13-126",
+"q": "Name the projects taken up by IDCO.",
+"a": "Angul Aluminium Park, Seafood Park at Deras, Plastic Park at the Paradip PCPIR, Textile Park, Food Park at Dhamnagar, Info Valley IT hub\n(The book writes \"Dewas\" for Deras.)"
+},
+{
+"id": "odisha-13-127",
+"q": "Who set up the Angul Aluminium Park?",
+"a": "IDCO (with NALCO)"
+},
+{
+"id": "odisha-13-128",
+"q": "What does IPICOL do?",
+"a": "As the State Level Nodal Agency under the Odisha Industries (Facilitation) Act 2004, it gives investors single-window help and promotes the state"
+},
+{
+"id": "odisha-13-129",
+"q": "When was IDCOL set up, and how many units did it start?",
+"a": "1962; 15 large and medium units"
+},
+{
+"id": "odisha-13-130",
+"q": "Name the major holdings of IDCOL.",
+"a": "IDCOL Kalinga Iron Works (Barbil), IDCOL Ferro Chrome and Alloys (Jajpur Road), IDCOL Software (Bhubaneswar)\n(The book spells Barbil as \"Bargil\".)"
+},
+{
+"id": "odisha-13-131",
+"q": "Where is IDCOL Ferro Chrome and Alloys Ltd?",
+"a": "Jajpur Road"
+},
+{
+"id": "odisha-13-132",
+"q": "When was OSIC set up, and why?",
+"a": "1972, to help MSME units grow"
+},
+{
+"id": "odisha-13-133",
+"q": "How many districts has MSME named industrially backward?",
+"a": "11"
+},
+{
+"id": "odisha-13-134",
+"q": "Name Odisha's 11 industrially backward districts.",
+"a": "Kalahandi, Nuapada, Balangir, Subarnapur, Malkangiri, Rayagada, Kandhamal, Gajapati, Nabarangpur, Mayurbhanj, Koraput"
+},
+{
+"id": "odisha-13-135",
+"q": "When did OSFC start, and what does it do?",
+"a": "1956; gives loans to micro, small and medium units (term loans up to ₹10 crore per project)"
+},
+{
+"id": "odisha-13-136",
+"q": "Which industries are in the Chandikhol area?",
+"a": "Stone crushers, coke ovens"
+},
+{
+"id": "odisha-13-137",
+"q": "Which industries are in the Duburi area?",
+"a": "Integrated steel, ferro alloys, rubber"
+},
+{
+"id": "odisha-13-138",
+"q": "Which industries are in the Paradip area?",
+"a": "Fertilizer, seafood processing, petroleum, coke"
+},
+{
+"id": "odisha-13-139",
+"q": "Which industries are in the Joda–Barbil area?",
+"a": "Iron, sponge iron, ferro alloys, iron ore crushers, mineral processing"
+},
+{
+"id": "odisha-13-140",
+"q": "Which industries are in the Rayagada area?",
+"a": "Pulp and paper, ferro alloys"
+},
+{
+"id": "odisha-13-141",
+"q": "Which industries are in the Rajgangpur area?",
+"a": "Iron and steel, sponge iron, cement, secondary steel, rolling mills, refractories and chemicals"
+},
+{
+"id": "odisha-13-142",
+"q": "Which industries are in the Ib Valley area?",
+"a": "Thermal power, sponge iron, refractories, coal mines"
+},
+{
+"id": "odisha-13-143",
+"q": "Which industries are in the Hirakud area?",
+"a": "Aluminium and rolling mills"
+},
+{
+"id": "odisha-13-144",
+"q": "Which industries are in the Talcher–Angul area?",
+"a": "Thermal power, aluminium, ferro alloys, coal mines"
+},
+{
+"id": "odisha-13-145",
+"q": "Which industries are in the Chaudwar area?",
+"a": "Ferro alloys, thermal power, pulp and paper"
+},
+{
+"id": "odisha-13-146",
+"q": "Which industries are in the Balasore area?",
+"a": "Pulp and paper, ferro alloys, rubber"
+},
+{
+"id": "odisha-13-147",
+"q": "Which industry is in the Khordha–Tapang area?",
+"a": "Stone crushers"
+},
+{
+"id": "odisha-13-148",
+"q": "What is the aim of the Industrial Policy Resolution 2015?",
+"a": "To make Odisha investors' destination of choice and a vibrant industrialised state"
+},
+{
+"id": "odisha-13-149",
+"q": "Which priority sectors does the 2015 policy name?",
+"a": "IT/ITES, ESDM, biotechnology, agro, marine and food processing, tourism, textiles and apparel, automotive"
+},
+{
+"id": "odisha-13-150",
+"q": "Which employment-heavy sectors does the 2015 policy promote?",
+"a": "Handicrafts, handlooms, khadi and village industries, coir and salt"
+},
+{
+"id": "odisha-13-151",
+"q": "What does ESDM stand for?",
+"a": "Electronic System Design and Manufacturing"
+},
+{
+"id": "odisha-13-152",
+"q": "What is Go-SWIFT?",
+"a": "Odisha's single-window system for investor approvals"
+},
+{
+"id": "odisha-13-153",
+"q": "What is Go-PLUS?",
+"a": "Odisha's portal mapping industrial land (plots, connectivity, roads, utilities)"
+},
+{
+"id": "odisha-13-154",
+"q": "Which body maps industrial land in Odisha?",
+"a": "Go-PLUS"
+},
+{
+"id": "odisha-13-155",
+"q": "True or false: RSP is India's first integrated public-sector steel plant, and it can make 1.9 million tonnes of crude steel.",
+"a": "Both true, as per the book"
+},
+{
+"id": "odisha-13-156",
+"q": "True or false: RSP was set up with German help, and it takes pollution control measures.",
+"a": "Both true"
+},
+{
+"id": "odisha-13-157",
+"q": "True or false: NALCO was set up at Bhubaneswar in 1981 with Aluminium Pechiney of USA.",
+"a": "False: Pechiney is French, and the plants are at Damanjodi and Angul. The other statements (biggest in Asia at Angul; an integrated alumina/aluminium complex) are true."
+},
+{
+"id": "odisha-13-158",
+"q": "True or false: The 2015 policy aims to make Odisha a vibrant industrialised state and to attract investment systematically.",
+"a": "Both true"
+},
+{
+"id": "odisha-13-159",
+"q": "Which of these are SEZs: HINDALCO Sambalpur, Genpact IT/ITES, Infocity IT/ITES Bhubaneswar, IDCO IT/ITES Bhubaneswar?",
+"a": "All four, as per the book"
+},
+{
+"id": "odisha-13-160",
+"q": "Match: Refractory unit, Hira Cement Works, Indian Rare Earths Ltd, Rourkela Steel Plant with Barbil, Gopalpur, Bardol, Sambalpur.",
+"a": "As per the book's key:\nRefractory unit: Sambalpur\nHira Cement Works: Bardol\nIndian Rare Earths: Gopalpur\nRourkela Steel Plant: Barbil (its other unit)"
+},
+{
+"id": "odisha-13-161",
+"q": "Odd one out: Leather centres: Cuttack, Boudh, Balangir, Keonjhar.",
+"a": "Keonjhar"
+},
+{
+"id": "odisha-13-162",
+"q": "Odd one out: Steel: RSP, NINL, POSCO, NALCO.",
+"a": "NALCO (aluminium)"
+},
+{
+"id": "odisha-13-163",
+"q": "Odd one out: Sugar factories: Aska, Bargarh, Rayagada, Sunabeda.",
+"a": "Sunabeda (HAL MiG engine factory)"
+},
+{
+"id": "odisha-13-164",
+"q": "Odd one out: Ceramic and glass centres: Barang, Khansbahal, Latikata, Aska.",
+"a": "Aska (sugar)"
+},
+{
+"id": "odisha-13-165",
+"q": "Odd one out: Aluminium centres: Hirakud, Angul, Damanjodi, Chandikhol.",
+"a": "Chandikhol (stone crushers, coke ovens)"
+}
+]
+}
