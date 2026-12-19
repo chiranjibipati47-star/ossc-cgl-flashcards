@@ -1,0 +1,417 @@
+{
+"id": "odisha-09",
+"name": "Animal Husbandry and Fisheries in Odisha",
+"subject": "odisha",
+"cards": [
+{
+"id": "odisha-09-001",
+"q": "What is Odisha's rank in egg, meat and milk production (Basic Animal Husbandry Statistics 2016)?",
+"a": "Egg: 11th\nMeat: 13th\nMilk: 16th"
+},
+{
+"id": "odisha-09-002",
+"q": "What share of India's livestock does Odisha have (Livestock Census 2012)?",
+"a": "About 4.05%"
+},
+{
+"id": "odisha-09-003",
+"q": "What share of Odisha's Net Domestic Product comes from livestock?",
+"a": "About 7.25%"
+},
+{
+"id": "odisha-09-004",
+"q": "How many veterinary hospitals/dispensaries and Livestock Aid Centres does Odisha have, as per the book?",
+"a": "541 veterinary hospitals/dispensaries and 3,839 Livestock Aid Centres"
+},
+{
+"id": "odisha-09-005",
+"q": "How many Livestock Vaccine Production Institutes does Odisha have?",
+"a": "Two"
+},
+{
+"id": "odisha-09-006",
+"q": "What was Odisha's total livestock population in 2012?",
+"a": "About 207.33 lakh"
+},
+{
+"id": "odisha-09-007",
+"q": "What is the per-capita milk consumption in Odisha compared with India?",
+"a": "About 120 g a day, lower than the national 355 g"
+},
+{
+"id": "odisha-09-008",
+"q": "What was Odisha's buffalo population in 2012?",
+"a": "About 7.26 lakh"
+},
+{
+"id": "odisha-09-009",
+"q": "Name the buffalo breeds of Odisha.",
+"a": "Parlakhemundi, Manda, Jirangi, Kalahandi, Kujang, Chilika, and the Arni breed of Koraput"
+},
+{
+"id": "odisha-09-010",
+"q": "Which buffalo breed of south Odisha has the highest fat in its milk?",
+"a": "Manda (Jirangi also has high fat)"
+},
+{
+"id": "odisha-09-011",
+"q": "Arni breed of Koraput is which animal?",
+"a": "Buffalo"
+},
+{
+"id": "odisha-09-012",
+"q": "What was Odisha's goat population in 2012?",
+"a": "About 65.13 lakh"
+},
+{
+"id": "odisha-09-013",
+"q": "Name the goat breeds of Odisha.",
+"a": "Malkangiri, Raighar, Ganjam, Narayanpatna, Koraput hill goat, Ganjam hill goat"
+},
+{
+"id": "odisha-09-014",
+"q": "What was Odisha's sheep population in 2012?",
+"a": "About 15.81 lakh"
+},
+{
+"id": "odisha-09-015",
+"q": "Name the sheep breeds of Odisha.",
+"a": "Kuzi, Ganjam, Koraput, Machkund strain, Dharamgarh, Kathargad-Dasmantpur strain"
+},
+{
+"id": "odisha-09-016",
+"q": "Kathargad-Dasmantpur is a breed of which animal?",
+"a": "Sheep"
+},
+{
+"id": "odisha-09-017",
+"q": "What was Odisha's pig population in 2012?",
+"a": "About 2.80 lakh"
+},
+{
+"id": "odisha-09-018",
+"q": "Name the pig breeds of Odisha.",
+"a": "Burudi (Koraput), Pondi or Jhinga (Rayagada), and the wild piglet of Malkangiri tribal villages"
+},
+{
+"id": "odisha-09-019",
+"q": "What is the per-capita egg consumption in Odisha compared with India?",
+"a": "46 eggs a year, lower than the national 55"
+},
+{
+"id": "odisha-09-020",
+"q": "When was Odisha's Poultry Development Policy launched?",
+"a": "2015–16"
+},
+{
+"id": "odisha-09-021",
+"q": "How many BPL families got backyard poultry help, and how many hatcheries were set up?",
+"a": "7,500 beneficiaries in 30 districts; 48 district hatcheries under SGSY funds"
+},
+{
+"id": "odisha-09-022",
+"q": "How many state poultry farms does Odisha have, and where?",
+"a": "8, at Bhubaneswar, Sundargarh, Koraput and Bolangir"
+},
+{
+"id": "odisha-09-023",
+"q": "Where are Odisha's two government duck breeding farms?",
+"a": "Cuttack"
+},
+{
+"id": "odisha-09-024",
+"q": "Where are the government goat farms of Odisha?",
+"a": "Bolangir, Deogarh, Keonjhar, Mayurbhanj and Sundargarh"
+},
+{
+"id": "odisha-09-025",
+"q": "Where is the Government Cattle Breeding Farm?",
+"a": "Sunabeda, Koraput"
+},
+{
+"id": "odisha-09-026",
+"q": "What does the Government Cattle Breeding Farm do?",
+"a": "Produces improved bulls for breeding, protects biodiversity, supplies fodder and root slips"
+},
+{
+"id": "odisha-09-027",
+"q": "Where are Odisha's other government farms?",
+"a": "Chiplima, Khapuria, Keonjhar, Remuna, Bhanjanagar, Boudh, Sundargarh and Kuarmunda"
+},
+{
+"id": "odisha-09-028",
+"q": "What is Promotion of Dairy Entrepreneurship (PDE)?",
+"a": "Capital subsidy to start modern dairy farms and self-employment"
+},
+{
+"id": "odisha-09-029",
+"q": "What is the Small Animal Development scheme for?",
+"a": "More meat production by genetically upgrading small animals"
+},
+{
+"id": "odisha-09-030",
+"q": "When did the National Mission for Protein Supplementation start in Odisha?",
+"a": "2011–12, under RKVY, for animal protein"
+},
+{
+"id": "odisha-09-031",
+"q": "What is \"Kalyani\"?",
+"a": "The Integrated Livestock Development Programme (ILDP)"
+},
+{
+"id": "odisha-09-032",
+"q": "Name the four parts of ILDP (Kalyani).",
+"a": "Cattle development, goat development, fodder development, and the Chiplima fodder farm"
+},
+{
+"id": "odisha-09-033",
+"q": "What is OMFED, and when was it set up?",
+"a": "Odisha State Cooperative Milk Producers' Federation, 1985; the apex body for milk in Odisha"
+},
+{
+"id": "odisha-09-034",
+"q": "OMFED is a symbol of which revolution?",
+"a": "The White Revolution (Operation Flood)"
+},
+{
+"id": "odisha-09-035",
+"q": "What is OPOLFED, and when was it set up?",
+"a": "Odisha State Poultry Producers' Cooperative Marketing Federation, 1984; promotes poultry products"
+},
+{
+"id": "odisha-09-036",
+"q": "What are the two levels of OPOLFED?",
+"a": "Primary Poultry Cooperative Societies and Women Poultry Cooperative Societies (Khurda and Angul), with the federation at the top"
+},
+{
+"id": "odisha-09-037",
+"q": "When was Odisha's Livestock Sector Policy made, and by which department?",
+"a": "2002–03, by the Fisheries and Animal Resources Development (FARD) Department"
+},
+{
+"id": "odisha-09-038",
+"q": "Which breeds are used to upgrade local cattle?",
+"a": "Gir, Red Sindhi, Tharparkar, Kankrej and Ongole"
+},
+{
+"id": "odisha-09-039",
+"q": "Which breeds are used to upgrade local buffaloes?",
+"a": "Murrah and Surti"
+},
+{
+"id": "odisha-09-040",
+"q": "How many Exotic Cattle Breeding farms does Odisha have?",
+"a": "8"
+},
+{
+"id": "odisha-09-041",
+"q": "How many artificial insemination centres does Odisha have, as per the book?",
+"a": "2,985"
+},
+{
+"id": "odisha-09-042",
+"q": "Where is Odisha's only Frozen Semen Bank?",
+"a": "Cuttack (ISO 9001:2008 and Grade A certified)"
+},
+{
+"id": "odisha-09-043",
+"q": "Where is the Animal Disease Research Institute (ADRI)?",
+"a": "Phulnakhara, Cuttack"
+},
+{
+"id": "odisha-09-044",
+"q": "Where is the State Veterinary Laboratory?",
+"a": "Chiplima, Sambalpur"
+},
+{
+"id": "odisha-09-045",
+"q": "What is Odisha's coastline and continental shelf, as per the fisheries section?",
+"a": "About 480 km of coast and 24,000 sq km of continental shelf"
+},
+{
+"id": "odisha-09-046",
+"q": "Which policy guides Odisha's fisheries now?",
+"a": "Odisha Fisheries Policy 2015"
+},
+{
+"id": "odisha-09-047",
+"q": "What are the two parts of Odisha's fisheries?",
+"a": "Inland fisheries and marine fisheries"
+},
+{
+"id": "odisha-09-048",
+"q": "Which is the most popular food item in Odisha among livestock products?",
+"a": "Fish"
+},
+{
+"id": "odisha-09-049",
+"q": "What is the per-capita fish consumption in Odisha?",
+"a": "About 13.49 kg a year, higher than the national 7–8 kg"
+},
+{
+"id": "odisha-09-050",
+"q": "What are the two kinds of inland fisheries?",
+"a": "Fresh water and brackish water"
+},
+{
+"id": "odisha-09-051",
+"q": "What is the Fish Farmers Development Agency (FFDA)?",
+"a": "A centrally sponsored scheme in all 30 districts to help fish farmers"
+},
+{
+"id": "odisha-09-052",
+"q": "When was the Central Institute of Freshwater Aquaculture (CIFA) set up?",
+"a": "1987 (Bhubaneswar)"
+},
+{
+"id": "odisha-09-053",
+"q": "In how many districts are Brackish Water Fisheries Development Agencies?",
+"a": "Seven coastal districts"
+},
+{
+"id": "odisha-09-054",
+"q": "What is brackish water?",
+"a": "A mix of salt water and fresh water"
+},
+{
+"id": "odisha-09-055",
+"q": "Which is the main source of brackish water fish in Odisha?",
+"a": "Chilika Lake"
+},
+{
+"id": "odisha-09-056",
+"q": "How many fish species does Chilika have?",
+"a": "About 225"
+},
+{
+"id": "odisha-09-057",
+"q": "Which fish and prawns are reared around Chilika?",
+"a": "Tiger prawns, crabs, herrings, hilsa, mullet and shrimps"
+},
+{
+"id": "odisha-09-058",
+"q": "What share of India's coastline and continental shelf does Odisha have?",
+"a": "About 6% of the coastline and 4.7% of the continental shelf"
+},
+{
+"id": "odisha-09-059",
+"q": "How many marine fish landing centres does Odisha have?",
+"a": "73"
+},
+{
+"id": "odisha-09-060",
+"q": "Which coastal district has the longest and which the shortest coastline?",
+"a": "Longest: Puri (155 km)\nShortest: Bhadrak (50 km)"
+},
+{
+"id": "odisha-09-061",
+"q": "How many coastal districts does Odisha have?",
+"a": "Six: Balasore, Bhadrak, Kendrapara, Jagatsinghpur, Puri, Ganjam"
+},
+{
+"id": "odisha-09-062",
+"q": "Name important marine catches of Odisha.",
+"a": "Prawn, catfish and pomfret"
+},
+{
+"id": "odisha-09-063",
+"q": "Which act protects Odisha's coastal fishing waters?",
+"a": "Odisha Marine Fishing Regulation Act (1982)\n(The book calls it the \"Odisha Maritime Fishing Regulation Act\". Pick that wording if it is the option.)"
+},
+{
+"id": "odisha-09-064",
+"q": "When was the Odisha Pisciculture Development Corporation (OPDC) formed?",
+"a": "1998, in Bhubaneswar, from the Fish Seed Development Corporation and the Maritime and Chilika Area Development Corporation"
+},
+{
+"id": "odisha-09-065",
+"q": "As part of which policy was the Fishery Development Policy made?",
+"a": "The Agriculture Policy, 2008"
+},
+{
+"id": "odisha-09-066",
+"q": "What is DIFA?",
+"a": "Development of Inland Fisheries and Aquaculture, formed by merging FFDA and BFFDA"
+},
+{
+"id": "odisha-09-067",
+"q": "Where have fish farms been developed, as per the book?",
+"a": "Chandrabhaga (Puri), Gopalpur (Ganjam) and Konark\n(The book's answer key says both Chandrabhaga and Gopalpur are in Puri. Gopalpur is in Ganjam.)"
+},
+{
+"id": "odisha-09-068",
+"q": "What does the State Reservoir Fishery Policy do?",
+"a": "Brings scientific fish farming to reservoirs, attracts private investment, helps displaced people"
+},
+{
+"id": "odisha-09-069",
+"q": "What size of reservoir can be transferred to the Fisheries Department?",
+"a": "100 acres and above"
+},
+{
+"id": "odisha-09-070",
+"q": "What does the fishermen's Accident Insurance Scheme give?",
+"a": "₹2 lakh for death or permanent disability, ₹1 lakh for partial disability, ₹10,000 for hospital costs"
+},
+{
+"id": "odisha-09-071",
+"q": "What is Matsyajibi Basagruha Yojana?",
+"a": "Pucca houses for marine fishers: ₹1.30 lakh in IAP districts and ₹1.20 lakh elsewhere"
+},
+{
+"id": "odisha-09-072",
+"q": "Under whom does the Animal Husbandry Department work?",
+"a": "The Principal Secretary and the Agriculture Production Commissioner"
+},
+{
+"id": "odisha-09-073",
+"q": "Name the main activities of the Animal Husbandry Department.",
+"a": "Better breeding of animals and birds; extension and HRD; rural development through livestock rearing"
+},
+{
+"id": "odisha-09-074",
+"q": "True or false: Odisha is 10th in egg production, 13th in meat, and has 4.05% of India's livestock.",
+"a": "The first part is false (11th in eggs). The other two are true."
+},
+{
+"id": "odisha-09-075",
+"q": "True or false: CIFA was set up in 1990, and Chilika is the main source of brackish water fish.",
+"a": "First false (1987); second true"
+},
+{
+"id": "odisha-09-076",
+"q": "True or false: The Reservoir Fishery Policy allows leasing of 100+ acres and aims at public sector investment.",
+"a": "First true; second false (it aims at private investment)"
+},
+{
+"id": "odisha-09-077",
+"q": "True or false: Matsyajibi Basagruha Yojana gives pucca houses to marine fishers, with ₹1.30 lakh in IAP districts.",
+"a": "True, both"
+},
+{
+"id": "odisha-09-078",
+"q": "Odd one out: Buffalo breeds: Manda, Jirangi, Kujang, Burudi.",
+"a": "Burudi (a pig breed of Koraput)"
+},
+{
+"id": "odisha-09-079",
+"q": "Odd one out: Sheep breeds: Kuzi, Machkund strain, Dharamgarh, Ganjam hill goat.",
+"a": "Ganjam hill goat (a goat)"
+},
+{
+"id": "odisha-09-080",
+"q": "Odd one out: Goat farm districts: Bolangir, Deogarh, Keonjhar, Cuttack.",
+"a": "Cuttack (it has the duck farms)"
+},
+{
+"id": "odisha-09-081",
+"q": "Match the federations with their years and products: OMFED, OPOLFED, OPDC.",
+"a": "OMFED: 1985, milk\nOPOLFED: 1984, poultry\nOPDC: 1998, fish farming"
+},
+{
+"id": "odisha-09-082",
+"q": "Match the places with institutions: Phulnakhara, Chiplima, Cuttack, Sunabeda.",
+"a": "Phulnakhara: ADRI\nChiplima: State Veterinary Laboratory\nCuttack: Frozen Semen Bank\nSunabeda: Cattle Breeding Farm"
+}
+]
+}
